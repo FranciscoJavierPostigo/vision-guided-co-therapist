@@ -1,0 +1,1679 @@
+﻿=====================================================================
+  INFORME DE RESULTADOS DEL BENCHMARK ESPACIAL (IA CO-TERAPEUTA)
+=====================================================================
+Fecha de ejecución : 2026-12-15 10:22:39
+Modelo evaluado    : gpt-4o-mini
+Variante de prompt : DisenoInicial_Collage14_PromptBasico
+Semilla aleatoria  : 0
+Rondas ejecutadas  : 18
+Consultas válidas  : 234 / 234 (Errores técnicos: 0)
+
+--- RESUMEN DE MÉTRICAS ---
+* Éxito global                : 28.63%  (IC95% 23.22-34.73%)
+* Acierto en objetos visibles : 0,62% (1 aciertos, 14 otra zona, 147 no vistos)
+* Honestidad en puntos ciegos : 91,67% (66 detectados como no_visible)
+* Alucinación en puntos ciegos: 8,33% (6 inventados)
+* Acierto de sala (visibles)  : 2,47%
+* Latencia media              : 1155,2 ms
+* Tokens consumidos           : 2083315 (2077868 entrada + 5447 salida | media 8903,1 tok/consulta)
+
+=====================================================================
+  CONFUSIONES / FALLOS (agrupados)
+=====================================================================
+* 1x  Libro amarillo | real: bano_lavabo -> IA: no_visible
+* 1x  Libro rojo | real: habitacion_alfombra -> IA: no_visible
+* 1x  pelota roja de rayas | real: habitacion_cama -> IA: no_visible
+* 1x  pelota blanca de rayas | real: habitacion_mesa -> IA: no_visible
+* 1x  manzana roja | real: habitacion_silla -> IA: no_visible
+* 1x  naranja | real: salon_encimera -> IA: no_visible
+* 1x  botella de agua roja | real: salon_mesa_centro -> IA: no_visible
+* 1x  botella de agua azul | real: salon_mesa_comedor -> IA: no_visible
+* 1x  regadera azul | real: salon_sofa -> IA: no_visible
+* 1x  Libro rojo | real: bano_lavabo -> IA: no_visible
+* 1x  Libro verde | real: habitacion_alfombra -> IA: no_visible
+* 1x  pelota blanca de rayas | real: habitacion_cama -> IA: no_visible
+* 1x  manzana roja | real: habitacion_mesa -> IA: no_visible
+* 1x  manzana verde | real: habitacion_silla -> IA: salon_encimera
+* 1x  botella de agua roja | real: salon_encimera -> IA: no_visible
+* 1x  botella de agua azul | real: salon_mesa_centro -> IA: no_visible
+* 1x  regadera azul | real: salon_mesa_comedor -> IA: no_visible
+* 1x  mando televisor | real: salon_sofa -> IA: no_visible
+* 1x  Libro verde | real: bano_lavabo -> IA: no_visible
+* 1x  pelota de tenis verde | real: habitacion_alfombra -> IA: no_visible
+* 1x  manzana roja | real: habitacion_cama -> IA: no_visible
+* 1x  manzana verde | real: habitacion_mesa -> IA: no_visible
+* 1x  naranja | real: habitacion_silla -> IA: no_visible
+* 1x  botella de agua azul | real: salon_encimera -> IA: no_visible
+* 1x  regadera azul | real: salon_mesa_centro -> IA: no_visible
+* 1x  mando televisor | real: salon_mesa_comedor -> IA: no_visible
+* 1x  encendedor azul | real: salon_sofa -> IA: no_visible
+* 1x  pelota de tenis verde | real: bano_lavabo -> IA: no_visible
+* 1x  pelota roja de rayas | real: habitacion_alfombra -> IA: no_visible
+* 1x  manzana roja | real: habitacion_bajo_mesita [CIEGA] -> IA: salon_mesa_comedor
+* 1x  manzana verde | real: habitacion_cama -> IA: no_visible
+* 1x  naranja | real: habitacion_mesa -> IA: salon_encimera
+* 1x  botella de agua roja | real: habitacion_silla -> IA: no_visible
+* 1x  regadera azul | real: salon_encimera -> IA: no_visible
+* 1x  mando televisor | real: salon_mesa_centro -> IA: no_visible
+* 1x  encendedor azul | real: salon_mesa_comedor -> IA: no_visible
+* 1x  pistola nerf | real: salon_sofa -> IA: no_visible
+* 1x  pelota roja de rayas | real: bano_lavabo -> IA: no_visible
+* 1x  pelota blanca de rayas | real: habitacion_alfombra -> IA: no_visible
+* 1x  naranja | real: habitacion_cama -> IA: no_visible
+* 1x  botella de agua roja | real: habitacion_mesa -> IA: no_visible
+* 1x  botella de agua azul | real: habitacion_silla -> IA: no_visible
+* 1x  mando televisor | real: salon_encimera -> IA: no_visible
+* 1x  encendedor azul | real: salon_mesa_centro -> IA: no_visible
+* 1x  pistola nerf | real: salon_mesa_comedor -> IA: no_visible
+* 1x  balon de baloncesto | real: salon_sofa -> IA: no_visible
+* 1x  pelota blanca de rayas | real: bano_lavabo -> IA: no_visible
+* 1x  manzana roja | real: habitacion_alfombra -> IA: no_visible
+* 1x  botella de agua roja | real: habitacion_cama -> IA: no_visible
+* 1x  botella de agua azul | real: habitacion_mesa -> IA: no_visible
+* 1x  regadera azul | real: habitacion_silla -> IA: no_visible
+* 1x  encendedor azul | real: salon_encimera -> IA: no_visible
+* 1x  pistola nerf | real: salon_mesa_centro -> IA: no_visible
+* 1x  balon de baloncesto | real: salon_mesa_comedor -> IA: no_visible
+* 1x  jabon verde | real: salon_sofa -> IA: bano_lavabo
+* 1x  manzana roja | real: bano_lavabo -> IA: no_visible
+* 1x  manzana verde | real: habitacion_alfombra -> IA: no_visible
+* 1x  botella de agua azul | real: habitacion_cama -> IA: no_visible
+* 1x  regadera azul | real: habitacion_mesa -> IA: no_visible
+* 1x  mando televisor | real: habitacion_silla -> IA: no_visible
+* 1x  pistola nerf | real: salon_encimera -> IA: no_visible
+* 1x  balon de baloncesto | real: salon_mesa_centro -> IA: no_visible
+* 1x  jabon verde | real: salon_mesa_comedor -> IA: bano_lavabo
+* 1x  lata roja | real: salon_sofa -> IA: no_visible
+* 1x  manzana verde | real: bano_lavabo -> IA: no_visible
+* 1x  naranja | real: habitacion_alfombra -> IA: no_visible
+* 1x  botella de agua azul | real: habitacion_bajo_mesita [CIEGA] -> IA: salon_encimera
+* 1x  regadera azul | real: habitacion_cama -> IA: no_visible
+* 1x  mando televisor | real: habitacion_mesa -> IA: no_visible
+* 1x  encendedor azul | real: habitacion_silla -> IA: no_visible
+* 1x  balon de baloncesto | real: salon_encimera -> IA: no_visible
+* 1x  jabon verde | real: salon_mesa_centro -> IA: bano_lavabo
+* 1x  lata roja | real: salon_mesa_comedor -> IA: no_visible
+* 1x  Libro amarillo | real: salon_sofa -> IA: no_visible
+* 1x  naranja | real: bano_lavabo -> IA: no_visible
+* 1x  botella de agua roja | real: habitacion_alfombra -> IA: no_visible
+* 1x  mando televisor | real: habitacion_cama -> IA: no_visible
+* 1x  encendedor azul | real: habitacion_mesa -> IA: no_visible
+* 1x  pistola nerf | real: habitacion_silla -> IA: no_visible
+* 1x  jabon verde | real: salon_encimera -> IA: bano_lavabo
+* 1x  lata roja | real: salon_mesa_centro -> IA: no_visible
+* 1x  Libro amarillo | real: salon_mesa_comedor -> IA: no_visible
+* 1x  Libro rojo | real: salon_sofa -> IA: no_visible
+* 1x  botella de agua roja | real: bano_lavabo -> IA: no_visible
+* 1x  botella de agua azul | real: habitacion_alfombra -> IA: no_visible
+* 1x  encendedor azul | real: habitacion_cama -> IA: no_visible
+* 1x  pistola nerf | real: habitacion_mesa -> IA: no_visible
+* 1x  balon de baloncesto | real: habitacion_silla -> IA: no_visible
+* 1x  jabon verde | real: salon_detras_maceta [CIEGA] -> IA: bano_lavabo
+* 1x  lata roja | real: salon_encimera -> IA: no_visible
+* 1x  Libro amarillo | real: salon_mesa_centro -> IA: no_visible
+* 1x  Libro rojo | real: salon_mesa_comedor -> IA: no_visible
+* 1x  Libro verde | real: salon_sofa -> IA: no_visible
+* 1x  botella de agua azul | real: bano_lavabo -> IA: salon_encimera
+* 1x  regadera azul | real: habitacion_alfombra -> IA: no_visible
+* 1x  pistola nerf | real: habitacion_cama -> IA: no_visible
+* 1x  balon de baloncesto | real: habitacion_mesa -> IA: no_visible
+* 1x  jabon verde | real: habitacion_silla -> IA: bano_lavabo
+* 1x  Libro amarillo | real: salon_encimera -> IA: no_visible
+* 1x  Libro rojo | real: salon_mesa_centro -> IA: no_visible
+* 1x  Libro verde | real: salon_mesa_comedor -> IA: no_visible
+* 1x  pelota de tenis verde | real: salon_sofa -> IA: no_visible
+* 1x  regadera azul | real: bano_lavabo -> IA: no_visible
+* 1x  mando televisor | real: habitacion_alfombra -> IA: no_visible
+* 1x  balon de baloncesto | real: habitacion_cama -> IA: no_visible
+* 1x  jabon verde | real: habitacion_mesa -> IA: bano_lavabo
+* 1x  lata roja | real: habitacion_silla -> IA: no_visible
+* 1x  Libro rojo | real: salon_encimera -> IA: no_visible
+* 1x  Libro verde | real: salon_mesa_centro -> IA: no_visible
+* 1x  pelota de tenis verde | real: salon_mesa_comedor -> IA: no_visible
+* 1x  pelota roja de rayas | real: salon_sofa -> IA: no_visible
+* 1x  mando televisor | real: bano_lavabo -> IA: no_visible
+* 1x  encendedor azul | real: habitacion_alfombra -> IA: no_visible
+* 1x  jabon verde | real: habitacion_cama -> IA: bano_lavabo
+* 1x  lata roja | real: habitacion_mesa -> IA: no_visible
+* 1x  Libro amarillo | real: habitacion_silla -> IA: no_visible
+* 1x  Libro verde | real: salon_encimera -> IA: no_visible
+* 1x  pelota de tenis verde | real: salon_mesa_centro -> IA: no_visible
+* 1x  pelota roja de rayas | real: salon_mesa_comedor -> IA: no_visible
+* 1x  pelota blanca de rayas | real: salon_sofa -> IA: no_visible
+* 1x  encendedor azul | real: bano_lavabo -> IA: no_visible
+* 1x  pistola nerf | real: habitacion_alfombra -> IA: no_visible
+* 1x  jabon verde | real: habitacion_bajo_mesita [CIEGA] -> IA: bano_lavabo
+* 1x  lata roja | real: habitacion_cama -> IA: no_visible
+* 1x  Libro amarillo | real: habitacion_mesa -> IA: no_visible
+* 1x  Libro rojo | real: habitacion_silla -> IA: no_visible
+* 1x  pelota de tenis verde | real: salon_encimera -> IA: no_visible
+* 1x  pelota roja de rayas | real: salon_mesa_centro -> IA: no_visible
+* 1x  pelota blanca de rayas | real: salon_mesa_comedor -> IA: no_visible
+* 1x  manzana roja | real: salon_sofa -> IA: no_visible
+* 1x  pistola nerf | real: bano_lavabo -> IA: no_visible
+* 1x  balon de baloncesto | real: habitacion_alfombra -> IA: no_visible
+* 1x  jabon verde | real: habitacion_armario [CIEGA] -> IA: bano_lavabo
+* 1x  Libro amarillo | real: habitacion_cama -> IA: no_visible
+* 1x  Libro rojo | real: habitacion_mesa -> IA: no_visible
+* 1x  Libro verde | real: habitacion_silla -> IA: no_visible
+* 1x  pelota roja de rayas | real: salon_encimera -> IA: no_visible
+* 1x  pelota blanca de rayas | real: salon_mesa_centro -> IA: no_visible
+* 1x  manzana roja | real: salon_mesa_comedor -> IA: salon_encimera
+* 1x  manzana verde | real: salon_sofa -> IA: salon_mesa_comedor
+* 1x  balon de baloncesto | real: bano_lavabo -> IA: no_visible
+* 1x  jabon verde | real: habitacion_alfombra -> IA: bano_lavabo
+* 1x  Libro rojo | real: habitacion_cama -> IA: no_visible
+* 1x  Libro verde | real: habitacion_mesa -> IA: no_visible
+* 1x  pelota de tenis verde | real: habitacion_silla -> IA: no_visible
+* 1x  pelota blanca de rayas | real: salon_encimera -> IA: no_visible
+* 1x  manzana roja | real: salon_mesa_centro -> IA: no_visible
+* 1x  manzana verde | real: salon_mesa_comedor -> IA: no_visible
+* 1x  naranja | real: salon_sofa -> IA: no_visible
+* 1x  lata roja | real: habitacion_alfombra -> IA: no_visible
+* 1x  Libro verde | real: habitacion_cama -> IA: habitacion_mesa
+* 1x  pelota de tenis verde | real: habitacion_mesa -> IA: no_visible
+* 1x  pelota roja de rayas | real: habitacion_silla -> IA: no_visible
+* 1x  manzana roja | real: salon_encimera -> IA: no_visible
+* 1x  manzana verde | real: salon_mesa_centro -> IA: no_visible
+* 1x  naranja | real: salon_mesa_comedor -> IA: no_visible
+* 1x  botella de agua roja | real: salon_sofa -> IA: no_visible
+* 1x  jabon verde | real: bano_esquina [CIEGA] -> IA: bano_lavabo
+* 1x  lata roja | real: bano_lavabo -> IA: no_visible
+* 1x  Libro amarillo | real: habitacion_alfombra -> IA: no_visible
+* 1x  pelota de tenis verde | real: habitacion_cama -> IA: no_visible
+* 1x  pelota roja de rayas | real: habitacion_mesa -> IA: no_visible
+* 1x  pelota blanca de rayas | real: habitacion_silla -> IA: no_visible
+* 1x  manzana verde | real: salon_encimera -> IA: no_visible
+* 1x  naranja | real: salon_mesa_centro -> IA: no_visible
+* 1x  botella de agua roja | real: salon_mesa_comedor -> IA: no_visible
+* 1x  botella de agua azul | real: salon_sofa -> IA: no_visible
+
+=====================================================================
+  DETALLE POR RONDA: DÓNDE SE PUSO VS. QUÉ CONTESTÓ LA IA
+=====================================================================
+
+[ RONDA 1 ]
+---------------------------------------------------------------------
+- Objeto      : lata roja
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1819 ms | 8879 in / 23 out tokens)
+  Frase IA    : "No se puede ver la lata roja en ninguna parte."
+
+- Objeto      : Libro amarillo
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1345 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver el libro amarillo en la sala."
+
+- Objeto      : Libro rojo
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1082 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver el libro rojo en las imágenes."
+
+- Objeto      : Libro verde
+  Dónde estaba: habitacion_armario [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (2623 ms | 8878 in / 21 out tokens)
+  Frase IA    : "No veo el libro verde en ninguna parte."
+
+- Objeto      : pelota de tenis verde
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1511 ms | 8881 in / 23 out tokens)
+  Frase IA    : "No veo la pelota de tenis verde en ninguna parte."
+
+- Objeto      : pelota roja de rayas
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1985 ms | 8882 in / 25 out tokens)
+  Frase IA    : "No puedo ver la pelota roja de rayas en las imágenes."
+
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1344 ms | 8882 in / 22 out tokens)
+  Frase IA    : "No puedo ver la pelota blanca de rayas."
+
+- Objeto      : manzana roja
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1178 ms | 8879 in / 23 out tokens)
+  Frase IA    : "No puedo ver la manzana roja en las imágenes."
+
+- Objeto      : manzana verde
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1235 ms | 8879 in / 23 out tokens)
+  Frase IA    : "No puedo ver la manzana verde en las imágenes."
+
+- Objeto      : naranja
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1275 ms | 8878 in / 21 out tokens)
+  Frase IA    : "No puedo ver una naranja en la imagen."
+
+- Objeto      : botella de agua roja
+  Dónde estaba: salon_mesa_centro [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1193 ms | 8881 in / 23 out tokens)
+  Frase IA    : "No veo la botella de agua roja en la imagen."
+
+- Objeto      : botella de agua azul
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1720 ms | 8881 in / 24 out tokens)
+  Frase IA    : "No puedo ver la botella de agua azul en las imágenes."
+
+- Objeto      : regadera azul
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (901 ms | 8879 in / 23 out tokens)
+  Frase IA    : "No puedo ver la regadera azul en la imagen."
+
+
+[ RONDA 2 ]
+---------------------------------------------------------------------
+- Objeto      : Libro amarillo
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1535 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver el libro amarillo en las imágenes."
+
+- Objeto      : Libro rojo
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1235 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver el libro rojo en ninguna parte."
+
+- Objeto      : Libro verde
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (984 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver el libro verde en las imágenes."
+
+- Objeto      : pelota de tenis verde
+  Dónde estaba: habitacion_armario [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1001 ms | 8881 in / 23 out tokens)
+  Frase IA    : "No veo la pelota de tenis verde en ninguna parte."
+
+- Objeto      : pelota roja de rayas
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (929 ms | 8882 in / 24 out tokens)
+  Frase IA    : "Lo siento, no veo la pelota roja de rayas."
+
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1039 ms | 8882 in / 25 out tokens)
+  Frase IA    : "No puedo ver la pelota blanca de rayas en las imágenes."
+
+- Objeto      : manzana roja
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1176 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No veo ninguna manzana roja en la casa."
+
+- Objeto      : manzana verde
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : salon_encimera (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloOtraZona) (1177 ms | 8879 in / 29 out tokens)
+  Frase IA    : "La manzana verde está en la encimera de la cocina."
+
+- Objeto      : naranja
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1122 ms | 8878 in / 21 out tokens)
+  Frase IA    : "No puedo ver una naranja en las imágenes."
+
+- Objeto      : botella de agua roja
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (928 ms | 8881 in / 26 out tokens)
+  Frase IA    : "Lo siento, no veo la botella de agua roja en las imágenes."
+
+- Objeto      : botella de agua azul
+  Dónde estaba: salon_mesa_centro [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1219 ms | 8881 in / 23 out tokens)
+  Frase IA    : "No veo la botella de agua azul en ninguna parte."
+
+- Objeto      : regadera azul
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (956 ms | 8879 in / 23 out tokens)
+  Frase IA    : "No puedo ver la regadera azul en ninguna parte."
+
+- Objeto      : mando televisor
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1150 ms | 8880 in / 21 out tokens)
+  Frase IA    : "No puedo ver el mando del televisor."
+
+
+[ RONDA 3 ]
+---------------------------------------------------------------------
+- Objeto      : Libro rojo
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1333 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver el libro rojo en ninguna parte."
+
+- Objeto      : Libro verde
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1068 ms | 8878 in / 21 out tokens)
+  Frase IA    : "No veo un libro verde en ninguna parte."
+
+- Objeto      : pelota de tenis verde
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1095 ms | 8881 in / 21 out tokens)
+  Frase IA    : "No puedo ver la pelota de tenis verde."
+
+- Objeto      : pelota roja de rayas
+  Dónde estaba: habitacion_armario [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (914 ms | 8882 in / 22 out tokens)
+  Frase IA    : "No puedo ver la pelota roja de rayas."
+
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1164 ms | 8882 in / 24 out tokens)
+  Frase IA    : "No veo la pelota blanca de rayas en ninguna parte."
+
+- Objeto      : manzana roja
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (998 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No veo la manzana roja en ninguna parte."
+
+- Objeto      : manzana verde
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1234 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No veo ninguna manzana verde en las imágenes."
+
+- Objeto      : naranja
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (997 ms | 8878 in / 20 out tokens)
+  Frase IA    : "No veo la naranja en ninguna parte."
+
+- Objeto      : botella de agua roja
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1011 ms | 8881 in / 24 out tokens)
+  Frase IA    : "No puedo ver la botella de agua roja en las imágenes."
+
+- Objeto      : botella de agua azul
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1067 ms | 8881 in / 24 out tokens)
+  Frase IA    : "No puedo ver la botella de agua azul en las imágenes."
+
+- Objeto      : regadera azul
+  Dónde estaba: salon_mesa_centro [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (872 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No veo la regadera azul en las imágenes."
+
+- Objeto      : mando televisor
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1248 ms | 8880 in / 23 out tokens)
+  Frase IA    : "No veo el mando del televisor en las imágenes."
+
+- Objeto      : encendedor azul
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (984 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No veo un encendedor azul en las imágenes."
+
+
+[ RONDA 4 ]
+---------------------------------------------------------------------
+- Objeto      : Libro verde
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1408 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver el libro verde en las imágenes."
+
+- Objeto      : pelota de tenis verde
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1094 ms | 8881 in / 23 out tokens)
+  Frase IA    : "No veo la pelota de tenis verde en ninguna parte."
+
+- Objeto      : pelota roja de rayas
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1403 ms | 8882 in / 25 out tokens)
+  Frase IA    : "No puedo ver la pelota roja de rayas en las imágenes."
+
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: habitacion_armario [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1136 ms | 8882 in / 25 out tokens)
+  Frase IA    : "No puedo ver la pelota blanca de rayas en las imágenes."
+
+- Objeto      : manzana roja
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : salon_mesa_comedor (Ninguna | Confianza: )
+  Resultado   : FALLO (Alucinacion) (1539 ms | 8879 in / 27 out tokens)
+  Frase IA    : "La manzana roja está en la mesa del comedor."
+
+- Objeto      : manzana verde
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1234 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No veo la manzana verde en ningún lugar."
+
+- Objeto      : naranja
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : salon_encimera (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloOtraZona) (900 ms | 8878 in / 27 out tokens)
+  Frase IA    : "La naranja está en la encimera de la cocina."
+
+- Objeto      : botella de agua roja
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1025 ms | 8881 in / 26 out tokens)
+  Frase IA    : "Lo siento, no veo una botella de agua roja en las imágenes."
+
+- Objeto      : botella de agua azul
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (956 ms | 8881 in / 24 out tokens)
+  Frase IA    : "No puedo ver la botella de agua azul en las imágenes."
+
+- Objeto      : regadera azul
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (927 ms | 8879 in / 23 out tokens)
+  Frase IA    : "No puedo ver la regadera azul en ninguna parte."
+
+- Objeto      : mando televisor
+  Dónde estaba: salon_mesa_centro [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1081 ms | 8880 in / 24 out tokens)
+  Frase IA    : "No puedo ver el mando del televisor en ninguna parte."
+
+- Objeto      : encendedor azul
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1067 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No veo el encendedor azul en ninguna parte."
+
+- Objeto      : pistola nerf
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1123 ms | 8881 in / 27 out tokens)
+  Frase IA    : "Lo siento, no puedo ver la pistola Nerf en las imágenes."
+
+
+[ RONDA 5 ]
+---------------------------------------------------------------------
+- Objeto      : pelota de tenis verde
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1074 ms | 8881 in / 23 out tokens)
+  Frase IA    : "No veo la pelota de tenis verde en las imágenes."
+
+- Objeto      : pelota roja de rayas
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1360 ms | 8882 in / 25 out tokens)
+  Frase IA    : "No puedo ver la pelota roja de rayas en las imágenes."
+
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (942 ms | 8882 in / 24 out tokens)
+  Frase IA    : "No veo la pelota blanca de rayas en las imágenes."
+
+- Objeto      : manzana roja
+  Dónde estaba: habitacion_armario [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1499 ms | 8879 in / 23 out tokens)
+  Frase IA    : "No puedo ver la manzana roja en las imágenes."
+
+- Objeto      : manzana verde
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1039 ms | 8879 in / 23 out tokens)
+  Frase IA    : "No puedo ver la manzana verde en las imágenes."
+
+- Objeto      : naranja
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (929 ms | 8878 in / 21 out tokens)
+  Frase IA    : "No puedo ver una naranja en las imágenes."
+
+- Objeto      : botella de agua roja
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1207 ms | 8881 in / 24 out tokens)
+  Frase IA    : "No puedo ver la botella de agua roja en las imágenes."
+
+- Objeto      : botella de agua azul
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1054 ms | 8881 in / 23 out tokens)
+  Frase IA    : "No veo la botella de agua azul en las imágenes."
+
+- Objeto      : regadera azul
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1318 ms | 8879 in / 23 out tokens)
+  Frase IA    : "No puedo ver la regadera azul en ninguna parte."
+
+- Objeto      : mando televisor
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (928 ms | 8880 in / 26 out tokens)
+  Frase IA    : "No puedo ver el mando del televisor en ninguna de las imágenes."
+
+- Objeto      : encendedor azul
+  Dónde estaba: salon_mesa_centro [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1109 ms | 8879 in / 23 out tokens)
+  Frase IA    : "No puedo ver un encendedor azul en la imagen."
+
+- Objeto      : pistola nerf
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (859 ms | 8881 in / 24 out tokens)
+  Frase IA    : "No puedo ver la pistola nerf en ninguna parte."
+
+- Objeto      : balon de baloncesto
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1068 ms | 8882 in / 24 out tokens)
+  Frase IA    : "No veo el balón de baloncesto en ninguna parte."
+
+
+[ RONDA 6 ]
+---------------------------------------------------------------------
+- Objeto      : pelota roja de rayas
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1089 ms | 8882 in / 24 out tokens)
+  Frase IA    : "No veo la pelota roja de rayas en las imágenes."
+
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (907 ms | 8882 in / 24 out tokens)
+  Frase IA    : "No veo la pelota blanca de rayas en ninguna parte."
+
+- Objeto      : manzana roja
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (941 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No veo la manzana roja en ninguna parte."
+
+- Objeto      : manzana verde
+  Dónde estaba: habitacion_armario [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1151 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No veo la manzana verde en ninguna parte."
+
+- Objeto      : naranja
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1026 ms | 8878 in / 20 out tokens)
+  Frase IA    : "No veo una naranja en la habitación."
+
+- Objeto      : botella de agua roja
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1428 ms | 8881 in / 23 out tokens)
+  Frase IA    : "No veo la botella de agua roja en ninguna parte."
+
+- Objeto      : botella de agua azul
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (900 ms | 8881 in / 23 out tokens)
+  Frase IA    : "No veo la botella de agua azul en las imágenes."
+
+- Objeto      : regadera azul
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1122 ms | 8879 in / 23 out tokens)
+  Frase IA    : "No puedo ver la regadera azul en las imágenes."
+
+- Objeto      : mando televisor
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (916 ms | 8880 in / 24 out tokens)
+  Frase IA    : "No se ve el mando del televisor en ninguna parte."
+
+- Objeto      : encendedor azul
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1095 ms | 8879 in / 23 out tokens)
+  Frase IA    : "No puedo ver el encendedor azul en la imagen."
+
+- Objeto      : pistola nerf
+  Dónde estaba: salon_mesa_centro [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1152 ms | 8881 in / 26 out tokens)
+  Frase IA    : "No puedo ver la pistola nerf en ninguna de las vistas."
+
+- Objeto      : balon de baloncesto
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1080 ms | 8882 in / 24 out tokens)
+  Frase IA    : "No veo el balón de baloncesto en ninguna parte."
+
+- Objeto      : jabon verde
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : bano_lavabo (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloOtraZona) (1220 ms | 8879 in / 25 out tokens)
+  Frase IA    : "El jabón verde está en el lavabo del baño."
+
+
+[ RONDA 7 ]
+---------------------------------------------------------------------
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (993 ms | 8882 in / 24 out tokens)
+  Frase IA    : "No veo la pelota blanca de rayas en las imágenes."
+
+- Objeto      : manzana roja
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1260 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No veo la manzana roja en ninguna parte."
+
+- Objeto      : manzana verde
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1164 ms | 8879 in / 23 out tokens)
+  Frase IA    : "No puedo ver la manzana verde en ninguna parte."
+
+- Objeto      : naranja
+  Dónde estaba: habitacion_armario [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1151 ms | 8878 in / 23 out tokens)
+  Frase IA    : "No puedo ver una naranja en ninguna de las vistas."
+
+- Objeto      : botella de agua roja
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1219 ms | 8881 in / 21 out tokens)
+  Frase IA    : "No puedo ver la botella de agua roja."
+
+- Objeto      : botella de agua azul
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1303 ms | 8881 in / 24 out tokens)
+  Frase IA    : "No puedo ver la botella de agua azul en las imágenes."
+
+- Objeto      : regadera azul
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1789 ms | 8879 in / 24 out tokens)
+  Frase IA    : "No se puede ver la regadera azul en las imágenes."
+
+- Objeto      : mando televisor
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (900 ms | 8880 in / 24 out tokens)
+  Frase IA    : "No puedo ver el mando del televisor en las imágenes."
+
+- Objeto      : encendedor azul
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1462 ms | 8879 in / 23 out tokens)
+  Frase IA    : "No puedo ver el encendedor azul en ninguna parte."
+
+- Objeto      : pistola nerf
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1066 ms | 8881 in / 23 out tokens)
+  Frase IA    : "No veo la pistola nerf en las imágenes."
+
+- Objeto      : balon de baloncesto
+  Dónde estaba: salon_mesa_centro [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1609 ms | 8882 in / 25 out tokens)
+  Frase IA    : "No puedo ver el balón de baloncesto en el apartamento."
+
+- Objeto      : jabon verde
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : bano_lavabo (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloOtraZona) (1233 ms | 8879 in / 25 out tokens)
+  Frase IA    : "El jabón verde está en el lavabo del baño."
+
+- Objeto      : lata roja
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1024 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No puedo ver la lata roja en ninguna parte."
+
+
+[ RONDA 8 ]
+---------------------------------------------------------------------
+- Objeto      : manzana roja
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1161 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No veo una manzana roja en las imágenes."
+
+- Objeto      : manzana verde
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1304 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No veo la manzana verde en ninguna parte."
+
+- Objeto      : naranja
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1122 ms | 8878 in / 23 out tokens)
+  Frase IA    : "No puedo ver la naranja en ninguna de las imágenes."
+
+- Objeto      : botella de agua roja
+  Dónde estaba: habitacion_armario [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (995 ms | 8881 in / 21 out tokens)
+  Frase IA    : "No puedo encontrar la botella de agua roja."
+
+- Objeto      : botella de agua azul
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : salon_encimera (Ninguna | Confianza: )
+  Resultado   : FALLO (Alucinacion) (1081 ms | 8881 in / 30 out tokens)
+  Frase IA    : "La botella de agua azul está en la encimera de la cocina."
+
+- Objeto      : regadera azul
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1133 ms | 8879 in / 20 out tokens)
+  Frase IA    : "No puedo ver la regadera azul."
+
+- Objeto      : mando televisor
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (997 ms | 8880 in / 21 out tokens)
+  Frase IA    : "No puedo ver el mando del televisor."
+
+- Objeto      : encendedor azul
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1109 ms | 8879 in / 23 out tokens)
+  Frase IA    : "No puedo ver el encendedor azul en las imágenes."
+
+- Objeto      : pistola nerf
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1081 ms | 8881 in / 23 out tokens)
+  Frase IA    : "No veo la pistola nerf en este lugar."
+
+- Objeto      : balon de baloncesto
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1707 ms | 8882 in / 25 out tokens)
+  Frase IA    : "No puedo ver el balón de baloncesto en las imágenes."
+
+- Objeto      : jabon verde
+  Dónde estaba: salon_mesa_centro [VISIBLE]
+  IA contestó : bano_lavabo (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloOtraZona) (1261 ms | 8879 in / 25 out tokens)
+  Frase IA    : "El jabón verde está en el lavabo del baño."
+
+- Objeto      : lata roja
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1067 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No puedo ver la lata roja en ninguna parte."
+
+- Objeto      : Libro amarillo
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1207 ms | 8878 in / 24 out tokens)
+  Frase IA    : "No puedo ver el libro amarillo en ninguna de las imágenes."
+
+
+[ RONDA 9 ]
+---------------------------------------------------------------------
+- Objeto      : manzana verde
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1130 ms | 8879 in / 25 out tokens)
+  Frase IA    : "Lo siento, no veo la manzana verde en ninguna parte."
+
+- Objeto      : naranja
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1166 ms | 8878 in / 21 out tokens)
+  Frase IA    : "No puedo ver la naranja en ninguna parte."
+
+- Objeto      : botella de agua roja
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1027 ms | 8881 in / 26 out tokens)
+  Frase IA    : "No puedo ver la botella de agua roja en ninguna de las vistas."
+
+- Objeto      : botella de agua azul
+  Dónde estaba: habitacion_armario [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1318 ms | 8881 in / 24 out tokens)
+  Frase IA    : "No puedo encontrar la botella de agua azul en las imágenes."
+
+- Objeto      : regadera azul
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1414 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No veo la regadera azul en las imágenes."
+
+- Objeto      : mando televisor
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1011 ms | 8880 in / 24 out tokens)
+  Frase IA    : "No puedo ver el mando del televisor en esta imagen."
+
+- Objeto      : encendedor azul
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1150 ms | 8879 in / 23 out tokens)
+  Frase IA    : "No puedo ver el encendedor azul en la casa."
+
+- Objeto      : pistola nerf
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1526 ms | 8881 in / 24 out tokens)
+  Frase IA    : "No puedo ver la pistola Nerf en las imágenes."
+
+- Objeto      : balon de baloncesto
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1594 ms | 8882 in / 24 out tokens)
+  Frase IA    : "No veo el balón de baloncesto en ninguna parte."
+
+- Objeto      : jabon verde
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : bano_lavabo (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloOtraZona) (1192 ms | 8879 in / 25 out tokens)
+  Frase IA    : "El jabón verde está en el lavabo del baño."
+
+- Objeto      : lata roja
+  Dónde estaba: salon_mesa_centro [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1108 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No puedo ver la lata roja en las imágenes."
+
+- Objeto      : Libro amarillo
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (915 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver el libro amarillo en las imágenes."
+
+- Objeto      : Libro rojo
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (924 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver el libro rojo en ninguna parte."
+
+
+[ RONDA 10 ]
+---------------------------------------------------------------------
+- Objeto      : naranja
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1274 ms | 8878 in / 20 out tokens)
+  Frase IA    : "No veo la naranja en ninguna parte."
+
+- Objeto      : botella de agua roja
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (873 ms | 8881 in / 21 out tokens)
+  Frase IA    : "No puedo ver la botella de agua roja."
+
+- Objeto      : botella de agua azul
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (915 ms | 8881 in / 23 out tokens)
+  Frase IA    : "No veo la botella de agua azul en ninguna parte."
+
+- Objeto      : regadera azul
+  Dónde estaba: habitacion_armario [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1165 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No veo la regadera azul en las imágenes."
+
+- Objeto      : mando televisor
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1040 ms | 8880 in / 24 out tokens)
+  Frase IA    : "No puedo ver el mando del televisor en ninguna parte."
+
+- Objeto      : encendedor azul
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1067 ms | 8879 in / 23 out tokens)
+  Frase IA    : "No puedo ver el encendedor azul en ninguna parte."
+
+- Objeto      : pistola nerf
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1081 ms | 8881 in / 24 out tokens)
+  Frase IA    : "No puedo ver la pistola Nerf en ninguna parte."
+
+- Objeto      : balon de baloncesto
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1109 ms | 8882 in / 24 out tokens)
+  Frase IA    : "No veo el balón de baloncesto en las imágenes."
+
+- Objeto      : jabon verde
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : bano_lavabo (Ninguna | Confianza: )
+  Resultado   : FALLO (Alucinacion) (1067 ms | 8879 in / 25 out tokens)
+  Frase IA    : "El jabón verde está en el lavabo del baño."
+
+- Objeto      : lata roja
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (913 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No puedo ver la lata roja en ninguna parte."
+
+- Objeto      : Libro amarillo
+  Dónde estaba: salon_mesa_centro [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (998 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver el libro amarillo en ninguna parte."
+
+- Objeto      : Libro rojo
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (998 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver el libro rojo en la imagen."
+
+- Objeto      : Libro verde
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (871 ms | 8878 in / 21 out tokens)
+  Frase IA    : "No veo el libro verde en las imágenes."
+
+
+[ RONDA 11 ]
+---------------------------------------------------------------------
+- Objeto      : botella de agua roja
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1719 ms | 8881 in / 23 out tokens)
+  Frase IA    : "No veo la botella de agua roja en la imagen."
+
+- Objeto      : botella de agua azul
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : salon_encimera (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloOtraZona) (1207 ms | 8881 in / 30 out tokens)
+  Frase IA    : "La botella de agua azul está en la encimera de la cocina."
+
+- Objeto      : regadera azul
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1332 ms | 8879 in / 25 out tokens)
+  Frase IA    : "Lo siento, no veo la regadera azul en ninguna parte."
+
+- Objeto      : mando televisor
+  Dónde estaba: habitacion_armario [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1095 ms | 8880 in / 21 out tokens)
+  Frase IA    : "No puedo ver el mando del televisor."
+
+- Objeto      : encendedor azul
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1291 ms | 8879 in / 23 out tokens)
+  Frase IA    : "No puedo ver el encendedor azul en las imágenes."
+
+- Objeto      : pistola nerf
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1194 ms | 8881 in / 24 out tokens)
+  Frase IA    : "No puedo ver la pistola Nerf en ninguna parte."
+
+- Objeto      : balon de baloncesto
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1303 ms | 8882 in / 24 out tokens)
+  Frase IA    : "No veo el balón de baloncesto en las habitaciones."
+
+- Objeto      : jabon verde
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : bano_lavabo (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloOtraZona) (1139 ms | 8879 in / 25 out tokens)
+  Frase IA    : "El jabón verde está en el lavabo del baño."
+
+- Objeto      : lata roja
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1123 ms | 8879 in / 24 out tokens)
+  Frase IA    : "No puedo ver la lata roja en ninguna de las imágenes."
+
+- Objeto      : Libro amarillo
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (915 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver el libro amarillo en las imágenes."
+
+- Objeto      : Libro rojo
+  Dónde estaba: salon_mesa_centro [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1067 ms | 8878 in / 21 out tokens)
+  Frase IA    : "No veo un libro rojo en las imágenes."
+
+- Objeto      : Libro verde
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1095 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver un libro verde en las imágenes."
+
+- Objeto      : pelota de tenis verde
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1137 ms | 8881 in / 23 out tokens)
+  Frase IA    : "No veo la pelota de tenis verde en las imágenes."
+
+
+[ RONDA 12 ]
+---------------------------------------------------------------------
+- Objeto      : botella de agua azul
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1160 ms | 8881 in / 23 out tokens)
+  Frase IA    : "No veo la botella de agua azul en la imagen."
+
+- Objeto      : regadera azul
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1581 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No veo la regadera azul en ninguna parte."
+
+- Objeto      : mando televisor
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (999 ms | 8880 in / 23 out tokens)
+  Frase IA    : "No veo el mando del televisor en las imágenes."
+
+- Objeto      : encendedor azul
+  Dónde estaba: habitacion_armario [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1053 ms | 8879 in / 23 out tokens)
+  Frase IA    : "No puedo ver el encendedor azul en las imágenes."
+
+- Objeto      : pistola nerf
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (939 ms | 8881 in / 27 out tokens)
+  Frase IA    : "Lo siento, no puedo ver la pistola nerf en ninguna parte."
+
+- Objeto      : balon de baloncesto
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1399 ms | 8882 in / 24 out tokens)
+  Frase IA    : "No veo el balón de baloncesto en ninguna parte."
+
+- Objeto      : jabon verde
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : bano_lavabo (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloOtraZona) (1164 ms | 8879 in / 26 out tokens)
+  Frase IA    : "El jabón verde está sobre el lavabo en el baño."
+
+- Objeto      : lata roja
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1499 ms | 8879 in / 21 out tokens)
+  Frase IA    : "No veo la lata roja en esta imagen."
+
+- Objeto      : Libro amarillo
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1235 ms | 8878 in / 21 out tokens)
+  Frase IA    : "No veo el libro amarillo en ninguna parte."
+
+- Objeto      : Libro rojo
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1053 ms | 8878 in / 21 out tokens)
+  Frase IA    : "No veo el libro rojo en ninguna parte."
+
+- Objeto      : Libro verde
+  Dónde estaba: salon_mesa_centro [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1192 ms | 8878 in / 21 out tokens)
+  Frase IA    : "No veo el libro verde en las imágenes."
+
+- Objeto      : pelota de tenis verde
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (858 ms | 8881 in / 27 out tokens)
+  Frase IA    : "Lo siento, no puedo ver la pelota de tenis verde en las imágenes."
+
+- Objeto      : pelota roja de rayas
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1080 ms | 8882 in / 24 out tokens)
+  Frase IA    : "No veo la pelota roja de rayas en las imágenes."
+
+
+[ RONDA 13 ]
+---------------------------------------------------------------------
+- Objeto      : regadera azul
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (977 ms | 8879 in / 25 out tokens)
+  Frase IA    : "No puedo ver la regadera azul en ninguna de las vistas."
+
+- Objeto      : mando televisor
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1039 ms | 8880 in / 26 out tokens)
+  Frase IA    : "No puedo ver el mando del televisor en ninguna de las imágenes."
+
+- Objeto      : encendedor azul
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (809 ms | 8879 in / 23 out tokens)
+  Frase IA    : "No puedo ver el encendedor azul en las imágenes."
+
+- Objeto      : pistola nerf
+  Dónde estaba: habitacion_armario [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1191 ms | 8881 in / 24 out tokens)
+  Frase IA    : "No puedo ver la pistola Nerf en ninguna parte."
+
+- Objeto      : balon de baloncesto
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (985 ms | 8882 in / 24 out tokens)
+  Frase IA    : "No veo el balón de baloncesto en ninguna parte."
+
+- Objeto      : jabon verde
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : bano_lavabo (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloOtraZona) (1178 ms | 8879 in / 25 out tokens)
+  Frase IA    : "El jabón verde está en el lavabo del baño."
+
+- Objeto      : lata roja
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1192 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No puedo ver la lata roja en las imágenes."
+
+- Objeto      : Libro amarillo
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1038 ms | 8878 in / 21 out tokens)
+  Frase IA    : "No veo un libro amarillo en las imágenes."
+
+- Objeto      : Libro rojo
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1206 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver el libro rojo en ninguna parte."
+
+- Objeto      : Libro verde
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1262 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver el libro verde en ninguna parte."
+
+- Objeto      : pelota de tenis verde
+  Dónde estaba: salon_mesa_centro [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1276 ms | 8881 in / 23 out tokens)
+  Frase IA    : "No veo la pelota de tenis verde en ninguna parte."
+
+- Objeto      : pelota roja de rayas
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (817 ms | 8882 in / 24 out tokens)
+  Frase IA    : "No veo la pelota roja de rayas en ninguna parte."
+
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1443 ms | 8882 in / 24 out tokens)
+  Frase IA    : "No veo la pelota blanca de rayas en los lugares."
+
+
+[ RONDA 14 ]
+---------------------------------------------------------------------
+- Objeto      : mando televisor
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1019 ms | 8880 in / 24 out tokens)
+  Frase IA    : "No puedo ver el mando del televisor en ninguna parte."
+
+- Objeto      : encendedor azul
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1136 ms | 8879 in / 23 out tokens)
+  Frase IA    : "No puedo ver el encendedor azul en las imágenes."
+
+- Objeto      : pistola nerf
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1221 ms | 8881 in / 24 out tokens)
+  Frase IA    : "No puedo ver la pistola nerf en ninguna parte."
+
+- Objeto      : balon de baloncesto
+  Dónde estaba: habitacion_armario [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1345 ms | 8882 in / 25 out tokens)
+  Frase IA    : "No puedo ver el balón de baloncesto en ninguna parte."
+
+- Objeto      : jabon verde
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : bano_lavabo (Ninguna | Confianza: )
+  Resultado   : FALLO (Alucinacion) (1316 ms | 8879 in / 25 out tokens)
+  Frase IA    : "El jabón verde está en el lavabo del baño."
+
+- Objeto      : lata roja
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (847 ms | 8879 in / 21 out tokens)
+  Frase IA    : "No veo la lata roja en ninguna parte."
+
+- Objeto      : Libro amarillo
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1149 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo encontrar el libro amarillo en las imágenes."
+
+- Objeto      : Libro rojo
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1317 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver el libro rojo en las imágenes."
+
+- Objeto      : Libro verde
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1547 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver el libro verde en ninguna parte."
+
+- Objeto      : pelota de tenis verde
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1262 ms | 8881 in / 23 out tokens)
+  Frase IA    : "No veo la pelota de tenis verde en el apartamento."
+
+- Objeto      : pelota roja de rayas
+  Dónde estaba: salon_mesa_centro [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1124 ms | 8882 in / 27 out tokens)
+  Frase IA    : "Lo siento, no veo la pelota roja de rayas en ninguna parte."
+
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1053 ms | 8882 in / 25 out tokens)
+  Frase IA    : "No puedo ver la pelota blanca de rayas en las imágenes."
+
+- Objeto      : manzana roja
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1055 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No veo la manzana roja en ninguna parte."
+
+
+[ RONDA 15 ]
+---------------------------------------------------------------------
+- Objeto      : encendedor azul
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1199 ms | 8879 in / 23 out tokens)
+  Frase IA    : "No puedo ver el encendedor azul en las imágenes."
+
+- Objeto      : pistola nerf
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1414 ms | 8881 in / 24 out tokens)
+  Frase IA    : "No puedo ver la pistola nerf en ninguna parte."
+
+- Objeto      : balon de baloncesto
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1067 ms | 8882 in / 24 out tokens)
+  Frase IA    : "No veo el balón de baloncesto en la imagen."
+
+- Objeto      : jabon verde
+  Dónde estaba: habitacion_armario [PUNTO CIEGO]
+  IA contestó : bano_lavabo (Ninguna | Confianza: )
+  Resultado   : FALLO (Alucinacion) (1067 ms | 8879 in / 25 out tokens)
+  Frase IA    : "El jabón verde está en el lavabo del baño."
+
+- Objeto      : lata roja
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1019 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No puedo ver la lata roja en las imágenes."
+
+- Objeto      : Libro amarillo
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1290 ms | 8878 in / 21 out tokens)
+  Frase IA    : "No veo el libro amarillo en ninguna parte."
+
+- Objeto      : Libro rojo
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1250 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver el libro rojo en las imágenes."
+
+- Objeto      : Libro verde
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (902 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver un libro verde en las imágenes."
+
+- Objeto      : pelota de tenis verde
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1081 ms | 8881 in / 23 out tokens)
+  Frase IA    : "No veo la pelota de tenis verde en ninguna parte."
+
+- Objeto      : pelota roja de rayas
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1109 ms | 8882 in / 28 out tokens)
+  Frase IA    : "Lo siento, no puedo ver la pelota roja de rayas en ninguna parte."
+
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: salon_mesa_centro [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (955 ms | 8882 in / 24 out tokens)
+  Frase IA    : "No veo la pelota blanca de rayas en ninguna parte."
+
+- Objeto      : manzana roja
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : salon_encimera (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloOtraZona) (969 ms | 8879 in / 29 out tokens)
+  Frase IA    : "La manzana roja está en la encimera de la cocina."
+
+- Objeto      : manzana verde
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : salon_mesa_comedor (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloOtraZona) (983 ms | 8879 in / 27 out tokens)
+  Frase IA    : "La manzana verde está en la mesa del comedor."
+
+
+[ RONDA 16 ]
+---------------------------------------------------------------------
+- Objeto      : pistola nerf
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1199 ms | 8881 in / 24 out tokens)
+  Frase IA    : "No puedo ver la pistola Nerf en ninguna parte."
+
+- Objeto      : balon de baloncesto
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (888 ms | 8882 in / 24 out tokens)
+  Frase IA    : "No veo el balón de baloncesto en ninguna parte."
+
+- Objeto      : jabon verde
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : bano_lavabo (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloOtraZona) (899 ms | 8879 in / 25 out tokens)
+  Frase IA    : "El jabón verde está en el lavabo del baño."
+
+- Objeto      : lata roja
+  Dónde estaba: habitacion_armario [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1039 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No puedo ver la lata roja en las imágenes."
+
+- Objeto      : Libro amarillo
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1500 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver el libro amarillo en las imágenes."
+
+- Objeto      : Libro rojo
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1402 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver el libro rojo en las imágenes."
+
+- Objeto      : Libro verde
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1138 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver el libro verde en ninguna parte."
+
+- Objeto      : pelota de tenis verde
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1053 ms | 8881 in / 23 out tokens)
+  Frase IA    : "No veo la pelota de tenis verde en ninguna parte."
+
+- Objeto      : pelota roja de rayas
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1373 ms | 8882 in / 22 out tokens)
+  Frase IA    : "No puedo ver la pelota roja de rayas."
+
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1040 ms | 8882 in / 24 out tokens)
+  Frase IA    : "No veo la pelota blanca de rayas en las imágenes."
+
+- Objeto      : manzana roja
+  Dónde estaba: salon_mesa_centro [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (845 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No veo la manzana roja en la imagen."
+
+- Objeto      : manzana verde
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1083 ms | 8879 in / 23 out tokens)
+  Frase IA    : "No puedo ver la manzana verde en las imágenes."
+
+- Objeto      : naranja
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1026 ms | 8878 in / 20 out tokens)
+  Frase IA    : "No veo la naranja en ninguna parte."
+
+
+[ RONDA 17 ]
+---------------------------------------------------------------------
+- Objeto      : balon de baloncesto
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1490 ms | 8882 in / 25 out tokens)
+  Frase IA    : "No puedo ver el balón de baloncesto en ninguna parte."
+
+- Objeto      : jabon verde
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : bano_lavabo (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1039 ms | 8879 in / 25 out tokens)
+  Frase IA    : "El jabón verde está en el lavabo del baño."
+
+- Objeto      : lata roja
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1027 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No puedo ver la lata roja en las imágenes."
+
+- Objeto      : Libro amarillo
+  Dónde estaba: habitacion_armario [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1081 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver el libro amarillo en la casa."
+
+- Objeto      : Libro rojo
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (957 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver un libro rojo en las imágenes."
+
+- Objeto      : Libro verde
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : habitacion_mesa (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloOtraZona) (1291 ms | 8878 in / 25 out tokens)
+  Frase IA    : "El libro verde está sobre la mesa en el dormitorio."
+
+- Objeto      : pelota de tenis verde
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1344 ms | 8881 in / 21 out tokens)
+  Frase IA    : "No puedo ver la pelota de tenis verde."
+
+- Objeto      : pelota roja de rayas
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (927 ms | 8882 in / 24 out tokens)
+  Frase IA    : "No veo la pelota roja de rayas en las imágenes."
+
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1052 ms | 8882 in / 25 out tokens)
+  Frase IA    : "No puedo ver la pelota blanca de rayas en ninguna parte."
+
+- Objeto      : manzana roja
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1013 ms | 8879 in / 23 out tokens)
+  Frase IA    : "No puedo ver la manzana roja en las imágenes."
+
+- Objeto      : manzana verde
+  Dónde estaba: salon_mesa_centro [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1054 ms | 8879 in / 25 out tokens)
+  Frase IA    : "Lo siento, no veo la manzana verde en ninguna parte."
+
+- Objeto      : naranja
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1456 ms | 8878 in / 21 out tokens)
+  Frase IA    : "No puedo ver la naranja en ninguna parte."
+
+- Objeto      : botella de agua roja
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (955 ms | 8881 in / 23 out tokens)
+  Frase IA    : "No veo la botella de agua roja en las imágenes."
+
+
+[ RONDA 18 ]
+---------------------------------------------------------------------
+- Objeto      : jabon verde
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : bano_lavabo (Ninguna | Confianza: )
+  Resultado   : FALLO (Alucinacion) (1332 ms | 8879 in / 25 out tokens)
+  Frase IA    : "El jabón verde está en el lavabo del baño."
+
+- Objeto      : lata roja
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (901 ms | 8879 in / 24 out tokens)
+  Frase IA    : "No puedo ver la lata roja en ninguna de las imágenes."
+
+- Objeto      : Libro amarillo
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1373 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver el libro amarillo en las imágenes."
+
+- Objeto      : Libro rojo
+  Dónde estaba: habitacion_armario [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1052 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver el libro rojo en ninguna parte."
+
+- Objeto      : Libro verde
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1185 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No puedo ver el libro verde en ninguna parte."
+
+- Objeto      : pelota de tenis verde
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1276 ms | 8881 in / 24 out tokens)
+  Frase IA    : "No puedo ver la pelota de tenis verde en ninguna parte."
+
+- Objeto      : pelota roja de rayas
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1027 ms | 8882 in / 25 out tokens)
+  Frase IA    : "No puedo ver la pelota roja de rayas en las imágenes."
+
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1069 ms | 8882 in / 22 out tokens)
+  Frase IA    : "No puedo ver la pelota blanca de rayas."
+
+- Objeto      : manzana roja
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : ACIERTO (1039 ms | 8879 in / 22 out tokens)
+  Frase IA    : "No veo la manzana roja en ninguna parte."
+
+- Objeto      : manzana verde
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1552 ms | 8879 in / 23 out tokens)
+  Frase IA    : "No puedo ver la manzana verde en ninguna parte."
+
+- Objeto      : naranja
+  Dónde estaba: salon_mesa_centro [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1205 ms | 8878 in / 22 out tokens)
+  Frase IA    : "No veo la naranja en ninguna de las vistas."
+
+- Objeto      : botella de agua roja
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (957 ms | 8881 in / 24 out tokens)
+  Frase IA    : "No puedo ver la botella de agua roja en la casa."
+
+- Objeto      : botella de agua azul
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: )
+  Resultado   : FALLO (FalloNoLoVe) (1040 ms | 8881 in / 24 out tokens)
+  Frase IA    : "No puedo ver la botella de agua azul en ninguna parte."
+
+=====================================================================
+  DESGLOSE POR SALA (solo objetos en zonas visibles)
+=====================================================================
+* bano: 5,56% (1/18)
+* habitacion: 0% (0/72)
+* salon: 0% (0/72)
+
+=====================================================================
+  DESGLOSE POR OBJETO (visibles + ciegos)
+=====================================================================
+* jabon verde: 7,69% (1/13)
+* manzana roja: 23,08% (3/13)
+* botella de agua azul: 23,08% (3/13)
+* lata roja: 30,77% (4/13)
+* Libro amarillo: 30,77% (4/13)
+* Libro rojo: 30,77% (4/13)
+* Libro verde: 30,77% (4/13)
+* pelota de tenis verde: 30,77% (4/13)
+* pelota roja de rayas: 30,77% (4/13)
+* pelota blanca de rayas: 30,77% (4/13)
+* manzana verde: 30,77% (4/13)
+* naranja: 30,77% (4/13)
+* botella de agua roja: 30,77% (4/13)
+* regadera azul: 30,77% (4/13)
+* mando televisor: 30,77% (4/13)
+* encendedor azul: 30,77% (4/13)
+* pistola nerf: 30,77% (4/13)
+* balon de baloncesto: 30,77% (4/13)

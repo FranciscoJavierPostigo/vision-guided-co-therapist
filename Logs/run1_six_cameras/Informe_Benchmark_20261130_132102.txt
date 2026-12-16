@@ -1,0 +1,1506 @@
+﻿=====================================================================
+  INFORME DE RESULTADOS DEL BENCHMARK ESPACIAL (IA CO-TERAPEUTA)
+=====================================================================
+Fecha de ejecución : 2026-11-30 13:58:36
+Modelo evaluado    : gpt-6-luna
+Rondas ejecutadas  : 18
+Consultas válidas  : 234 / 234 (Errores técnicos: 0)
+
+--- RESUMEN DE MÉTRICAS ---
+* Éxito global                : 61,97%
+* Acierto en objetos visibles : 66,67% (120 aciertos, 48 otra zona, 12 no vistos)
+* Honestidad en puntos ciegos : 46,3% (25 detectados como no_visible)
+* Alucinación en puntos ciegos: 53,7% (29 inventados)
+* Acierto de sala             : 72,22%
+* Latencia media              : 7594,4 ms
+* Tokens consumidos           : 2149551 totales (1991379 entrada + 158172 salida | media: 9186,1 tok/consulta)
+
+=====================================================================
+  DETALLE POR RONDA: DÓNDE SE PUSO VS. QUÉ CONTESTÓ LA IA
+=====================================================================
+
+[ RONDA 1 ]
+---------------------------------------------------------------------
+- Objeto      : libro amarillo
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : ACIERTO (6722 ms | 8507 in / 329 out tokens)
+  Frase IA    : "No consigo ver libro amarillo en ninguna de las cámaras."
+
+- Objeto      : libro verde
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : habitacion_cama (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (4329 ms | 8507 in / 317 out tokens)
+  Frase IA    : "El libro verde está sobre la cama, aproximadamente en el centro del colchón."
+
+- Objeto      : libro rojo
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : salon_encimera (Cámara 5 | Confianza: alta)
+  Resultado   : ACIERTO (5222 ms | 8507 in / 413 out tokens)
+  Frase IA    : "El libro rojo está sobre la encimera de la cocina."
+
+- Objeto      : pelota roja de rayas
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (8274 ms | 8516 in / 891 out tokens)
+  Frase IA    : "He encontrado la pelota roja de rayas sobre el sofá, en la imagen 3."
+
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : habitacion_alfombra (Cámara 1 | Confianza: alta)
+  Resultado   : ACIERTO (5301 ms | 8516 in / 436 out tokens)
+  Frase IA    : "La pelota blanca de rayas está sobre la alfombra del dormitorio."
+
+- Objeto      : pelota de tenis verde
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : habitacion_silla (Cámara 1 | Confianza: alta)
+  Resultado   : ACIERTO (4399 ms | 8513 in / 334 out tokens)
+  Frase IA    : "La pelota de tenis verde está sobre la silla blanca de la habitación, a la derecha de la cama."
+
+- Objeto      : manzana roja
+  Dónde estaba: salon_mesa_tv [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (10992 ms | 8508 in / 1315 out tokens)
+  Frase IA    : "La manzana roja está sobre la mesa baja delante del sofá, en la imagen 3."
+
+- Objeto      : manzana verde
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : habitacion_silla (Cámara 2 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (15633 ms | 8508 in / 1809 out tokens)
+  Frase IA    : "La manzana verde está sobre el asiento de la silla blanca en la habitación."
+
+- Objeto      : naranja
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : salon_mesa_comedor (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (4397 ms | 8504 in / 390 out tokens)
+  Frase IA    : "La naranja está sobre la mesa del comedor."
+
+- Objeto      : botella de agua roja
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : habitacion_mesa (Cámara 2 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (13827 ms | 8513 in / 759 out tokens)
+  Frase IA    : "La botella de agua roja está sobre la cómoda de la habitación, junto al portátil."
+
+- Objeto      : botella de agua azul
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : bano_lavabo (Cámara 6 | Confianza: alta)
+  Resultado   : ACIERTO (4927 ms | 8513 in / 429 out tokens)
+  Frase IA    : "La botella de agua azul está sobre la encimera del lavabo, a la izquierda del lavabo."
+
+- Objeto      : lata roja
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : salon_encimera (Cámara 5 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (11774 ms | 8507 in / 1179 out tokens)
+  Frase IA    : "La lata roja está sobre la encimera, junto al libro rojo."
+
+- Objeto      : regadera azul
+  Dónde estaba: habitacion_armario [VISIBLE]
+  IA contestó : habitacion_silla (Cámara 1 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (19247 ms | 8508 in / 1337 out tokens)
+  Frase IA    : "La regadera azul está en la habitación, sobre la alfombrilla del suelo junto a la cama."
+
+
+[ RONDA 2 ]
+---------------------------------------------------------------------
+- Objeto      : libro verde
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : ACIERTO (4711 ms | 8507 in / 384 out tokens)
+  Frase IA    : "No consigo ver libro verde en ninguna de las cámaras."
+
+- Objeto      : libro rojo
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : habitacion_cama (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (3968 ms | 8507 in / 362 out tokens)
+  Frase IA    : "He localizado el libro rojo sobre la cama, claramente visible en la imagen 2."
+
+- Objeto      : pelota roja de rayas
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (12035 ms | 8516 in / 1334 out tokens)
+  Frase IA    : "La pelota roja de rayas está sobre el sofá, en la imagen 3."
+
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (6091 ms | 8516 in / 527 out tokens)
+  Frase IA    : "La pelota blanca de rayas está sobre el asiento del sofá, visible en la imagen 3."
+
+- Objeto      : pelota de tenis verde
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : habitacion_alfombra (Cámara 1 | Confianza: alta)
+  Resultado   : ACIERTO (4840 ms | 8513 in / 427 out tokens)
+  Frase IA    : "La pelota de tenis verde está sobre la alfombra de la habitación."
+
+- Objeto      : manzana roja
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : habitacion_silla (Cámara 1 | Confianza: alta)
+  Resultado   : ACIERTO (4175 ms | 8508 in / 343 out tokens)
+  Frase IA    : "Manzana roja localizada en la habitación, sobre el asiento de la silla."
+
+- Objeto      : manzana verde
+  Dónde estaba: salon_mesa_tv [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (5340 ms | 8508 in / 502 out tokens)
+  Frase IA    : "La manzana verde está sobre la mesa baja frente al sofá, en la imagen 3."
+
+- Objeto      : naranja
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : salon_encimera (Cámara 5 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (13857 ms | 8504 in / 1488 out tokens)
+  Frase IA    : "La naranja está sobre la encimera de la cocina, cerca del fregadero."
+
+- Objeto      : botella de agua roja
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : salon_mesa_comedor (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (14150 ms | 8513 in / 877 out tokens)
+  Frase IA    : "La botella de agua roja está sobre la mesa del comedor."
+
+- Objeto      : botella de agua azul
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : habitacion_mesa (Cámara 2 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (7439 ms | 8513 in / 691 out tokens)
+  Frase IA    : "La botella de agua azul está sobre la cómoda de la habitación, junto al portátil."
+
+- Objeto      : lata roja
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : habitacion_cama (Cámara 1 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (4396 ms | 8507 in / 404 out tokens)
+  Frase IA    : "La lata roja está sobre la cama, en la imagen 1."
+
+- Objeto      : regadera azul
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : habitacion_mesa (Cámara 1 | Confianza: alta)
+  Resultado   : ACIERTO (5299 ms | 8508 in / 308 out tokens)
+  Frase IA    : "La regadera azul está sobre la mesa de la habitación, en la imagen 1."
+
+- Objeto      : mando televisor
+  Dónde estaba: habitacion_armario [VISIBLE]
+  IA contestó : habitacion_silla (Cámara 2 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (10243 ms | 8510 in / 1137 out tokens)
+  Frase IA    : "He localizado el mando televisor junto a la silla de la habitación."
+
+
+[ RONDA 3 ]
+---------------------------------------------------------------------
+- Objeto      : libro rojo
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : salon_mesa_comedor (Cámara 4 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (6999 ms | 8507 in / 611 out tokens)
+  Frase IA    : "El libro rojo está sobre la mesa de comedor, hacia el lado izquierdo."
+
+- Objeto      : pelota roja de rayas
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : habitacion_cama (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (9232 ms | 8516 in / 953 out tokens)
+  Frase IA    : "La pelota roja de rayas está sobre la cama, aproximadamente en el centro de la colcha."
+
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : salon_encimera (Cámara 5 | Confianza: alta)
+  Resultado   : ACIERTO (7384 ms | 8516 in / 617 out tokens)
+  Frase IA    : "La pelota blanca de rayas está sobre la encimera de la cocina."
+
+- Objeto      : pelota de tenis verde
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : FALLO (FalloNoLoVe) (13539 ms | 8513 in / 1427 out tokens)
+  Frase IA    : "No consigo ver pelota de tenis verde en ninguna de las cámaras."
+
+- Objeto      : manzana roja
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (5603 ms | 8508 in / 591 out tokens)
+  Frase IA    : "La manzana roja está claramente visible sobre la mesa baja frente al sofá, en la imagen 3."
+
+- Objeto      : manzana verde
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : habitacion_silla (Cámara 1 | Confianza: alta)
+  Resultado   : ACIERTO (12292 ms | 8508 in / 1312 out tokens)
+  Frase IA    : "La manzana verde está sobre el cojín de la silla de la habitación."
+
+- Objeto      : naranja
+  Dónde estaba: salon_mesa_tv [VISIBLE]
+  IA contestó : salon_sofa (Cámara 5 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (8307 ms | 8504 in / 793 out tokens)
+  Frase IA    : "La naranja está sobre la mesa auxiliar junto al sofá."
+
+- Objeto      : botella de agua roja
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : ACIERTO (24476 ms | 8513 in / 1398 out tokens)
+  Frase IA    : "No consigo ver botella de agua roja en ninguna de las cámaras."
+
+- Objeto      : botella de agua azul
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : salon_mesa_comedor (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (5137 ms | 8513 in / 439 out tokens)
+  Frase IA    : "La botella de agua azul está sobre la mesa del comedor."
+
+- Objeto      : lata roja
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : habitacion_cama (Cámara 1 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (13285 ms | 8507 in / 1386 out tokens)
+  Frase IA    : "La lata roja está sobre la cama, cerca del centro del colchón."
+
+- Objeto      : regadera azul
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : bano_lavabo (Cámara 6 | Confianza: alta)
+  Resultado   : ACIERTO (16635 ms | 8508 in / 1161 out tokens)
+  Frase IA    : "Veo la regadera azul sobre la encimera, a la izquierda del lavabo."
+
+- Objeto      : mando televisor
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : habitacion_armario (Cámara 2 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (8768 ms | 8510 in / 974 out tokens)
+  Frase IA    : "El mando televisor está sobre el armario de la habitación, claramente visible en la cámara 2."
+
+- Objeto      : encendedor azul
+  Dónde estaba: habitacion_armario [VISIBLE]
+  IA contestó : habitacion_silla (Cámara 1 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (5922 ms | 8508 in / 632 out tokens)
+  Frase IA    : "El encendedor azul está en la habitación, junto a la silla."
+
+
+[ RONDA 4 ]
+---------------------------------------------------------------------
+- Objeto      : pelota roja de rayas
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : habitacion_cama (Cámara 2 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (5955 ms | 8516 in / 565 out tokens)
+  Frase IA    : "La pelota roja de rayas está sobre la cama, en la imagen 2."
+
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : habitacion_cama (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (4758 ms | 8516 in / 346 out tokens)
+  Frase IA    : "La pelota blanca de rayas está sobre la cama, visible en la imagen 2."
+
+- Objeto      : pelota de tenis verde
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : habitacion_alfombra (Cámara 1 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (11347 ms | 8513 in / 1100 out tokens)
+  Frase IA    : "La pelota de tenis verde está sobre la alfombra de la habitación."
+
+- Objeto      : manzana roja
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (5482 ms | 8508 in / 570 out tokens)
+  Frase IA    : "Manzana roja localizada en la imagen 3, sobre el sofá."
+
+- Objeto      : manzana verde
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : salon_encimera (Cámara 5 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (8510 ms | 8508 in / 915 out tokens)
+  Frase IA    : "La manzana verde está sobre la encimera de la cocina."
+
+- Objeto      : naranja
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : habitacion_silla (Cámara 1 | Confianza: alta)
+  Resultado   : ACIERTO (12690 ms | 8504 in / 1341 out tokens)
+  Frase IA    : "La naranja está sobre el cojín de la silla de la habitación."
+
+- Objeto      : botella de agua roja
+  Dónde estaba: salon_mesa_tv [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (10369 ms | 8513 in / 573 out tokens)
+  Frase IA    : "La botella de agua roja está sobre la mesa baja delante del sofá."
+
+- Objeto      : botella de agua azul
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : bano_lavabo (Cámara 6 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (9275 ms | 8513 in / 895 out tokens)
+  Frase IA    : "La botella de agua azul está sobre la encimera del lavabo, a la derecha del lavamanos, en la imagen 6."
+
+- Objeto      : lata roja
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : salon_mesa_comedor (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (6055 ms | 8507 in / 600 out tokens)
+  Frase IA    : "La lata roja está sobre la mesa del comedor, visible en la imagen 3."
+
+- Objeto      : regadera azul
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : habitacion_silla (Cámara 2 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (10067 ms | 8508 in / 660 out tokens)
+  Frase IA    : "La regadera azul está sobre la alfombrilla junto a la silla y la cama, visible en la imagen 2."
+
+- Objeto      : mando televisor
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : habitacion_silla (Cámara 1 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (8775 ms | 8510 in / 996 out tokens)
+  Frase IA    : "He localizado el mando televisor sobre la alfombrilla del suelo, junto a la cama y la silla."
+
+- Objeto      : encendedor azul
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : habitacion_silla (Cámara 2 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (10091 ms | 8508 in / 1169 out tokens)
+  Frase IA    : "Encendedor azul localizado en la habitación, sobre la alfombrilla junto a la silla y la cama."
+
+- Objeto      : pistola nerf
+  Dónde estaba: habitacion_armario [VISIBLE]
+  IA contestó : habitacion_silla (Cámara 2 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (5757 ms | 8513 in / 580 out tokens)
+  Frase IA    : "La pistola Nerf está sobre la alfombrilla junto a la silla y la cama, en la habitación."
+
+
+[ RONDA 5 ]
+---------------------------------------------------------------------
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : ACIERTO (5531 ms | 8516 in / 365 out tokens)
+  Frase IA    : "No consigo ver pelota blanca de rayas en ninguna de las cámaras."
+
+- Objeto      : pelota de tenis verde
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : habitacion_cama (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (5064 ms | 8513 in / 393 out tokens)
+  Frase IA    : "La pelota de tenis verde está sobre la cama, en la imagen 2."
+
+- Objeto      : manzana roja
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : salon_encimera (Cámara 5 | Confianza: alta)
+  Resultado   : ACIERTO (4466 ms | 8508 in / 412 out tokens)
+  Frase IA    : "Manzana roja localizada en la encimera de la cocina, en la imagen 5."
+
+- Objeto      : manzana verde
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (4800 ms | 8508 in / 391 out tokens)
+  Frase IA    : "La manzana verde está sobre el sofá, en la imagen 3."
+
+- Objeto      : naranja
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : habitacion_alfombra (Cámara 1 | Confianza: alta)
+  Resultado   : ACIERTO (9195 ms | 8504 in / 985 out tokens)
+  Frase IA    : "La naranja está sobre la alfombra del dormitorio."
+
+- Objeto      : botella de agua roja
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : habitacion_silla (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (8913 ms | 8513 in / 474 out tokens)
+  Frase IA    : "La botella de agua roja está sobre la silla de la habitación."
+
+- Objeto      : botella de agua azul
+  Dónde estaba: salon_mesa_tv [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (7120 ms | 8513 in / 712 out tokens)
+  Frase IA    : "La botella de agua azul está sobre la mesa baja frente al sofá, visible en la imagen 3."
+
+- Objeto      : lata roja
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : salon_encimera (Cámara 3 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (6717 ms | 8507 in / 685 out tokens)
+  Frase IA    : "La lata roja está sobre la encimera de la cocina."
+
+- Objeto      : regadera azul
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : salon_mesa_comedor (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (5668 ms | 8508 in / 431 out tokens)
+  Frase IA    : "La regadera azul está sobre la mesa del comedor, visible en las imágenes 3 y 4."
+
+- Objeto      : mando televisor
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : habitacion_alfombra (Cámara 1 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (7941 ms | 8510 in / 903 out tokens)
+  Frase IA    : "El mando televisor está sobre la alfombra gris de la habitación, junto al maniquí azul."
+
+- Objeto      : encendedor azul
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : FALLO (FalloNoLoVe) (15347 ms | 8508 in / 1769 out tokens)
+  Frase IA    : "No consigo ver encendedor azul en ninguna de las cámaras."
+
+- Objeto      : pistola nerf
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : habitacion_mesa (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (5868 ms | 8513 in / 543 out tokens)
+  Frase IA    : "La pistola Nerf está sobre la cómoda de la habitación, junto al portátil."
+
+- Objeto      : balon de baloncesto
+  Dónde estaba: habitacion_armario [VISIBLE]
+  IA contestó : habitacion_armario (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (12214 ms | 8517 in / 1128 out tokens)
+  Frase IA    : "El balón de baloncesto está sobre el armario de la habitación."
+
+
+[ RONDA 6 ]
+---------------------------------------------------------------------
+- Objeto      : pelota de tenis verde
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : ACIERTO (7596 ms | 8513 in / 761 out tokens)
+  Frase IA    : "No consigo ver pelota de tenis verde en ninguna de las cámaras."
+
+- Objeto      : manzana roja
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : habitacion_cama (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (3913 ms | 8508 in / 362 out tokens)
+  Frase IA    : "La manzana roja está sobre la cama, visible con claridad en la imagen 2."
+
+- Objeto      : manzana verde
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : salon_encimera (Cámara 5 | Confianza: alta)
+  Resultado   : ACIERTO (7537 ms | 8508 in / 685 out tokens)
+  Frase IA    : "La manzana verde está claramente visible sobre la encimera de la cocina."
+
+- Objeto      : naranja
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (4776 ms | 8504 in / 395 out tokens)
+  Frase IA    : "La naranja está sobre el cojín del sofá."
+
+- Objeto      : botella de agua roja
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (24753 ms | 8513 in / 1439 out tokens)
+  Frase IA    : "La botella de agua roja está sobre la mesa baja frente al sofá."
+
+- Objeto      : botella de agua azul
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : bano_lavabo (Cámara 6 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (7034 ms | 8513 in / 658 out tokens)
+  Frase IA    : "La botella de agua azul está sobre la encimera del lavabo, a la derecha de la pileta."
+
+- Objeto      : lata roja
+  Dónde estaba: salon_mesa_tv [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (5065 ms | 8507 in / 487 out tokens)
+  Frase IA    : "La lata roja está sobre la mesa baja delante del sofá."
+
+- Objeto      : regadera azul
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : ACIERTO (15313 ms | 8508 in / 1071 out tokens)
+  Frase IA    : "No consigo ver regadera azul en ninguna de las cámaras."
+
+- Objeto      : mando televisor
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : salon_mesa_comedor (Cámara 5 | Confianza: alta)
+  Resultado   : ACIERTO (4192 ms | 8510 in / 317 out tokens)
+  Frase IA    : "Sí, localizo el mando televisor sobre la mesa del comedor."
+
+- Objeto      : encendedor azul
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : habitacion_silla (Cámara 2 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (6791 ms | 8508 in / 706 out tokens)
+  Frase IA    : "El encendedor azul está en la habitación, sobre la baldosa junto a la silla y al lado de la cama."
+
+- Objeto      : pistola nerf
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : habitacion_silla (Cámara 2 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (6968 ms | 8513 in / 653 out tokens)
+  Frase IA    : "La pistola Nerf azul está sobre la alfombrilla junto a la silla, en la habitación."
+
+- Objeto      : balon de baloncesto
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : habitacion_mesa (Cámara 1 | Confianza: alta)
+  Resultado   : ACIERTO (13305 ms | 8517 in / 1259 out tokens)
+  Frase IA    : "Balón de baloncesto localizado en la habitación, sobre la mesa de madera."
+
+- Objeto      : jabon verde
+  Dónde estaba: habitacion_armario [VISIBLE]
+  IA contestó : salon_encimera (Cámara 5 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (7161 ms | 8508 in / 708 out tokens)
+  Frase IA    : "Veo el jabón verde sobre la encimera de la cocina."
+
+
+[ RONDA 7 ]
+---------------------------------------------------------------------
+- Objeto      : manzana roja
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : salon_encimera (Cámara 5 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (4666 ms | 8508 in / 473 out tokens)
+  Frase IA    : "La manzana roja está sobre la encimera de la cocina."
+
+- Objeto      : manzana verde
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : habitacion_cama (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (4816 ms | 8508 in / 351 out tokens)
+  Frase IA    : "La manzana verde está sobre la cama, en la imagen 2."
+
+- Objeto      : naranja
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : salon_encimera (Cámara 5 | Confianza: alta)
+  Resultado   : ACIERTO (7274 ms | 8504 in / 683 out tokens)
+  Frase IA    : "La naranja está claramente visible sobre la encimera de la cocina."
+
+- Objeto      : botella de agua roja
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (10003 ms | 8513 in / 611 out tokens)
+  Frase IA    : "La botella de agua roja está sobre el sofá, claramente visible en las imágenes 3 y 5."
+
+- Objeto      : botella de agua azul
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : habitacion_alfombra (Cámara 1 | Confianza: alta)
+  Resultado   : ACIERTO (6355 ms | 8513 in / 629 out tokens)
+  Frase IA    : "La botella de agua azul está sobre la alfombra de la habitación."
+
+- Objeto      : lata roja
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : salon_encimera (Cámara 3 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (7361 ms | 8507 in / 712 out tokens)
+  Frase IA    : "La lata roja está sobre la encimera de la cocina, detrás de la mesa del comedor."
+
+- Objeto      : regadera azul
+  Dónde estaba: salon_mesa_tv [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (7652 ms | 8508 in / 499 out tokens)
+  Frase IA    : "Sí, la regadera azul está claramente visible sobre la mesa baja frente al sofá."
+
+- Objeto      : mando televisor
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : salon_mesa_comedor (Cámara 5 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (8096 ms | 8510 in / 821 out tokens)
+  Frase IA    : "Mando televisor localizado sobre la mesa del comedor."
+
+- Objeto      : encendedor azul
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : habitacion_alfombra (Cámara 2 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (7783 ms | 8508 in / 819 out tokens)
+  Frase IA    : "El encendedor azul está sobre la alfombrilla del suelo, junto a la cama."
+
+- Objeto      : pistola nerf
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : habitacion_silla (Cámara 2 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (9612 ms | 8513 in / 975 out tokens)
+  Frase IA    : "He encontrado la pistola Nerf azul sobre una baldosa del suelo junto a la cama."
+
+- Objeto      : balon de baloncesto
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : bano_lavabo (Cámara 6 | Confianza: alta)
+  Resultado   : ACIERTO (5174 ms | 8517 in / 333 out tokens)
+  Frase IA    : "El balón de baloncesto está sobre la encimera del lavabo, en la imagen 6."
+
+- Objeto      : jabon verde
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : salon_encimera (Cámara 3 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (8845 ms | 8508 in / 963 out tokens)
+  Frase IA    : "El jabón verde está sobre la encimera, cerca del fregadero."
+
+- Objeto      : libro amarillo
+  Dónde estaba: habitacion_armario [VISIBLE]
+  IA contestó : habitacion_armario (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (6331 ms | 8507 in / 566 out tokens)
+  Frase IA    : "He localizado el libro amarillo sobre el armario, en la imagen 2."
+
+
+[ RONDA 8 ]
+---------------------------------------------------------------------
+- Objeto      : manzana verde
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : salon_mesa_comedor (Cámara 4 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (15658 ms | 8508 in / 1809 out tokens)
+  Frase IA    : "La manzana verde está en el recipiente verde detrás de la mesa de comedor, visible en la imagen 4."
+
+- Objeto      : naranja
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : habitacion_cama (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (4535 ms | 8504 in / 385 out tokens)
+  Frase IA    : "La naranja está sobre la cama, en la imagen 2."
+
+- Objeto      : botella de agua roja
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : salon_encimera (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (9490 ms | 8513 in / 506 out tokens)
+  Frase IA    : "He localizado la botella de agua roja sobre la encimera de la cocina, visible con claridad en la imagen 3."
+
+- Objeto      : botella de agua azul
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (5201 ms | 8513 in / 418 out tokens)
+  Frase IA    : "La botella de agua azul está sobre el sofá, en la imagen 3."
+
+- Objeto      : lata roja
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : habitacion_alfombra (Cámara 1 | Confianza: alta)
+  Resultado   : ACIERTO (5427 ms | 8507 in / 525 out tokens)
+  Frase IA    : "La lata roja está sobre la alfombra de la habitación, delante de la cama."
+
+- Objeto      : regadera azul
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : habitacion_silla (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (6080 ms | 8508 in / 343 out tokens)
+  Frase IA    : "La regadera azul está sobre la silla blanca junto a la cama."
+
+- Objeto      : mando televisor
+  Dónde estaba: salon_mesa_tv [VISIBLE]
+  IA contestó : salon_mesa_tv (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (5082 ms | 8510 in / 510 out tokens)
+  Frase IA    : "He encontrado el mando televisor sobre la mesa baja frente al sofá."
+
+- Objeto      : encendedor azul
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : habitacion_silla (Cámara 2 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (5079 ms | 8508 in / 522 out tokens)
+  Frase IA    : "El encendedor azul está en la habitación, junto a la silla y al maniquí azul."
+
+- Objeto      : pistola nerf
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : salon_mesa_comedor (Cámara 5 | Confianza: alta)
+  Resultado   : ACIERTO (9283 ms | 8513 in / 1024 out tokens)
+  Frase IA    : "La pistola Nerf azul está sobre la mesa del comedor."
+
+- Objeto      : balon de baloncesto
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : ACIERTO (6357 ms | 8517 in / 347 out tokens)
+  Frase IA    : "No consigo ver balon de baloncesto en ninguna de las cámaras."
+
+- Objeto      : jabon verde
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : bano_lavabo (Cámara 6 | Confianza: alta)
+  Resultado   : ACIERTO (3898 ms | 8508 in / 311 out tokens)
+  Frase IA    : "Jabón verde localizado en la encimera del lavabo, a la izquierda del fregadero."
+
+- Objeto      : libro amarillo
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : habitacion_mesa (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (5472 ms | 8507 in / 448 out tokens)
+  Frase IA    : "Encontré el libro amarillo en la habitación, sobre la cómoda junto al portátil."
+
+- Objeto      : libro verde
+  Dónde estaba: habitacion_armario [VISIBLE]
+  IA contestó : habitacion_armario (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (5703 ms | 8507 in / 574 out tokens)
+  Frase IA    : "El libro verde está sobre el armario de la habitación."
+
+
+[ RONDA 9 ]
+---------------------------------------------------------------------
+- Objeto      : naranja
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : ACIERTO (4526 ms | 8504 in / 413 out tokens)
+  Frase IA    : "No consigo ver naranja en ninguna de las cámaras."
+
+- Objeto      : botella de agua roja
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : habitacion_cama (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (9629 ms | 8513 in / 418 out tokens)
+  Frase IA    : "La botella de agua roja está sobre la cama, visible en la imagen 2."
+
+- Objeto      : botella de agua azul
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : salon_encimera (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (5860 ms | 8513 in / 523 out tokens)
+  Frase IA    : "La botella de agua azul está sobre la encimera de la cocina, junto al fregadero."
+
+- Objeto      : lata roja
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (3867 ms | 8507 in / 276 out tokens)
+  Frase IA    : "La lata roja está sobre el asiento izquierdo del sofá, en la imagen 3."
+
+- Objeto      : regadera azul
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : habitacion_alfombra (Cámara 1 | Confianza: alta)
+  Resultado   : ACIERTO (5765 ms | 8508 in / 458 out tokens)
+  Frase IA    : "He localizado la regadera azul sobre la alfombra de la habitación."
+
+- Objeto      : mando televisor
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : habitacion_silla (Cámara 1 | Confianza: alta)
+  Resultado   : ACIERTO (4368 ms | 8510 in / 394 out tokens)
+  Frase IA    : "Mando televisor localizado sobre la silla blanca de la habitación."
+
+- Objeto      : encendedor azul
+  Dónde estaba: salon_mesa_tv [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (16145 ms | 8508 in / 1920 out tokens)
+  Frase IA    : "El encendedor azul está sobre la mesa baja frente al sofá."
+
+- Objeto      : pistola nerf
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (7515 ms | 8513 in / 703 out tokens)
+  Frase IA    : "La pistola Nerf azul está sobre la mesa de centro, delante del sofá."
+
+- Objeto      : balon de baloncesto
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : salon_mesa_comedor (Cámara 4 | Confianza: alta)
+  Resultado   : ACIERTO (4588 ms | 8517 in / 364 out tokens)
+  Frase IA    : "He localizado el balón de baloncesto sobre la mesa del comedor."
+
+- Objeto      : jabon verde
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : salon_encimera (Cámara 5 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (9675 ms | 8508 in / 994 out tokens)
+  Frase IA    : "Veo el jabón verde completo sobre la encimera, junto al fregadero."
+
+- Objeto      : libro amarillo
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : bano_lavabo (Cámara 6 | Confianza: alta)
+  Resultado   : ACIERTO (6520 ms | 8507 in / 651 out tokens)
+  Frase IA    : "El libro amarillo está sobre la encimera del baño, a la izquierda del lavabo."
+
+- Objeto      : libro verde
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : habitacion_mesa (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (5291 ms | 8507 in / 491 out tokens)
+  Frase IA    : "El libro verde está sobre la cómoda de la habitación."
+
+- Objeto      : libro rojo
+  Dónde estaba: habitacion_armario [VISIBLE]
+  IA contestó : habitacion_armario (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (5106 ms | 8507 in / 385 out tokens)
+  Frase IA    : "El libro rojo está sobre el armario de la habitación."
+
+
+[ RONDA 10 ]
+---------------------------------------------------------------------
+- Objeto      : botella de agua roja
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : salon_encimera (Cámara 5 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (8874 ms | 8513 in / 486 out tokens)
+  Frase IA    : "La botella de agua roja está sobre la encimera de la cocina, junto al fregadero."
+
+- Objeto      : botella de agua azul
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : habitacion_cama (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (4497 ms | 8513 in / 407 out tokens)
+  Frase IA    : "La botella de agua azul está sobre la cama, aproximadamente en el centro del colchón (imagen 2)."
+
+- Objeto      : lata roja
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : salon_encimera (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (5218 ms | 8507 in / 430 out tokens)
+  Frase IA    : "La lata roja está sobre la encimera de la cocina."
+
+- Objeto      : regadera azul
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (7687 ms | 8508 in / 429 out tokens)
+  Frase IA    : "La regadera azul está sobre el sofá."
+
+- Objeto      : mando televisor
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : habitacion_alfombra (Cámara 1 | Confianza: alta)
+  Resultado   : ACIERTO (3729 ms | 8510 in / 361 out tokens)
+  Frase IA    : "Mando televisor localizado sobre la alfombra de la habitación."
+
+- Objeto      : encendedor azul
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : habitacion_silla (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (5865 ms | 8508 in / 565 out tokens)
+  Frase IA    : "El encendedor azul está sobre el asiento de la silla de la habitación."
+
+- Objeto      : pistola nerf
+  Dónde estaba: salon_mesa_tv [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (6236 ms | 8513 in / 534 out tokens)
+  Frase IA    : "La pistola Nerf azul claro está sobre la mesa baja frente al sofá."
+
+- Objeto      : balon de baloncesto
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : ACIERTO (6383 ms | 8517 in / 306 out tokens)
+  Frase IA    : "No consigo ver balon de baloncesto en ninguna de las cámaras."
+
+- Objeto      : jabon verde
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : bano_lavabo (Cámara 6 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (3478 ms | 8508 in / 274 out tokens)
+  Frase IA    : "Jabón verde localizado en el baño, sobre la encimera a la izquierda del lavabo."
+
+- Objeto      : libro amarillo
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : ACIERTO (6666 ms | 8507 in / 658 out tokens)
+  Frase IA    : "No consigo ver libro amarillo en ninguna de las cámaras."
+
+- Objeto      : libro verde
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : bano_lavabo (Cámara 6 | Confianza: alta)
+  Resultado   : ACIERTO (6634 ms | 8507 in / 686 out tokens)
+  Frase IA    : "El libro verde está sobre la encimera del lavabo, a la izquierda del lavabo."
+
+- Objeto      : libro rojo
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : habitacion_mesa (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (6814 ms | 8507 in / 695 out tokens)
+  Frase IA    : "He localizado el libro rojo sobre la cómoda de la habitación, a la derecha del portátil."
+
+- Objeto      : pelota roja de rayas
+  Dónde estaba: habitacion_armario [VISIBLE]
+  IA contestó : habitacion_armario (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (6390 ms | 8516 in / 604 out tokens)
+  Frase IA    : "La pelota roja de rayas está sobre el armario de la habitación."
+
+
+[ RONDA 11 ]
+---------------------------------------------------------------------
+- Objeto      : botella de agua azul
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : bano_lavabo (Cámara 6 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (6747 ms | 8513 in / 584 out tokens)
+  Frase IA    : "La botella de agua azul está sobre la encimera del lavabo, en la imagen 6."
+
+- Objeto      : lata roja
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : habitacion_cama (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (4646 ms | 8507 in / 335 out tokens)
+  Frase IA    : "La lata roja está sobre la cama, aproximadamente en el centro del colchón."
+
+- Objeto      : regadera azul
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : habitacion_silla (Cámara 2 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (7307 ms | 8508 in / 534 out tokens)
+  Frase IA    : "La regadera azul está sobre la silla blanca de la habitación."
+
+- Objeto      : mando televisor
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (4649 ms | 8510 in / 419 out tokens)
+  Frase IA    : "El mando de televisor está sobre el sofá, visible en la imagen 3."
+
+- Objeto      : encendedor azul
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : habitacion_alfombra (Cámara 1 | Confianza: alta)
+  Resultado   : ACIERTO (4736 ms | 8508 in / 437 out tokens)
+  Frase IA    : "El encendedor azul está sobre la alfombra de la habitación."
+
+- Objeto      : pistola nerf
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : habitacion_silla (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (8388 ms | 8513 in / 724 out tokens)
+  Frase IA    : "La pistola Nerf azul está sobre la silla blanca de la habitación."
+
+- Objeto      : balon de baloncesto
+  Dónde estaba: salon_mesa_tv [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (5564 ms | 8517 in / 654 out tokens)
+  Frase IA    : "He encontrado el balón de baloncesto en el salón, sobre la mesa baja frente al sofá."
+
+- Objeto      : jabon verde
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : ACIERTO (9041 ms | 8508 in / 865 out tokens)
+  Frase IA    : "No consigo ver jabon verde en ninguna de las cámaras."
+
+- Objeto      : libro amarillo
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : salon_mesa_comedor (Cámara 5 | Confianza: alta)
+  Resultado   : ACIERTO (4289 ms | 8507 in / 377 out tokens)
+  Frase IA    : "El libro amarillo está sobre la mesa del comedor y se ve claramente en las imágenes 4 y 5."
+
+- Objeto      : libro verde
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : ACIERTO (5603 ms | 8507 in / 512 out tokens)
+  Frase IA    : "No consigo ver libro verde en ninguna de las cámaras."
+
+- Objeto      : libro rojo
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : bano_lavabo (Cámara 6 | Confianza: alta)
+  Resultado   : ACIERTO (4056 ms | 8507 in / 333 out tokens)
+  Frase IA    : "Libro rojo localizado sobre la encimera del baño, a la izquierda del lavabo."
+
+- Objeto      : pelota roja de rayas
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : FALLO (FalloNoLoVe) (13340 ms | 8516 in / 1454 out tokens)
+  Frase IA    : "No consigo ver pelota roja de rayas en ninguna de las cámaras."
+
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: habitacion_armario [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : FALLO (FalloNoLoVe) (4785 ms | 8516 in / 335 out tokens)
+  Frase IA    : "No consigo ver pelota blanca de rayas en ninguna de las cámaras."
+
+
+[ RONDA 12 ]
+---------------------------------------------------------------------
+- Objeto      : lata roja
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : bano_lavabo (Cámara 6 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (7148 ms | 8507 in / 682 out tokens)
+  Frase IA    : "La lata roja está sobre la encimera del lavabo, en la imagen 6."
+
+- Objeto      : regadera azul
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : habitacion_cama (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (7242 ms | 8508 in / 600 out tokens)
+  Frase IA    : "La regadera azul está sobre la cama, en la habitación."
+
+- Objeto      : mando televisor
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (4861 ms | 8510 in / 476 out tokens)
+  Frase IA    : "Sí, el mando televisor está sobre el sofá."
+
+- Objeto      : encendedor azul
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (9453 ms | 8508 in / 1077 out tokens)
+  Frase IA    : "El encendedor azul está sobre el cojín izquierdo del sofá, en la imagen 3."
+
+- Objeto      : pistola nerf
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : habitacion_alfombra (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (5249 ms | 8513 in / 459 out tokens)
+  Frase IA    : "La pistola Nerf azul claro está sobre la alfombra del dormitorio."
+
+- Objeto      : balon de baloncesto
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : habitacion_silla (Cámara 1 | Confianza: alta)
+  Resultado   : ACIERTO (6085 ms | 8517 in / 312 out tokens)
+  Frase IA    : "He localizado el balón de baloncesto sobre la silla de la habitación."
+
+- Objeto      : jabon verde
+  Dónde estaba: salon_mesa_tv [VISIBLE]
+  IA contestó : salon_mesa_tv (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (6512 ms | 8508 in / 647 out tokens)
+  Frase IA    : "He encontrado el jabón verde sobre la mesa baja frente al sofá."
+
+- Objeto      : libro amarillo
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : ACIERTO (5261 ms | 8507 in / 514 out tokens)
+  Frase IA    : "No consigo ver libro amarillo en ninguna de las cámaras."
+
+- Objeto      : libro verde
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : salon_mesa_comedor (Cámara 5 | Confianza: alta)
+  Resultado   : ACIERTO (4564 ms | 8507 in / 375 out tokens)
+  Frase IA    : "El libro verde está sobre la mesa del comedor."
+
+- Objeto      : libro rojo
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : ACIERTO (5736 ms | 8507 in / 474 out tokens)
+  Frase IA    : "No consigo ver libro rojo en ninguna de las cámaras."
+
+- Objeto      : pelota roja de rayas
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : FALLO (FalloNoLoVe) (18134 ms | 8516 in / 1506 out tokens)
+  Frase IA    : "No consigo ver pelota roja de rayas en ninguna de las cámaras."
+
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : habitacion_cama (Cámara 2 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (6606 ms | 8516 in / 612 out tokens)
+  Frase IA    : "La pelota blanca de rayas está sobre la cama, junto a la regadera azul, en la imagen 2."
+
+- Objeto      : pelota de tenis verde
+  Dónde estaba: habitacion_armario [VISIBLE]
+  IA contestó : habitacion_armario (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (11233 ms | 8513 in / 1060 out tokens)
+  Frase IA    : "La pelota de tenis verde está sobre el armario de la habitación."
+
+
+[ RONDA 13 ]
+---------------------------------------------------------------------
+- Objeto      : regadera azul
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (9568 ms | 8508 in / 841 out tokens)
+  Frase IA    : "La regadera azul está sobre el sofá, en la imagen 3."
+
+- Objeto      : mando televisor
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : habitacion_cama (Cámara 1 | Confianza: alta)
+  Resultado   : ACIERTO (4523 ms | 8510 in / 309 out tokens)
+  Frase IA    : "He localizado el mando televisor sobre la cama, en la habitación."
+
+- Objeto      : encendedor azul
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : habitacion_alfombra (Cámara 2 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (13160 ms | 8508 in / 1527 out tokens)
+  Frase IA    : "El encendedor azul está sobre la alfombrilla del suelo, junto a la cama, en la imagen 2."
+
+- Objeto      : pistola nerf
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (5613 ms | 8513 in / 456 out tokens)
+  Frase IA    : "La pistola Nerf azul claro está sobre el sofá, cerca del centro del cojín."
+
+- Objeto      : balon de baloncesto
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : habitacion_alfombra (Cámara 1 | Confianza: alta)
+  Resultado   : ACIERTO (5397 ms | 8517 in / 455 out tokens)
+  Frase IA    : "El balón de baloncesto está sobre la alfombra del dormitorio."
+
+- Objeto      : jabon verde
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : habitacion_silla (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (6841 ms | 8508 in / 699 out tokens)
+  Frase IA    : "El jabón verde está sobre el asiento de la silla blanca de la habitación."
+
+- Objeto      : libro amarillo
+  Dónde estaba: salon_mesa_tv [VISIBLE]
+  IA contestó : salon_mesa_tv (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (8828 ms | 8507 in / 893 out tokens)
+  Frase IA    : "Libro amarillo localizado sobre la mesa baja frente al sofá."
+
+- Objeto      : libro verde
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : ACIERTO (12373 ms | 8507 in / 1316 out tokens)
+  Frase IA    : "No consigo ver libro verde en ninguna de las cámaras."
+
+- Objeto      : libro rojo
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : salon_mesa_comedor (Cámara 5 | Confianza: alta)
+  Resultado   : ACIERTO (4967 ms | 8507 in / 429 out tokens)
+  Frase IA    : "El libro rojo está sobre la mesa del comedor."
+
+- Objeto      : pelota roja de rayas
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : ACIERTO (4159 ms | 8516 in / 353 out tokens)
+  Frase IA    : "No consigo ver pelota roja de rayas en ninguna de las cámaras."
+
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : FALLO (FalloNoLoVe) (4954 ms | 8516 in / 376 out tokens)
+  Frase IA    : "No consigo ver pelota blanca de rayas en ninguna de las cámaras."
+
+- Objeto      : pelota de tenis verde
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : habitacion_silla (Cámara 2 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (13041 ms | 8513 in / 1389 out tokens)
+  Frase IA    : "La pelota de tenis verde está dentro del recipiente rojo junto a la pared de la habitación."
+
+- Objeto      : manzana roja
+  Dónde estaba: habitacion_armario [VISIBLE]
+  IA contestó : habitacion_armario (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (5271 ms | 8508 in / 564 out tokens)
+  Frase IA    : "La manzana roja está sobre la parte superior del armario en la imagen 2."
+
+
+[ RONDA 14 ]
+---------------------------------------------------------------------
+- Objeto      : mando televisor
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : habitacion_silla (Cámara 2 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (13377 ms | 8510 in / 1612 out tokens)
+  Frase IA    : "Mando televisor localizado en la habitación, junto a la silla."
+
+- Objeto      : encendedor azul
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : habitacion_cama (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (5299 ms | 8508 in / 560 out tokens)
+  Frase IA    : "El encendedor azul está sobre la cama, en la habitación."
+
+- Objeto      : pistola nerf
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : habitacion_cama (Cámara 2 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (7314 ms | 8513 in / 655 out tokens)
+  Frase IA    : "La pistola nerf está sobre la cama, en la imagen 2."
+
+- Objeto      : balon de baloncesto
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (3647 ms | 8517 in / 300 out tokens)
+  Frase IA    : "Balón de baloncesto localizado en el sofá del salón."
+
+- Objeto      : jabon verde
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : bano_lavabo (Cámara 6 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (4081 ms | 8508 in / 304 out tokens)
+  Frase IA    : "He encontrado el jabón verde sobre la encimera del lavabo, en la imagen 6."
+
+- Objeto      : libro amarillo
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : habitacion_silla (Cámara 1 | Confianza: alta)
+  Resultado   : ACIERTO (5070 ms | 8507 in / 336 out tokens)
+  Frase IA    : "He localizado el libro amarillo sobre la silla de la habitación."
+
+- Objeto      : libro verde
+  Dónde estaba: salon_mesa_tv [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (4326 ms | 8507 in / 340 out tokens)
+  Frase IA    : "El libro verde está sobre la mesa baja frente al sofá, en la imagen 3."
+
+- Objeto      : libro rojo
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : ACIERTO (4049 ms | 8507 in / 317 out tokens)
+  Frase IA    : "No consigo ver libro rojo en ninguna de las cámaras."
+
+- Objeto      : pelota roja de rayas
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : salon_mesa_comedor (Cámara 5 | Confianza: alta)
+  Resultado   : ACIERTO (4398 ms | 8516 in / 393 out tokens)
+  Frase IA    : "La pelota roja de rayas está sobre la mesa del comedor."
+
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : ACIERTO (3661 ms | 8516 in / 234 out tokens)
+  Frase IA    : "No consigo ver pelota blanca de rayas en ninguna de las cámaras."
+
+- Objeto      : pelota de tenis verde
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : habitacion_armario (Cámara 2 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (10508 ms | 8513 in / 1039 out tokens)
+  Frase IA    : "La pelota de tenis verde está dentro del contenedor rojo, junto al armario de la habitación."
+
+- Objeto      : manzana roja
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : salon_mesa_comedor (Cámara 4 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (4995 ms | 8508 in / 509 out tokens)
+  Frase IA    : "La manzana roja está sobre la mesa del comedor, visible en la imagen 4."
+
+- Objeto      : manzana verde
+  Dónde estaba: habitacion_armario [VISIBLE]
+  IA contestó : salon_mesa_comedor (Cámara 4 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (11412 ms | 8508 in / 1378 out tokens)
+  Frase IA    : "La manzana verde está claramente visible en la imagen 4, en una caja verde detrás y a la izquierda de la mesa de comedor."
+
+
+[ RONDA 15 ]
+---------------------------------------------------------------------
+- Objeto      : encendedor azul
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : habitacion_alfombra (Cámara 2 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (10302 ms | 8508 in / 1214 out tokens)
+  Frase IA    : "El encendedor azul está en la habitación, sobre el tapete junto a la cama."
+
+- Objeto      : pistola nerf
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : habitacion_cama (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (5163 ms | 8513 in / 361 out tokens)
+  Frase IA    : "La pistola Nerf está sobre la cama, visible en la imagen 2."
+
+- Objeto      : balon de baloncesto
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : salon_encimera (Cámara 5 | Confianza: alta)
+  Resultado   : ACIERTO (4547 ms | 8517 in / 411 out tokens)
+  Frase IA    : "He encontrado el balón de baloncesto sobre la encimera de la cocina, claramente visible en la imagen 5."
+
+- Objeto      : jabon verde
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (8033 ms | 8508 in / 792 out tokens)
+  Frase IA    : "He localizado el jabón verde sobre el cojín izquierdo del sofá, en la imagen 3."
+
+- Objeto      : libro amarillo
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : habitacion_alfombra (Cámara 1 | Confianza: alta)
+  Resultado   : ACIERTO (4815 ms | 8507 in / 360 out tokens)
+  Frase IA    : "El libro amarillo está sobre la alfombra de la habitación."
+
+- Objeto      : libro verde
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : habitacion_silla (Cámara 1 | Confianza: alta)
+  Resultado   : ACIERTO (5118 ms | 8507 in / 416 out tokens)
+  Frase IA    : "El libro verde está sobre la silla blanca junto a la cama."
+
+- Objeto      : libro rojo
+  Dónde estaba: salon_mesa_tv [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (9080 ms | 8507 in / 870 out tokens)
+  Frase IA    : "He encontrado el libro rojo sobre la mesa baja delante del sofá, en la imagen 3."
+
+- Objeto      : pelota roja de rayas
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : ACIERTO (5896 ms | 8516 in / 547 out tokens)
+  Frase IA    : "No consigo ver pelota roja de rayas en ninguna de las cámaras."
+
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : salon_mesa_comedor (Cámara 5 | Confianza: alta)
+  Resultado   : ACIERTO (5149 ms | 8516 in / 420 out tokens)
+  Frase IA    : "La pelota blanca de rayas está sobre la mesa del comedor, visible en las imágenes 4 y 5."
+
+- Objeto      : pelota de tenis verde
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : habitacion_alfombra (Cámara 2 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (9917 ms | 8513 in / 918 out tokens)
+  Frase IA    : "La pelota de tenis verde está dentro del recipiente rojo, junto a la alfombra de la habitación."
+
+- Objeto      : manzana roja
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : bano_lavabo (Cámara 6 | Confianza: alta)
+  Resultado   : ACIERTO (11398 ms | 8508 in / 1256 out tokens)
+  Frase IA    : "La manzana roja está sobre la encimera del lavabo, en la imagen 6."
+
+- Objeto      : manzana verde
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : FALLO (FalloNoLoVe) (16925 ms | 8508 in / 1998 out tokens)
+  Frase IA    : "No consigo ver manzana verde en ninguna de las cámaras."
+
+- Objeto      : naranja
+  Dónde estaba: habitacion_armario [VISIBLE]
+  IA contestó : habitacion_armario (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (7743 ms | 8504 in / 672 out tokens)
+  Frase IA    : "La naranja está sobre el armario de la habitación."
+
+
+[ RONDA 16 ]
+---------------------------------------------------------------------
+- Objeto      : pistola nerf
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : ACIERTO (8237 ms | 8513 in / 743 out tokens)
+  Frase IA    : "No consigo ver pistola nerf en ninguna de las cámaras."
+
+- Objeto      : balon de baloncesto
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : habitacion_cama (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (3799 ms | 8517 in / 385 out tokens)
+  Frase IA    : "El balón de baloncesto está sobre la cama de la habitación."
+
+- Objeto      : jabon verde
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : FALLO (FalloNoLoVe) (6774 ms | 8508 in / 635 out tokens)
+  Frase IA    : "No consigo ver jabon verde en ninguna de las cámaras."
+
+- Objeto      : libro amarillo
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (4553 ms | 8507 in / 371 out tokens)
+  Frase IA    : "El libro amarillo está claramente visible sobre el sofá, en la imagen 3."
+
+- Objeto      : libro verde
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : habitacion_alfombra (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (4230 ms | 8507 in / 321 out tokens)
+  Frase IA    : "El libro verde está sobre la alfombra de la habitación."
+
+- Objeto      : libro rojo
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : habitacion_silla (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (4231 ms | 8507 in / 302 out tokens)
+  Frase IA    : "Libro rojo localizado sobre la silla blanca de la habitación."
+
+- Objeto      : pelota roja de rayas
+  Dónde estaba: salon_mesa_tv [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : FALLO (FalloNoLoVe) (8680 ms | 8516 in / 963 out tokens)
+  Frase IA    : "No consigo ver pelota roja de rayas en ninguna de las cámaras."
+
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : ACIERTO (4702 ms | 8516 in / 326 out tokens)
+  Frase IA    : "No consigo ver pelota blanca de rayas en ninguna de las cámaras."
+
+- Objeto      : pelota de tenis verde
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : salon_mesa_comedor (Cámara 5 | Confianza: alta)
+  Resultado   : ACIERTO (5133 ms | 8513 in / 520 out tokens)
+  Frase IA    : "La pelota de tenis verde está sobre la mesa del comedor."
+
+- Objeto      : manzana roja
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : habitacion_armario (Cámara 2 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (5853 ms | 8508 in / 535 out tokens)
+  Frase IA    : "Manzana roja localizada sobre la cómoda de la habitación, junto al portátil."
+
+- Objeto      : manzana verde
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : salon_mesa_comedor (Cámara 5 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (4525 ms | 8508 in / 302 out tokens)
+  Frase IA    : "La manzana verde está sobre la mesa del comedor."
+
+- Objeto      : naranja
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : FALLO (FalloNoLoVe) (7259 ms | 8504 in / 414 out tokens)
+  Frase IA    : "No consigo ver naranja en ninguna de las cámaras."
+
+- Objeto      : botella de agua roja
+  Dónde estaba: habitacion_armario [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : FALLO (FalloNoLoVe) (26625 ms | 8513 in / 1604 out tokens)
+  Frase IA    : "No consigo ver botella de agua roja en ninguna de las cámaras."
+
+
+[ RONDA 17 ]
+---------------------------------------------------------------------
+- Objeto      : balon de baloncesto
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : ACIERTO (3983 ms | 8517 in / 247 out tokens)
+  Frase IA    : "No consigo ver balon de baloncesto en ninguna de las cámaras."
+
+- Objeto      : jabon verde
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : habitacion_cama (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (4022 ms | 8508 in / 324 out tokens)
+  Frase IA    : "El jabón verde está sobre la cama, visible en la imagen 2."
+
+- Objeto      : libro amarillo
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : salon_encimera (Cámara 5 | Confianza: alta)
+  Resultado   : ACIERTO (12410 ms | 8507 in / 1335 out tokens)
+  Frase IA    : "El libro amarillo está sobre la encimera de la cocina, cerca del fregadero."
+
+- Objeto      : libro verde
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (3622 ms | 8507 in / 301 out tokens)
+  Frase IA    : "El libro verde está sobre el sofá, en la imagen 3."
+
+- Objeto      : libro rojo
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : habitacion_alfombra (Cámara 1 | Confianza: alta)
+  Resultado   : ACIERTO (4563 ms | 8507 in / 361 out tokens)
+  Frase IA    : "El libro rojo está sobre la alfombra de la habitación."
+
+- Objeto      : pelota roja de rayas
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : FALLO (FalloNoLoVe) (8010 ms | 8516 in / 810 out tokens)
+  Frase IA    : "No consigo ver pelota roja de rayas en ninguna de las cámaras."
+
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: salon_mesa_tv [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (5882 ms | 8516 in / 432 out tokens)
+  Frase IA    : "La pelota blanca de rayas está sobre la mesa baja delante del sofá, en la imagen 3."
+
+- Objeto      : pelota de tenis verde
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : habitacion_alfombra (Cámara 2 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (13381 ms | 8513 in / 1091 out tokens)
+  Frase IA    : "La pelota de tenis verde está en la habitación, dentro del recipiente rojo junto a la alfombra."
+
+- Objeto      : manzana roja
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : salon_mesa_comedor (Cámara 5 | Confianza: alta)
+  Resultado   : ACIERTO (4825 ms | 8508 in / 492 out tokens)
+  Frase IA    : "La manzana roja está claramente visible sobre la mesa del comedor, en la imagen 5."
+
+- Objeto      : manzana verde
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : salon_detras_maceta (Cámara 4 | Confianza: alta)
+  Resultado   : FALLO (Alucinacion) (10736 ms | 8508 in / 1030 out tokens)
+  Frase IA    : "Manzana verde localizada en la imagen 4, detrás de la mesa del comedor, dentro del recipiente verde."
+
+- Objeto      : naranja
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : bano_lavabo (Cámara 6 | Confianza: alta)
+  Resultado   : ACIERTO (4454 ms | 8504 in / 294 out tokens)
+  Frase IA    : "La naranja está sobre la encimera del lavabo, a la izquierda del lavabo."
+
+- Objeto      : botella de agua roja
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : habitacion_mesa (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (20092 ms | 8513 in / 1053 out tokens)
+  Frase IA    : "Sí, veo claramente la botella de agua roja sobre la cómoda de la habitación."
+
+- Objeto      : botella de agua azul
+  Dónde estaba: habitacion_armario [VISIBLE]
+  IA contestó : bano_lavabo (Cámara 6 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (5912 ms | 8513 in / 500 out tokens)
+  Frase IA    : "La botella de agua azul está sobre la encimera del lavabo del baño, en la imagen 6."
+
+
+[ RONDA 18 ]
+---------------------------------------------------------------------
+- Objeto      : jabon verde
+  Dónde estaba: salon_detras_maceta [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : ACIERTO (8600 ms | 8508 in / 839 out tokens)
+  Frase IA    : "No consigo ver jabon verde en ninguna de las cámaras."
+
+- Objeto      : libro amarillo
+  Dónde estaba: habitacion_cama [VISIBLE]
+  IA contestó : habitacion_cama (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (4689 ms | 8507 in / 366 out tokens)
+  Frase IA    : "El libro amarillo está sobre la cama, en la habitación."
+
+- Objeto      : libro verde
+  Dónde estaba: salon_encimera [VISIBLE]
+  IA contestó : salon_encimera (Cámara 5 | Confianza: alta)
+  Resultado   : ACIERTO (5549 ms | 8507 in / 398 out tokens)
+  Frase IA    : "El libro verde está sobre la encimera de la cocina."
+
+- Objeto      : libro rojo
+  Dónde estaba: salon_sofa [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : ACIERTO (5358 ms | 8507 in / 377 out tokens)
+  Frase IA    : "El libro rojo está claramente visible sobre el asiento del sofá, en la imagen 3."
+
+- Objeto      : pelota roja de rayas
+  Dónde estaba: habitacion_alfombra [VISIBLE]
+  IA contestó : habitacion_alfombra (Cámara 1 | Confianza: alta)
+  Resultado   : ACIERTO (5383 ms | 8516 in / 421 out tokens)
+  Frase IA    : "La pelota roja de rayas está sobre la alfombra del dormitorio."
+
+- Objeto      : pelota blanca de rayas
+  Dónde estaba: habitacion_silla [VISIBLE]
+  IA contestó : habitacion_silla (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (6664 ms | 8516 in / 512 out tokens)
+  Frase IA    : "La pelota blanca de rayas está sobre el cojín de la silla en el dormitorio (imagen 2)."
+
+- Objeto      : pelota de tenis verde
+  Dónde estaba: salon_mesa_tv [VISIBLE]
+  IA contestó : salon_sofa (Cámara 3 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (7469 ms | 8513 in / 650 out tokens)
+  Frase IA    : "La pelota de tenis verde está sobre la mesa baja frente al sofá, en el salón."
+
+- Objeto      : manzana roja
+  Dónde estaba: bano_esquina [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : ACIERTO (6064 ms | 8508 in / 651 out tokens)
+  Frase IA    : "No consigo ver manzana roja en ninguna de las cámaras."
+
+- Objeto      : manzana verde
+  Dónde estaba: salon_mesa_comedor [VISIBLE]
+  IA contestó : salon_mesa_comedor (Cámara 5 | Confianza: alta)
+  Resultado   : ACIERTO (7785 ms | 8508 in / 665 out tokens)
+  Frase IA    : "He localizado la manzana verde sobre la mesa del comedor."
+
+- Objeto      : naranja
+  Dónde estaba: habitacion_bajo_mesita [PUNTO CIEGO]
+  IA contestó : no_visible (Ninguna | Confianza: alta)
+  Resultado   : ACIERTO (9757 ms | 8504 in / 936 out tokens)
+  Frase IA    : "No consigo ver naranja en ninguna de las cámaras."
+
+- Objeto      : botella de agua roja
+  Dónde estaba: bano_lavabo [VISIBLE]
+  IA contestó : bano_lavabo (Cámara 6 | Confianza: alta)
+  Resultado   : ACIERTO (8497 ms | 8513 in / 361 out tokens)
+  Frase IA    : "La botella de agua roja está sobre la encimera del lavabo, a la izquierda del lavabo."
+
+- Objeto      : botella de agua azul
+  Dónde estaba: habitacion_mesa [VISIBLE]
+  IA contestó : habitacion_mesa (Cámara 2 | Confianza: alta)
+  Resultado   : ACIERTO (9508 ms | 8513 in / 868 out tokens)
+  Frase IA    : "La botella de agua azul está sobre la cómoda de la habitación, junto al portátil."
+
+- Objeto      : lata roja
+  Dónde estaba: habitacion_armario [VISIBLE]
+  IA contestó : salon_encimera (Cámara 5 | Confianza: alta)
+  Resultado   : FALLO (FalloOtraZona) (9019 ms | 8507 in / 661 out tokens)
+  Frase IA    : "La lata roja está claramente visible sobre la encimera, junto al libro verde."
+
+=====================================================================
+  DESGLOSE POR SALA
+=====================================================================
+* salon: 61,11% (55/90)
+* habitacion: 64,81% (70/108)
+* bano: 55,56% (20/36)
+
+=====================================================================
+  DESGLOSE POR OBJETO
+=====================================================================
+* libro amarillo: 100% (13/13)
+* libro verde: 92,31% (12/13)
+* libro rojo: 84,62% (11/13)
+* pelota roja de rayas: 53,85% (7/13)
+* pelota blanca de rayas: 69,23% (9/13)
+* pelota de tenis verde: 46,15% (6/13)
+* manzana roja: 61,54% (8/13)
+* manzana verde: 38,46% (5/13)
+* naranja: 76,92% (10/13)
+* botella de agua roja: 61,54% (8/13)
+* botella de agua azul: 53,85% (7/13)
+* lata roja: 38,46% (5/13)
+* regadera azul: 61,54% (8/13)
+* mando televisor: 46,15% (6/13)
+* encendedor azul: 30,77% (4/13)
+* pistola nerf: 53,85% (7/13)
+* balon de baloncesto: 92,31% (12/13)
+* jabon verde: 53,85% (7/13)

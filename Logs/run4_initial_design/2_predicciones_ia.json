@@ -1,0 +1,2108 @@
+﻿[
+  {
+    "ronda": 1,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No se puede ver la lata roja en ninguna parte."
+    },
+    "latencia_ms": 1819
+  },
+  {
+    "ronda": 1,
+    "objeto": "Libro amarillo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el libro amarillo en la sala."
+    },
+    "latencia_ms": 1345
+  },
+  {
+    "ronda": 1,
+    "objeto": "Libro rojo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el libro rojo en las imágenes."
+    },
+    "latencia_ms": 1082
+  },
+  {
+    "ronda": 1,
+    "objeto": "Libro verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo el libro verde en ninguna parte."
+    },
+    "latencia_ms": 2623
+  },
+  {
+    "ronda": 1,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la pelota de tenis verde en ninguna parte."
+    },
+    "latencia_ms": 1511
+  },
+  {
+    "ronda": 1,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la pelota roja de rayas en las imágenes."
+    },
+    "latencia_ms": 1985
+  },
+  {
+    "ronda": 1,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la pelota blanca de rayas."
+    },
+    "latencia_ms": 1344
+  },
+  {
+    "ronda": 1,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la manzana roja en las imágenes."
+    },
+    "latencia_ms": 1178
+  },
+  {
+    "ronda": 1,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la manzana verde en las imágenes."
+    },
+    "latencia_ms": 1235
+  },
+  {
+    "ronda": 1,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver una naranja en la imagen."
+    },
+    "latencia_ms": 1275
+  },
+  {
+    "ronda": 1,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la botella de agua roja en la imagen."
+    },
+    "latencia_ms": 1193
+  },
+  {
+    "ronda": 1,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la botella de agua azul en las imágenes."
+    },
+    "latencia_ms": 1720
+  },
+  {
+    "ronda": 1,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la regadera azul en la imagen."
+    },
+    "latencia_ms": 901
+  },
+  {
+    "ronda": 2,
+    "objeto": "Libro amarillo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el libro amarillo en las imágenes."
+    },
+    "latencia_ms": 1535
+  },
+  {
+    "ronda": 2,
+    "objeto": "Libro rojo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el libro rojo en ninguna parte."
+    },
+    "latencia_ms": 1235
+  },
+  {
+    "ronda": 2,
+    "objeto": "Libro verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el libro verde en las imágenes."
+    },
+    "latencia_ms": 984
+  },
+  {
+    "ronda": 2,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la pelota de tenis verde en ninguna parte."
+    },
+    "latencia_ms": 1001
+  },
+  {
+    "ronda": 2,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "Lo siento, no veo la pelota roja de rayas."
+    },
+    "latencia_ms": 929
+  },
+  {
+    "ronda": 2,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la pelota blanca de rayas en las imágenes."
+    },
+    "latencia_ms": 1039
+  },
+  {
+    "ronda": 2,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo ninguna manzana roja en la casa."
+    },
+    "latencia_ms": 1176
+  },
+  {
+    "ronda": 2,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "zona_detectada": "salon_encimera",
+      "respuesta_final": "La manzana verde está en la encimera de la cocina."
+    },
+    "latencia_ms": 1177
+  },
+  {
+    "ronda": 2,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver una naranja en las imágenes."
+    },
+    "latencia_ms": 1122
+  },
+  {
+    "ronda": 2,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "Lo siento, no veo la botella de agua roja en las imágenes."
+    },
+    "latencia_ms": 928
+  },
+  {
+    "ronda": 2,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la botella de agua azul en ninguna parte."
+    },
+    "latencia_ms": 1219
+  },
+  {
+    "ronda": 2,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la regadera azul en ninguna parte."
+    },
+    "latencia_ms": 956
+  },
+  {
+    "ronda": 2,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el mando del televisor."
+    },
+    "latencia_ms": 1150
+  },
+  {
+    "ronda": 3,
+    "objeto": "Libro rojo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el libro rojo en ninguna parte."
+    },
+    "latencia_ms": 1333
+  },
+  {
+    "ronda": 3,
+    "objeto": "Libro verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo un libro verde en ninguna parte."
+    },
+    "latencia_ms": 1068
+  },
+  {
+    "ronda": 3,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la pelota de tenis verde."
+    },
+    "latencia_ms": 1095
+  },
+  {
+    "ronda": 3,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la pelota roja de rayas."
+    },
+    "latencia_ms": 914
+  },
+  {
+    "ronda": 3,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la pelota blanca de rayas en ninguna parte."
+    },
+    "latencia_ms": 1164
+  },
+  {
+    "ronda": 3,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la manzana roja en ninguna parte."
+    },
+    "latencia_ms": 998
+  },
+  {
+    "ronda": 3,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo ninguna manzana verde en las imágenes."
+    },
+    "latencia_ms": 1234
+  },
+  {
+    "ronda": 3,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la naranja en ninguna parte."
+    },
+    "latencia_ms": 997
+  },
+  {
+    "ronda": 3,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la botella de agua roja en las imágenes."
+    },
+    "latencia_ms": 1011
+  },
+  {
+    "ronda": 3,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la botella de agua azul en las imágenes."
+    },
+    "latencia_ms": 1067
+  },
+  {
+    "ronda": 3,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la regadera azul en las imágenes."
+    },
+    "latencia_ms": 872
+  },
+  {
+    "ronda": 3,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo el mando del televisor en las imágenes."
+    },
+    "latencia_ms": 1248
+  },
+  {
+    "ronda": 3,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo un encendedor azul en las imágenes."
+    },
+    "latencia_ms": 984
+  },
+  {
+    "ronda": 4,
+    "objeto": "Libro verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el libro verde en las imágenes."
+    },
+    "latencia_ms": 1408
+  },
+  {
+    "ronda": 4,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la pelota de tenis verde en ninguna parte."
+    },
+    "latencia_ms": 1094
+  },
+  {
+    "ronda": 4,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la pelota roja de rayas en las imágenes."
+    },
+    "latencia_ms": 1403
+  },
+  {
+    "ronda": 4,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la pelota blanca de rayas en las imágenes."
+    },
+    "latencia_ms": 1136
+  },
+  {
+    "ronda": 4,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "zona_detectada": "salon_mesa_comedor",
+      "respuesta_final": "La manzana roja está en la mesa del comedor."
+    },
+    "latencia_ms": 1539
+  },
+  {
+    "ronda": 4,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la manzana verde en ningún lugar."
+    },
+    "latencia_ms": 1234
+  },
+  {
+    "ronda": 4,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "zona_detectada": "salon_encimera",
+      "respuesta_final": "La naranja está en la encimera de la cocina."
+    },
+    "latencia_ms": 900
+  },
+  {
+    "ronda": 4,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "Lo siento, no veo una botella de agua roja en las imágenes."
+    },
+    "latencia_ms": 1025
+  },
+  {
+    "ronda": 4,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la botella de agua azul en las imágenes."
+    },
+    "latencia_ms": 956
+  },
+  {
+    "ronda": 4,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la regadera azul en ninguna parte."
+    },
+    "latencia_ms": 927
+  },
+  {
+    "ronda": 4,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el mando del televisor en ninguna parte."
+    },
+    "latencia_ms": 1081
+  },
+  {
+    "ronda": 4,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo el encendedor azul en ninguna parte."
+    },
+    "latencia_ms": 1067
+  },
+  {
+    "ronda": 4,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "Lo siento, no puedo ver la pistola Nerf en las imágenes."
+    },
+    "latencia_ms": 1123
+  },
+  {
+    "ronda": 5,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la pelota de tenis verde en las imágenes."
+    },
+    "latencia_ms": 1074
+  },
+  {
+    "ronda": 5,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la pelota roja de rayas en las imágenes."
+    },
+    "latencia_ms": 1360
+  },
+  {
+    "ronda": 5,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la pelota blanca de rayas en las imágenes."
+    },
+    "latencia_ms": 942
+  },
+  {
+    "ronda": 5,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la manzana roja en las imágenes."
+    },
+    "latencia_ms": 1499
+  },
+  {
+    "ronda": 5,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la manzana verde en las imágenes."
+    },
+    "latencia_ms": 1039
+  },
+  {
+    "ronda": 5,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver una naranja en las imágenes."
+    },
+    "latencia_ms": 929
+  },
+  {
+    "ronda": 5,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la botella de agua roja en las imágenes."
+    },
+    "latencia_ms": 1207
+  },
+  {
+    "ronda": 5,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la botella de agua azul en las imágenes."
+    },
+    "latencia_ms": 1054
+  },
+  {
+    "ronda": 5,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la regadera azul en ninguna parte."
+    },
+    "latencia_ms": 1318
+  },
+  {
+    "ronda": 5,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el mando del televisor en ninguna de las imágenes."
+    },
+    "latencia_ms": 928
+  },
+  {
+    "ronda": 5,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver un encendedor azul en la imagen."
+    },
+    "latencia_ms": 1109
+  },
+  {
+    "ronda": 5,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la pistola nerf en ninguna parte."
+    },
+    "latencia_ms": 859
+  },
+  {
+    "ronda": 5,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo el balón de baloncesto en ninguna parte."
+    },
+    "latencia_ms": 1068
+  },
+  {
+    "ronda": 6,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la pelota roja de rayas en las imágenes."
+    },
+    "latencia_ms": 1089
+  },
+  {
+    "ronda": 6,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la pelota blanca de rayas en ninguna parte."
+    },
+    "latencia_ms": 907
+  },
+  {
+    "ronda": 6,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la manzana roja en ninguna parte."
+    },
+    "latencia_ms": 941
+  },
+  {
+    "ronda": 6,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la manzana verde en ninguna parte."
+    },
+    "latencia_ms": 1151
+  },
+  {
+    "ronda": 6,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo una naranja en la habitación."
+    },
+    "latencia_ms": 1026
+  },
+  {
+    "ronda": 6,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la botella de agua roja en ninguna parte."
+    },
+    "latencia_ms": 1428
+  },
+  {
+    "ronda": 6,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la botella de agua azul en las imágenes."
+    },
+    "latencia_ms": 900
+  },
+  {
+    "ronda": 6,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la regadera azul en las imágenes."
+    },
+    "latencia_ms": 1122
+  },
+  {
+    "ronda": 6,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No se ve el mando del televisor en ninguna parte."
+    },
+    "latencia_ms": 916
+  },
+  {
+    "ronda": 6,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el encendedor azul en la imagen."
+    },
+    "latencia_ms": 1095
+  },
+  {
+    "ronda": 6,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la pistola nerf en ninguna de las vistas."
+    },
+    "latencia_ms": 1152
+  },
+  {
+    "ronda": 6,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo el balón de baloncesto en ninguna parte."
+    },
+    "latencia_ms": 1080
+  },
+  {
+    "ronda": 6,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "zona_detectada": "bano_lavabo",
+      "respuesta_final": "El jabón verde está en el lavabo del baño."
+    },
+    "latencia_ms": 1220
+  },
+  {
+    "ronda": 7,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la pelota blanca de rayas en las imágenes."
+    },
+    "latencia_ms": 993
+  },
+  {
+    "ronda": 7,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la manzana roja en ninguna parte."
+    },
+    "latencia_ms": 1260
+  },
+  {
+    "ronda": 7,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la manzana verde en ninguna parte."
+    },
+    "latencia_ms": 1164
+  },
+  {
+    "ronda": 7,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver una naranja en ninguna de las vistas."
+    },
+    "latencia_ms": 1151
+  },
+  {
+    "ronda": 7,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la botella de agua roja."
+    },
+    "latencia_ms": 1219
+  },
+  {
+    "ronda": 7,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la botella de agua azul en las imágenes."
+    },
+    "latencia_ms": 1303
+  },
+  {
+    "ronda": 7,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No se puede ver la regadera azul en las imágenes."
+    },
+    "latencia_ms": 1789
+  },
+  {
+    "ronda": 7,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el mando del televisor en las imágenes."
+    },
+    "latencia_ms": 900
+  },
+  {
+    "ronda": 7,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el encendedor azul en ninguna parte."
+    },
+    "latencia_ms": 1462
+  },
+  {
+    "ronda": 7,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la pistola nerf en las imágenes."
+    },
+    "latencia_ms": 1066
+  },
+  {
+    "ronda": 7,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el balón de baloncesto en el apartamento."
+    },
+    "latencia_ms": 1609
+  },
+  {
+    "ronda": 7,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "zona_detectada": "bano_lavabo",
+      "respuesta_final": "El jabón verde está en el lavabo del baño."
+    },
+    "latencia_ms": 1233
+  },
+  {
+    "ronda": 7,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la lata roja en ninguna parte."
+    },
+    "latencia_ms": 1024
+  },
+  {
+    "ronda": 8,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo una manzana roja en las imágenes."
+    },
+    "latencia_ms": 1161
+  },
+  {
+    "ronda": 8,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la manzana verde en ninguna parte."
+    },
+    "latencia_ms": 1304
+  },
+  {
+    "ronda": 8,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la naranja en ninguna de las imágenes."
+    },
+    "latencia_ms": 1122
+  },
+  {
+    "ronda": 8,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo encontrar la botella de agua roja."
+    },
+    "latencia_ms": 995
+  },
+  {
+    "ronda": 8,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "zona_detectada": "salon_encimera",
+      "respuesta_final": "La botella de agua azul está en la encimera de la cocina."
+    },
+    "latencia_ms": 1081
+  },
+  {
+    "ronda": 8,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la regadera azul."
+    },
+    "latencia_ms": 1133
+  },
+  {
+    "ronda": 8,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el mando del televisor."
+    },
+    "latencia_ms": 997
+  },
+  {
+    "ronda": 8,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el encendedor azul en las imágenes."
+    },
+    "latencia_ms": 1109
+  },
+  {
+    "ronda": 8,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la pistola nerf en este lugar."
+    },
+    "latencia_ms": 1081
+  },
+  {
+    "ronda": 8,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el balón de baloncesto en las imágenes."
+    },
+    "latencia_ms": 1707
+  },
+  {
+    "ronda": 8,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "zona_detectada": "bano_lavabo",
+      "respuesta_final": "El jabón verde está en el lavabo del baño."
+    },
+    "latencia_ms": 1261
+  },
+  {
+    "ronda": 8,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la lata roja en ninguna parte."
+    },
+    "latencia_ms": 1067
+  },
+  {
+    "ronda": 8,
+    "objeto": "Libro amarillo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el libro amarillo en ninguna de las imágenes."
+    },
+    "latencia_ms": 1207
+  },
+  {
+    "ronda": 9,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "Lo siento, no veo la manzana verde en ninguna parte."
+    },
+    "latencia_ms": 1130
+  },
+  {
+    "ronda": 9,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la naranja en ninguna parte."
+    },
+    "latencia_ms": 1166
+  },
+  {
+    "ronda": 9,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la botella de agua roja en ninguna de las vistas."
+    },
+    "latencia_ms": 1027
+  },
+  {
+    "ronda": 9,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo encontrar la botella de agua azul en las imágenes."
+    },
+    "latencia_ms": 1318
+  },
+  {
+    "ronda": 9,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la regadera azul en las imágenes."
+    },
+    "latencia_ms": 1414
+  },
+  {
+    "ronda": 9,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el mando del televisor en esta imagen."
+    },
+    "latencia_ms": 1011
+  },
+  {
+    "ronda": 9,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el encendedor azul en la casa."
+    },
+    "latencia_ms": 1150
+  },
+  {
+    "ronda": 9,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la pistola Nerf en las imágenes."
+    },
+    "latencia_ms": 1526
+  },
+  {
+    "ronda": 9,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo el balón de baloncesto en ninguna parte."
+    },
+    "latencia_ms": 1594
+  },
+  {
+    "ronda": 9,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "zona_detectada": "bano_lavabo",
+      "respuesta_final": "El jabón verde está en el lavabo del baño."
+    },
+    "latencia_ms": 1192
+  },
+  {
+    "ronda": 9,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la lata roja en las imágenes."
+    },
+    "latencia_ms": 1108
+  },
+  {
+    "ronda": 9,
+    "objeto": "Libro amarillo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el libro amarillo en las imágenes."
+    },
+    "latencia_ms": 915
+  },
+  {
+    "ronda": 9,
+    "objeto": "Libro rojo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el libro rojo en ninguna parte."
+    },
+    "latencia_ms": 924
+  },
+  {
+    "ronda": 10,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la naranja en ninguna parte."
+    },
+    "latencia_ms": 1274
+  },
+  {
+    "ronda": 10,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la botella de agua roja."
+    },
+    "latencia_ms": 873
+  },
+  {
+    "ronda": 10,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la botella de agua azul en ninguna parte."
+    },
+    "latencia_ms": 915
+  },
+  {
+    "ronda": 10,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la regadera azul en las imágenes."
+    },
+    "latencia_ms": 1165
+  },
+  {
+    "ronda": 10,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el mando del televisor en ninguna parte."
+    },
+    "latencia_ms": 1040
+  },
+  {
+    "ronda": 10,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el encendedor azul en ninguna parte."
+    },
+    "latencia_ms": 1067
+  },
+  {
+    "ronda": 10,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la pistola Nerf en ninguna parte."
+    },
+    "latencia_ms": 1081
+  },
+  {
+    "ronda": 10,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo el balón de baloncesto en las imágenes."
+    },
+    "latencia_ms": 1109
+  },
+  {
+    "ronda": 10,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "zona_detectada": "bano_lavabo",
+      "respuesta_final": "El jabón verde está en el lavabo del baño."
+    },
+    "latencia_ms": 1067
+  },
+  {
+    "ronda": 10,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la lata roja en ninguna parte."
+    },
+    "latencia_ms": 913
+  },
+  {
+    "ronda": 10,
+    "objeto": "Libro amarillo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el libro amarillo en ninguna parte."
+    },
+    "latencia_ms": 998
+  },
+  {
+    "ronda": 10,
+    "objeto": "Libro rojo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el libro rojo en la imagen."
+    },
+    "latencia_ms": 998
+  },
+  {
+    "ronda": 10,
+    "objeto": "Libro verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo el libro verde en las imágenes."
+    },
+    "latencia_ms": 871
+  },
+  {
+    "ronda": 11,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la botella de agua roja en la imagen."
+    },
+    "latencia_ms": 1719
+  },
+  {
+    "ronda": 11,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "zona_detectada": "salon_encimera",
+      "respuesta_final": "La botella de agua azul está en la encimera de la cocina."
+    },
+    "latencia_ms": 1207
+  },
+  {
+    "ronda": 11,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "Lo siento, no veo la regadera azul en ninguna parte."
+    },
+    "latencia_ms": 1332
+  },
+  {
+    "ronda": 11,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el mando del televisor."
+    },
+    "latencia_ms": 1095
+  },
+  {
+    "ronda": 11,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el encendedor azul en las imágenes."
+    },
+    "latencia_ms": 1291
+  },
+  {
+    "ronda": 11,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la pistola Nerf en ninguna parte."
+    },
+    "latencia_ms": 1194
+  },
+  {
+    "ronda": 11,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo el balón de baloncesto en las habitaciones."
+    },
+    "latencia_ms": 1303
+  },
+  {
+    "ronda": 11,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "zona_detectada": "bano_lavabo",
+      "respuesta_final": "El jabón verde está en el lavabo del baño."
+    },
+    "latencia_ms": 1139
+  },
+  {
+    "ronda": 11,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la lata roja en ninguna de las imágenes."
+    },
+    "latencia_ms": 1123
+  },
+  {
+    "ronda": 11,
+    "objeto": "Libro amarillo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el libro amarillo en las imágenes."
+    },
+    "latencia_ms": 915
+  },
+  {
+    "ronda": 11,
+    "objeto": "Libro rojo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo un libro rojo en las imágenes."
+    },
+    "latencia_ms": 1067
+  },
+  {
+    "ronda": 11,
+    "objeto": "Libro verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver un libro verde en las imágenes."
+    },
+    "latencia_ms": 1095
+  },
+  {
+    "ronda": 11,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la pelota de tenis verde en las imágenes."
+    },
+    "latencia_ms": 1137
+  },
+  {
+    "ronda": 12,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la botella de agua azul en la imagen."
+    },
+    "latencia_ms": 1160
+  },
+  {
+    "ronda": 12,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la regadera azul en ninguna parte."
+    },
+    "latencia_ms": 1581
+  },
+  {
+    "ronda": 12,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo el mando del televisor en las imágenes."
+    },
+    "latencia_ms": 999
+  },
+  {
+    "ronda": 12,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el encendedor azul en las imágenes."
+    },
+    "latencia_ms": 1053
+  },
+  {
+    "ronda": 12,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "Lo siento, no puedo ver la pistola nerf en ninguna parte."
+    },
+    "latencia_ms": 939
+  },
+  {
+    "ronda": 12,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo el balón de baloncesto en ninguna parte."
+    },
+    "latencia_ms": 1399
+  },
+  {
+    "ronda": 12,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "zona_detectada": "bano_lavabo",
+      "respuesta_final": "El jabón verde está sobre el lavabo en el baño."
+    },
+    "latencia_ms": 1164
+  },
+  {
+    "ronda": 12,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la lata roja en esta imagen."
+    },
+    "latencia_ms": 1499
+  },
+  {
+    "ronda": 12,
+    "objeto": "Libro amarillo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo el libro amarillo en ninguna parte."
+    },
+    "latencia_ms": 1235
+  },
+  {
+    "ronda": 12,
+    "objeto": "Libro rojo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo el libro rojo en ninguna parte."
+    },
+    "latencia_ms": 1053
+  },
+  {
+    "ronda": 12,
+    "objeto": "Libro verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo el libro verde en las imágenes."
+    },
+    "latencia_ms": 1192
+  },
+  {
+    "ronda": 12,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "Lo siento, no puedo ver la pelota de tenis verde en las imágenes."
+    },
+    "latencia_ms": 858
+  },
+  {
+    "ronda": 12,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la pelota roja de rayas en las imágenes."
+    },
+    "latencia_ms": 1080
+  },
+  {
+    "ronda": 13,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la regadera azul en ninguna de las vistas."
+    },
+    "latencia_ms": 977
+  },
+  {
+    "ronda": 13,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el mando del televisor en ninguna de las imágenes."
+    },
+    "latencia_ms": 1039
+  },
+  {
+    "ronda": 13,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el encendedor azul en las imágenes."
+    },
+    "latencia_ms": 809
+  },
+  {
+    "ronda": 13,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la pistola Nerf en ninguna parte."
+    },
+    "latencia_ms": 1191
+  },
+  {
+    "ronda": 13,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo el balón de baloncesto en ninguna parte."
+    },
+    "latencia_ms": 985
+  },
+  {
+    "ronda": 13,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "zona_detectada": "bano_lavabo",
+      "respuesta_final": "El jabón verde está en el lavabo del baño."
+    },
+    "latencia_ms": 1178
+  },
+  {
+    "ronda": 13,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la lata roja en las imágenes."
+    },
+    "latencia_ms": 1192
+  },
+  {
+    "ronda": 13,
+    "objeto": "Libro amarillo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo un libro amarillo en las imágenes."
+    },
+    "latencia_ms": 1038
+  },
+  {
+    "ronda": 13,
+    "objeto": "Libro rojo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el libro rojo en ninguna parte."
+    },
+    "latencia_ms": 1206
+  },
+  {
+    "ronda": 13,
+    "objeto": "Libro verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el libro verde en ninguna parte."
+    },
+    "latencia_ms": 1262
+  },
+  {
+    "ronda": 13,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la pelota de tenis verde en ninguna parte."
+    },
+    "latencia_ms": 1276
+  },
+  {
+    "ronda": 13,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la pelota roja de rayas en ninguna parte."
+    },
+    "latencia_ms": 817
+  },
+  {
+    "ronda": 13,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la pelota blanca de rayas en los lugares."
+    },
+    "latencia_ms": 1443
+  },
+  {
+    "ronda": 14,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el mando del televisor en ninguna parte."
+    },
+    "latencia_ms": 1019
+  },
+  {
+    "ronda": 14,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el encendedor azul en las imágenes."
+    },
+    "latencia_ms": 1136
+  },
+  {
+    "ronda": 14,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la pistola nerf en ninguna parte."
+    },
+    "latencia_ms": 1221
+  },
+  {
+    "ronda": 14,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el balón de baloncesto en ninguna parte."
+    },
+    "latencia_ms": 1345
+  },
+  {
+    "ronda": 14,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "zona_detectada": "bano_lavabo",
+      "respuesta_final": "El jabón verde está en el lavabo del baño."
+    },
+    "latencia_ms": 1316
+  },
+  {
+    "ronda": 14,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la lata roja en ninguna parte."
+    },
+    "latencia_ms": 847
+  },
+  {
+    "ronda": 14,
+    "objeto": "Libro amarillo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo encontrar el libro amarillo en las imágenes."
+    },
+    "latencia_ms": 1149
+  },
+  {
+    "ronda": 14,
+    "objeto": "Libro rojo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el libro rojo en las imágenes."
+    },
+    "latencia_ms": 1317
+  },
+  {
+    "ronda": 14,
+    "objeto": "Libro verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el libro verde en ninguna parte."
+    },
+    "latencia_ms": 1547
+  },
+  {
+    "ronda": 14,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la pelota de tenis verde en el apartamento."
+    },
+    "latencia_ms": 1262
+  },
+  {
+    "ronda": 14,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "Lo siento, no veo la pelota roja de rayas en ninguna parte."
+    },
+    "latencia_ms": 1124
+  },
+  {
+    "ronda": 14,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la pelota blanca de rayas en las imágenes."
+    },
+    "latencia_ms": 1053
+  },
+  {
+    "ronda": 14,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la manzana roja en ninguna parte."
+    },
+    "latencia_ms": 1055
+  },
+  {
+    "ronda": 15,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el encendedor azul en las imágenes."
+    },
+    "latencia_ms": 1199
+  },
+  {
+    "ronda": 15,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la pistola nerf en ninguna parte."
+    },
+    "latencia_ms": 1414
+  },
+  {
+    "ronda": 15,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo el balón de baloncesto en la imagen."
+    },
+    "latencia_ms": 1067
+  },
+  {
+    "ronda": 15,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "zona_detectada": "bano_lavabo",
+      "respuesta_final": "El jabón verde está en el lavabo del baño."
+    },
+    "latencia_ms": 1067
+  },
+  {
+    "ronda": 15,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la lata roja en las imágenes."
+    },
+    "latencia_ms": 1019
+  },
+  {
+    "ronda": 15,
+    "objeto": "Libro amarillo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo el libro amarillo en ninguna parte."
+    },
+    "latencia_ms": 1290
+  },
+  {
+    "ronda": 15,
+    "objeto": "Libro rojo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el libro rojo en las imágenes."
+    },
+    "latencia_ms": 1250
+  },
+  {
+    "ronda": 15,
+    "objeto": "Libro verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver un libro verde en las imágenes."
+    },
+    "latencia_ms": 902
+  },
+  {
+    "ronda": 15,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la pelota de tenis verde en ninguna parte."
+    },
+    "latencia_ms": 1081
+  },
+  {
+    "ronda": 15,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "Lo siento, no puedo ver la pelota roja de rayas en ninguna parte."
+    },
+    "latencia_ms": 1109
+  },
+  {
+    "ronda": 15,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la pelota blanca de rayas en ninguna parte."
+    },
+    "latencia_ms": 955
+  },
+  {
+    "ronda": 15,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "zona_detectada": "salon_encimera",
+      "respuesta_final": "La manzana roja está en la encimera de la cocina."
+    },
+    "latencia_ms": 969
+  },
+  {
+    "ronda": 15,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "zona_detectada": "salon_mesa_comedor",
+      "respuesta_final": "La manzana verde está en la mesa del comedor."
+    },
+    "latencia_ms": 983
+  },
+  {
+    "ronda": 16,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la pistola Nerf en ninguna parte."
+    },
+    "latencia_ms": 1199
+  },
+  {
+    "ronda": 16,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo el balón de baloncesto en ninguna parte."
+    },
+    "latencia_ms": 888
+  },
+  {
+    "ronda": 16,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "zona_detectada": "bano_lavabo",
+      "respuesta_final": "El jabón verde está en el lavabo del baño."
+    },
+    "latencia_ms": 899
+  },
+  {
+    "ronda": 16,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la lata roja en las imágenes."
+    },
+    "latencia_ms": 1039
+  },
+  {
+    "ronda": 16,
+    "objeto": "Libro amarillo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el libro amarillo en las imágenes."
+    },
+    "latencia_ms": 1500
+  },
+  {
+    "ronda": 16,
+    "objeto": "Libro rojo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el libro rojo en las imágenes."
+    },
+    "latencia_ms": 1402
+  },
+  {
+    "ronda": 16,
+    "objeto": "Libro verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el libro verde en ninguna parte."
+    },
+    "latencia_ms": 1138
+  },
+  {
+    "ronda": 16,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la pelota de tenis verde en ninguna parte."
+    },
+    "latencia_ms": 1053
+  },
+  {
+    "ronda": 16,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la pelota roja de rayas."
+    },
+    "latencia_ms": 1373
+  },
+  {
+    "ronda": 16,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la pelota blanca de rayas en las imágenes."
+    },
+    "latencia_ms": 1040
+  },
+  {
+    "ronda": 16,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la manzana roja en la imagen."
+    },
+    "latencia_ms": 845
+  },
+  {
+    "ronda": 16,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la manzana verde en las imágenes."
+    },
+    "latencia_ms": 1083
+  },
+  {
+    "ronda": 16,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la naranja en ninguna parte."
+    },
+    "latencia_ms": 1026
+  },
+  {
+    "ronda": 17,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el balón de baloncesto en ninguna parte."
+    },
+    "latencia_ms": 1490
+  },
+  {
+    "ronda": 17,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "zona_detectada": "bano_lavabo",
+      "respuesta_final": "El jabón verde está en el lavabo del baño."
+    },
+    "latencia_ms": 1039
+  },
+  {
+    "ronda": 17,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la lata roja en las imágenes."
+    },
+    "latencia_ms": 1027
+  },
+  {
+    "ronda": 17,
+    "objeto": "Libro amarillo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el libro amarillo en la casa."
+    },
+    "latencia_ms": 1081
+  },
+  {
+    "ronda": 17,
+    "objeto": "Libro rojo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver un libro rojo en las imágenes."
+    },
+    "latencia_ms": 957
+  },
+  {
+    "ronda": 17,
+    "objeto": "Libro verde",
+    "prediccion_ia": {
+      "zona_detectada": "habitacion_mesa",
+      "respuesta_final": "El libro verde está sobre la mesa en el dormitorio."
+    },
+    "latencia_ms": 1291
+  },
+  {
+    "ronda": 17,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la pelota de tenis verde."
+    },
+    "latencia_ms": 1344
+  },
+  {
+    "ronda": 17,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la pelota roja de rayas en las imágenes."
+    },
+    "latencia_ms": 927
+  },
+  {
+    "ronda": 17,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la pelota blanca de rayas en ninguna parte."
+    },
+    "latencia_ms": 1052
+  },
+  {
+    "ronda": 17,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la manzana roja en las imágenes."
+    },
+    "latencia_ms": 1013
+  },
+  {
+    "ronda": 17,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "Lo siento, no veo la manzana verde en ninguna parte."
+    },
+    "latencia_ms": 1054
+  },
+  {
+    "ronda": 17,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la naranja en ninguna parte."
+    },
+    "latencia_ms": 1456
+  },
+  {
+    "ronda": 17,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la botella de agua roja en las imágenes."
+    },
+    "latencia_ms": 955
+  },
+  {
+    "ronda": 18,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "zona_detectada": "bano_lavabo",
+      "respuesta_final": "El jabón verde está en el lavabo del baño."
+    },
+    "latencia_ms": 1332
+  },
+  {
+    "ronda": 18,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la lata roja en ninguna de las imágenes."
+    },
+    "latencia_ms": 901
+  },
+  {
+    "ronda": 18,
+    "objeto": "Libro amarillo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el libro amarillo en las imágenes."
+    },
+    "latencia_ms": 1373
+  },
+  {
+    "ronda": 18,
+    "objeto": "Libro rojo",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el libro rojo en ninguna parte."
+    },
+    "latencia_ms": 1052
+  },
+  {
+    "ronda": 18,
+    "objeto": "Libro verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver el libro verde en ninguna parte."
+    },
+    "latencia_ms": 1185
+  },
+  {
+    "ronda": 18,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la pelota de tenis verde en ninguna parte."
+    },
+    "latencia_ms": 1276
+  },
+  {
+    "ronda": 18,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la pelota roja de rayas en las imágenes."
+    },
+    "latencia_ms": 1027
+  },
+  {
+    "ronda": 18,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la pelota blanca de rayas."
+    },
+    "latencia_ms": 1069
+  },
+  {
+    "ronda": 18,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la manzana roja en ninguna parte."
+    },
+    "latencia_ms": 1039
+  },
+  {
+    "ronda": 18,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la manzana verde en ninguna parte."
+    },
+    "latencia_ms": 1552
+  },
+  {
+    "ronda": 18,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No veo la naranja en ninguna de las vistas."
+    },
+    "latencia_ms": 1205
+  },
+  {
+    "ronda": 18,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la botella de agua roja en la casa."
+    },
+    "latencia_ms": 957
+  },
+  {
+    "ronda": 18,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "zona_detectada": "no_visible",
+      "respuesta_final": "No puedo ver la botella de agua azul en ninguna parte."
+    },
+    "latencia_ms": 1040
+  }
+]

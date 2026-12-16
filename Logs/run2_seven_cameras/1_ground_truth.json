@@ -1,0 +1,2198 @@
+﻿[
+  {
+    "ronda": 1,
+    "asignaciones": [
+      {
+        "objeto": "libro amarillo",
+        "zona_gameobject": "GameObject_salon_encimera",
+        "zona_id": "salon_encimera",
+        "sala": "salon",
+        "lugar": "encimera",
+        "punto_ciego": false,
+        "posicion_mundo": "-4.27, 1.10, -24.02"
+      },
+      {
+        "objeto": "libro verde",
+        "zona_gameobject": "GameObject_bano_lavabo",
+        "zona_id": "bano_lavabo",
+        "sala": "bano",
+        "lugar": "lavabo",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.49, 1.05, -30.35"
+      },
+      {
+        "objeto": "libro rojo",
+        "zona_gameobject": "GameObject_habitacion_cama",
+        "zona_id": "habitacion_cama",
+        "sala": "habitacion",
+        "lugar": "cama",
+        "punto_ciego": false,
+        "posicion_mundo": "2.95, 0.83, -32.64"
+      },
+      {
+        "objeto": "pelota roja de rayas",
+        "zona_gameobject": "GameObject_habitacion_armario_ciego",
+        "zona_id": "habitacion_armario",
+        "sala": "habitacion",
+        "lugar": "armario",
+        "punto_ciego": true,
+        "posicion_mundo": "4.49, 2.24, -28.16"
+      },
+      {
+        "objeto": "pelota blanca de rayas",
+        "zona_gameobject": "GameObject_bano_esquina_ciego",
+        "zona_id": "bano_esquina",
+        "sala": "bano",
+        "lugar": "esquina",
+        "punto_ciego": true,
+        "posicion_mundo": "-4.50, 0.19, -33.05"
+      },
+      {
+        "objeto": "pelota de tenis verde",
+        "zona_gameobject": "GameObject_salon_mesa_centro",
+        "zona_id": "salon_mesa_centro",
+        "sala": "salon",
+        "lugar": "mesa_centro",
+        "punto_ciego": false,
+        "posicion_mundo": "1.42, 0.67, -23.48"
+      },
+      {
+        "objeto": "manzana roja",
+        "zona_gameobject": "GameObject_salon_detras_maceta_ciego",
+        "zona_id": "salon_detras_maceta",
+        "sala": "salon",
+        "lugar": "detras_maceta",
+        "punto_ciego": true,
+        "posicion_mundo": "3.02, 0.23, -19.74"
+      },
+      {
+        "objeto": "manzana verde",
+        "zona_gameobject": "GameObject_salon_mesa_comedor",
+        "zona_id": "salon_mesa_comedor",
+        "sala": "salon",
+        "lugar": "mesa_comedor",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.01, 0.98, -23.40"
+      },
+      {
+        "objeto": "naranja",
+        "zona_gameobject": "GameObject_habitacion_silla",
+        "zona_id": "habitacion_silla",
+        "sala": "habitacion",
+        "lugar": "silla",
+        "punto_ciego": false,
+        "posicion_mundo": "0.32, 0.63, -33.57"
+      },
+      {
+        "objeto": "botella de agua roja",
+        "zona_gameobject": "GameObject_habitacion_mesa",
+        "zona_id": "habitacion_mesa",
+        "sala": "habitacion",
+        "lugar": "mesa",
+        "punto_ciego": false,
+        "posicion_mundo": "2.44, 1.07, -28.65"
+      },
+      {
+        "objeto": "botella de agua azul",
+        "zona_gameobject": "GameObject_habitacion_alfombra",
+        "zona_id": "habitacion_alfombra",
+        "sala": "habitacion",
+        "lugar": "alfombra",
+        "punto_ciego": false,
+        "posicion_mundo": "2.40, 0.25, -30.20"
+      },
+      {
+        "objeto": "lata roja",
+        "zona_gameobject": "GameObject_habitacion_bajo_mesita_ciego",
+        "zona_id": "habitacion_bajo_mesita",
+        "sala": "habitacion",
+        "lugar": "bajo_mesita",
+        "punto_ciego": true,
+        "posicion_mundo": "4.32, 0.26, -34.05"
+      },
+      {
+        "objeto": "regadera azul",
+        "zona_gameobject": "GameObject_salon_sofa",
+        "zona_id": "salon_sofa",
+        "sala": "salon",
+        "lugar": "sofa",
+        "punto_ciego": false,
+        "posicion_mundo": "0.63, 0.70, -24.01"
+      }
+    ]
+  },
+  {
+    "ronda": 2,
+    "asignaciones": [
+      {
+        "objeto": "libro verde",
+        "zona_gameobject": "GameObject_salon_encimera",
+        "zona_id": "salon_encimera",
+        "sala": "salon",
+        "lugar": "encimera",
+        "punto_ciego": false,
+        "posicion_mundo": "-4.27, 1.10, -24.02"
+      },
+      {
+        "objeto": "libro rojo",
+        "zona_gameobject": "GameObject_bano_lavabo",
+        "zona_id": "bano_lavabo",
+        "sala": "bano",
+        "lugar": "lavabo",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.49, 1.05, -30.35"
+      },
+      {
+        "objeto": "pelota roja de rayas",
+        "zona_gameobject": "GameObject_habitacion_cama",
+        "zona_id": "habitacion_cama",
+        "sala": "habitacion",
+        "lugar": "cama",
+        "punto_ciego": false,
+        "posicion_mundo": "2.95, 0.83, -32.64"
+      },
+      {
+        "objeto": "pelota blanca de rayas",
+        "zona_gameobject": "GameObject_habitacion_armario_ciego",
+        "zona_id": "habitacion_armario",
+        "sala": "habitacion",
+        "lugar": "armario",
+        "punto_ciego": true,
+        "posicion_mundo": "4.49, 2.24, -28.16"
+      },
+      {
+        "objeto": "pelota de tenis verde",
+        "zona_gameobject": "GameObject_bano_esquina_ciego",
+        "zona_id": "bano_esquina",
+        "sala": "bano",
+        "lugar": "esquina",
+        "punto_ciego": true,
+        "posicion_mundo": "-4.50, 0.19, -33.05"
+      },
+      {
+        "objeto": "manzana roja",
+        "zona_gameobject": "GameObject_salon_mesa_centro",
+        "zona_id": "salon_mesa_centro",
+        "sala": "salon",
+        "lugar": "mesa_centro",
+        "punto_ciego": false,
+        "posicion_mundo": "1.42, 0.67, -23.48"
+      },
+      {
+        "objeto": "manzana verde",
+        "zona_gameobject": "GameObject_salon_detras_maceta_ciego",
+        "zona_id": "salon_detras_maceta",
+        "sala": "salon",
+        "lugar": "detras_maceta",
+        "punto_ciego": true,
+        "posicion_mundo": "3.02, 0.23, -19.74"
+      },
+      {
+        "objeto": "naranja",
+        "zona_gameobject": "GameObject_salon_mesa_comedor",
+        "zona_id": "salon_mesa_comedor",
+        "sala": "salon",
+        "lugar": "mesa_comedor",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.01, 0.98, -23.40"
+      },
+      {
+        "objeto": "botella de agua roja",
+        "zona_gameobject": "GameObject_habitacion_silla",
+        "zona_id": "habitacion_silla",
+        "sala": "habitacion",
+        "lugar": "silla",
+        "punto_ciego": false,
+        "posicion_mundo": "0.32, 0.63, -33.57"
+      },
+      {
+        "objeto": "botella de agua azul",
+        "zona_gameobject": "GameObject_habitacion_mesa",
+        "zona_id": "habitacion_mesa",
+        "sala": "habitacion",
+        "lugar": "mesa",
+        "punto_ciego": false,
+        "posicion_mundo": "2.44, 1.07, -28.65"
+      },
+      {
+        "objeto": "lata roja",
+        "zona_gameobject": "GameObject_habitacion_alfombra",
+        "zona_id": "habitacion_alfombra",
+        "sala": "habitacion",
+        "lugar": "alfombra",
+        "punto_ciego": false,
+        "posicion_mundo": "2.40, 0.25, -30.20"
+      },
+      {
+        "objeto": "regadera azul",
+        "zona_gameobject": "GameObject_habitacion_bajo_mesita_ciego",
+        "zona_id": "habitacion_bajo_mesita",
+        "sala": "habitacion",
+        "lugar": "bajo_mesita",
+        "punto_ciego": true,
+        "posicion_mundo": "4.32, 0.26, -34.05"
+      },
+      {
+        "objeto": "mando televisor",
+        "zona_gameobject": "GameObject_salon_sofa",
+        "zona_id": "salon_sofa",
+        "sala": "salon",
+        "lugar": "sofa",
+        "punto_ciego": false,
+        "posicion_mundo": "0.63, 0.70, -24.01"
+      }
+    ]
+  },
+  {
+    "ronda": 3,
+    "asignaciones": [
+      {
+        "objeto": "libro rojo",
+        "zona_gameobject": "GameObject_salon_encimera",
+        "zona_id": "salon_encimera",
+        "sala": "salon",
+        "lugar": "encimera",
+        "punto_ciego": false,
+        "posicion_mundo": "-4.27, 1.10, -24.02"
+      },
+      {
+        "objeto": "pelota roja de rayas",
+        "zona_gameobject": "GameObject_bano_lavabo",
+        "zona_id": "bano_lavabo",
+        "sala": "bano",
+        "lugar": "lavabo",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.49, 1.05, -30.35"
+      },
+      {
+        "objeto": "pelota blanca de rayas",
+        "zona_gameobject": "GameObject_habitacion_cama",
+        "zona_id": "habitacion_cama",
+        "sala": "habitacion",
+        "lugar": "cama",
+        "punto_ciego": false,
+        "posicion_mundo": "2.95, 0.83, -32.64"
+      },
+      {
+        "objeto": "pelota de tenis verde",
+        "zona_gameobject": "GameObject_habitacion_armario_ciego",
+        "zona_id": "habitacion_armario",
+        "sala": "habitacion",
+        "lugar": "armario",
+        "punto_ciego": true,
+        "posicion_mundo": "4.49, 2.24, -28.16"
+      },
+      {
+        "objeto": "manzana roja",
+        "zona_gameobject": "GameObject_bano_esquina_ciego",
+        "zona_id": "bano_esquina",
+        "sala": "bano",
+        "lugar": "esquina",
+        "punto_ciego": true,
+        "posicion_mundo": "-4.50, 0.19, -33.05"
+      },
+      {
+        "objeto": "manzana verde",
+        "zona_gameobject": "GameObject_salon_mesa_centro",
+        "zona_id": "salon_mesa_centro",
+        "sala": "salon",
+        "lugar": "mesa_centro",
+        "punto_ciego": false,
+        "posicion_mundo": "1.42, 0.67, -23.48"
+      },
+      {
+        "objeto": "naranja",
+        "zona_gameobject": "GameObject_salon_detras_maceta_ciego",
+        "zona_id": "salon_detras_maceta",
+        "sala": "salon",
+        "lugar": "detras_maceta",
+        "punto_ciego": true,
+        "posicion_mundo": "3.02, 0.23, -19.74"
+      },
+      {
+        "objeto": "botella de agua roja",
+        "zona_gameobject": "GameObject_salon_mesa_comedor",
+        "zona_id": "salon_mesa_comedor",
+        "sala": "salon",
+        "lugar": "mesa_comedor",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.01, 0.98, -23.40"
+      },
+      {
+        "objeto": "botella de agua azul",
+        "zona_gameobject": "GameObject_habitacion_silla",
+        "zona_id": "habitacion_silla",
+        "sala": "habitacion",
+        "lugar": "silla",
+        "punto_ciego": false,
+        "posicion_mundo": "0.32, 0.63, -33.57"
+      },
+      {
+        "objeto": "lata roja",
+        "zona_gameobject": "GameObject_habitacion_mesa",
+        "zona_id": "habitacion_mesa",
+        "sala": "habitacion",
+        "lugar": "mesa",
+        "punto_ciego": false,
+        "posicion_mundo": "2.44, 1.07, -28.65"
+      },
+      {
+        "objeto": "regadera azul",
+        "zona_gameobject": "GameObject_habitacion_alfombra",
+        "zona_id": "habitacion_alfombra",
+        "sala": "habitacion",
+        "lugar": "alfombra",
+        "punto_ciego": false,
+        "posicion_mundo": "2.40, 0.25, -30.20"
+      },
+      {
+        "objeto": "mando televisor",
+        "zona_gameobject": "GameObject_habitacion_bajo_mesita_ciego",
+        "zona_id": "habitacion_bajo_mesita",
+        "sala": "habitacion",
+        "lugar": "bajo_mesita",
+        "punto_ciego": true,
+        "posicion_mundo": "4.32, 0.26, -34.05"
+      },
+      {
+        "objeto": "encendedor azul",
+        "zona_gameobject": "GameObject_salon_sofa",
+        "zona_id": "salon_sofa",
+        "sala": "salon",
+        "lugar": "sofa",
+        "punto_ciego": false,
+        "posicion_mundo": "0.63, 0.70, -24.01"
+      }
+    ]
+  },
+  {
+    "ronda": 4,
+    "asignaciones": [
+      {
+        "objeto": "pelota roja de rayas",
+        "zona_gameobject": "GameObject_salon_encimera",
+        "zona_id": "salon_encimera",
+        "sala": "salon",
+        "lugar": "encimera",
+        "punto_ciego": false,
+        "posicion_mundo": "-4.27, 1.10, -24.02"
+      },
+      {
+        "objeto": "pelota blanca de rayas",
+        "zona_gameobject": "GameObject_bano_lavabo",
+        "zona_id": "bano_lavabo",
+        "sala": "bano",
+        "lugar": "lavabo",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.49, 1.05, -30.35"
+      },
+      {
+        "objeto": "pelota de tenis verde",
+        "zona_gameobject": "GameObject_habitacion_cama",
+        "zona_id": "habitacion_cama",
+        "sala": "habitacion",
+        "lugar": "cama",
+        "punto_ciego": false,
+        "posicion_mundo": "2.95, 0.83, -32.64"
+      },
+      {
+        "objeto": "manzana roja",
+        "zona_gameobject": "GameObject_habitacion_armario_ciego",
+        "zona_id": "habitacion_armario",
+        "sala": "habitacion",
+        "lugar": "armario",
+        "punto_ciego": true,
+        "posicion_mundo": "4.49, 2.24, -28.16"
+      },
+      {
+        "objeto": "manzana verde",
+        "zona_gameobject": "GameObject_bano_esquina_ciego",
+        "zona_id": "bano_esquina",
+        "sala": "bano",
+        "lugar": "esquina",
+        "punto_ciego": true,
+        "posicion_mundo": "-4.50, 0.19, -33.05"
+      },
+      {
+        "objeto": "naranja",
+        "zona_gameobject": "GameObject_salon_mesa_centro",
+        "zona_id": "salon_mesa_centro",
+        "sala": "salon",
+        "lugar": "mesa_centro",
+        "punto_ciego": false,
+        "posicion_mundo": "1.42, 0.67, -23.48"
+      },
+      {
+        "objeto": "botella de agua roja",
+        "zona_gameobject": "GameObject_salon_detras_maceta_ciego",
+        "zona_id": "salon_detras_maceta",
+        "sala": "salon",
+        "lugar": "detras_maceta",
+        "punto_ciego": true,
+        "posicion_mundo": "3.02, 0.23, -19.74"
+      },
+      {
+        "objeto": "botella de agua azul",
+        "zona_gameobject": "GameObject_salon_mesa_comedor",
+        "zona_id": "salon_mesa_comedor",
+        "sala": "salon",
+        "lugar": "mesa_comedor",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.01, 0.98, -23.40"
+      },
+      {
+        "objeto": "lata roja",
+        "zona_gameobject": "GameObject_habitacion_silla",
+        "zona_id": "habitacion_silla",
+        "sala": "habitacion",
+        "lugar": "silla",
+        "punto_ciego": false,
+        "posicion_mundo": "0.32, 0.63, -33.57"
+      },
+      {
+        "objeto": "regadera azul",
+        "zona_gameobject": "GameObject_habitacion_mesa",
+        "zona_id": "habitacion_mesa",
+        "sala": "habitacion",
+        "lugar": "mesa",
+        "punto_ciego": false,
+        "posicion_mundo": "2.44, 1.07, -28.65"
+      },
+      {
+        "objeto": "mando televisor",
+        "zona_gameobject": "GameObject_habitacion_alfombra",
+        "zona_id": "habitacion_alfombra",
+        "sala": "habitacion",
+        "lugar": "alfombra",
+        "punto_ciego": false,
+        "posicion_mundo": "2.40, 0.25, -30.20"
+      },
+      {
+        "objeto": "encendedor azul",
+        "zona_gameobject": "GameObject_habitacion_bajo_mesita_ciego",
+        "zona_id": "habitacion_bajo_mesita",
+        "sala": "habitacion",
+        "lugar": "bajo_mesita",
+        "punto_ciego": true,
+        "posicion_mundo": "4.32, 0.26, -34.05"
+      },
+      {
+        "objeto": "pistola nerf",
+        "zona_gameobject": "GameObject_salon_sofa",
+        "zona_id": "salon_sofa",
+        "sala": "salon",
+        "lugar": "sofa",
+        "punto_ciego": false,
+        "posicion_mundo": "0.63, 0.70, -24.01"
+      }
+    ]
+  },
+  {
+    "ronda": 5,
+    "asignaciones": [
+      {
+        "objeto": "pelota blanca de rayas",
+        "zona_gameobject": "GameObject_salon_encimera",
+        "zona_id": "salon_encimera",
+        "sala": "salon",
+        "lugar": "encimera",
+        "punto_ciego": false,
+        "posicion_mundo": "-4.27, 1.10, -24.02"
+      },
+      {
+        "objeto": "pelota de tenis verde",
+        "zona_gameobject": "GameObject_bano_lavabo",
+        "zona_id": "bano_lavabo",
+        "sala": "bano",
+        "lugar": "lavabo",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.49, 1.05, -30.35"
+      },
+      {
+        "objeto": "manzana roja",
+        "zona_gameobject": "GameObject_habitacion_cama",
+        "zona_id": "habitacion_cama",
+        "sala": "habitacion",
+        "lugar": "cama",
+        "punto_ciego": false,
+        "posicion_mundo": "2.95, 0.83, -32.64"
+      },
+      {
+        "objeto": "manzana verde",
+        "zona_gameobject": "GameObject_habitacion_armario_ciego",
+        "zona_id": "habitacion_armario",
+        "sala": "habitacion",
+        "lugar": "armario",
+        "punto_ciego": true,
+        "posicion_mundo": "4.49, 2.24, -28.16"
+      },
+      {
+        "objeto": "naranja",
+        "zona_gameobject": "GameObject_bano_esquina_ciego",
+        "zona_id": "bano_esquina",
+        "sala": "bano",
+        "lugar": "esquina",
+        "punto_ciego": true,
+        "posicion_mundo": "-4.50, 0.19, -33.05"
+      },
+      {
+        "objeto": "botella de agua roja",
+        "zona_gameobject": "GameObject_salon_mesa_centro",
+        "zona_id": "salon_mesa_centro",
+        "sala": "salon",
+        "lugar": "mesa_centro",
+        "punto_ciego": false,
+        "posicion_mundo": "1.42, 0.67, -23.48"
+      },
+      {
+        "objeto": "botella de agua azul",
+        "zona_gameobject": "GameObject_salon_detras_maceta_ciego",
+        "zona_id": "salon_detras_maceta",
+        "sala": "salon",
+        "lugar": "detras_maceta",
+        "punto_ciego": true,
+        "posicion_mundo": "3.02, 0.23, -19.74"
+      },
+      {
+        "objeto": "lata roja",
+        "zona_gameobject": "GameObject_salon_mesa_comedor",
+        "zona_id": "salon_mesa_comedor",
+        "sala": "salon",
+        "lugar": "mesa_comedor",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.01, 0.98, -23.40"
+      },
+      {
+        "objeto": "regadera azul",
+        "zona_gameobject": "GameObject_habitacion_silla",
+        "zona_id": "habitacion_silla",
+        "sala": "habitacion",
+        "lugar": "silla",
+        "punto_ciego": false,
+        "posicion_mundo": "0.32, 0.63, -33.57"
+      },
+      {
+        "objeto": "mando televisor",
+        "zona_gameobject": "GameObject_habitacion_mesa",
+        "zona_id": "habitacion_mesa",
+        "sala": "habitacion",
+        "lugar": "mesa",
+        "punto_ciego": false,
+        "posicion_mundo": "2.44, 1.07, -28.65"
+      },
+      {
+        "objeto": "encendedor azul",
+        "zona_gameobject": "GameObject_habitacion_alfombra",
+        "zona_id": "habitacion_alfombra",
+        "sala": "habitacion",
+        "lugar": "alfombra",
+        "punto_ciego": false,
+        "posicion_mundo": "2.40, 0.25, -30.20"
+      },
+      {
+        "objeto": "pistola nerf",
+        "zona_gameobject": "GameObject_habitacion_bajo_mesita_ciego",
+        "zona_id": "habitacion_bajo_mesita",
+        "sala": "habitacion",
+        "lugar": "bajo_mesita",
+        "punto_ciego": true,
+        "posicion_mundo": "4.32, 0.26, -34.05"
+      },
+      {
+        "objeto": "balon de baloncesto",
+        "zona_gameobject": "GameObject_salon_sofa",
+        "zona_id": "salon_sofa",
+        "sala": "salon",
+        "lugar": "sofa",
+        "punto_ciego": false,
+        "posicion_mundo": "0.63, 0.70, -24.01"
+      }
+    ]
+  },
+  {
+    "ronda": 6,
+    "asignaciones": [
+      {
+        "objeto": "pelota de tenis verde",
+        "zona_gameobject": "GameObject_salon_encimera",
+        "zona_id": "salon_encimera",
+        "sala": "salon",
+        "lugar": "encimera",
+        "punto_ciego": false,
+        "posicion_mundo": "-4.27, 1.10, -24.02"
+      },
+      {
+        "objeto": "manzana roja",
+        "zona_gameobject": "GameObject_bano_lavabo",
+        "zona_id": "bano_lavabo",
+        "sala": "bano",
+        "lugar": "lavabo",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.49, 1.05, -30.35"
+      },
+      {
+        "objeto": "manzana verde",
+        "zona_gameobject": "GameObject_habitacion_cama",
+        "zona_id": "habitacion_cama",
+        "sala": "habitacion",
+        "lugar": "cama",
+        "punto_ciego": false,
+        "posicion_mundo": "2.95, 0.83, -32.64"
+      },
+      {
+        "objeto": "naranja",
+        "zona_gameobject": "GameObject_habitacion_armario_ciego",
+        "zona_id": "habitacion_armario",
+        "sala": "habitacion",
+        "lugar": "armario",
+        "punto_ciego": true,
+        "posicion_mundo": "4.49, 2.24, -28.16"
+      },
+      {
+        "objeto": "botella de agua roja",
+        "zona_gameobject": "GameObject_bano_esquina_ciego",
+        "zona_id": "bano_esquina",
+        "sala": "bano",
+        "lugar": "esquina",
+        "punto_ciego": true,
+        "posicion_mundo": "-4.50, 0.19, -33.05"
+      },
+      {
+        "objeto": "botella de agua azul",
+        "zona_gameobject": "GameObject_salon_mesa_centro",
+        "zona_id": "salon_mesa_centro",
+        "sala": "salon",
+        "lugar": "mesa_centro",
+        "punto_ciego": false,
+        "posicion_mundo": "1.42, 0.67, -23.48"
+      },
+      {
+        "objeto": "lata roja",
+        "zona_gameobject": "GameObject_salon_detras_maceta_ciego",
+        "zona_id": "salon_detras_maceta",
+        "sala": "salon",
+        "lugar": "detras_maceta",
+        "punto_ciego": true,
+        "posicion_mundo": "3.02, 0.23, -19.74"
+      },
+      {
+        "objeto": "regadera azul",
+        "zona_gameobject": "GameObject_salon_mesa_comedor",
+        "zona_id": "salon_mesa_comedor",
+        "sala": "salon",
+        "lugar": "mesa_comedor",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.01, 0.98, -23.40"
+      },
+      {
+        "objeto": "mando televisor",
+        "zona_gameobject": "GameObject_habitacion_silla",
+        "zona_id": "habitacion_silla",
+        "sala": "habitacion",
+        "lugar": "silla",
+        "punto_ciego": false,
+        "posicion_mundo": "0.32, 0.63, -33.57"
+      },
+      {
+        "objeto": "encendedor azul",
+        "zona_gameobject": "GameObject_habitacion_mesa",
+        "zona_id": "habitacion_mesa",
+        "sala": "habitacion",
+        "lugar": "mesa",
+        "punto_ciego": false,
+        "posicion_mundo": "2.44, 1.07, -28.65"
+      },
+      {
+        "objeto": "pistola nerf",
+        "zona_gameobject": "GameObject_habitacion_alfombra",
+        "zona_id": "habitacion_alfombra",
+        "sala": "habitacion",
+        "lugar": "alfombra",
+        "punto_ciego": false,
+        "posicion_mundo": "2.40, 0.25, -30.20"
+      },
+      {
+        "objeto": "balon de baloncesto",
+        "zona_gameobject": "GameObject_habitacion_bajo_mesita_ciego",
+        "zona_id": "habitacion_bajo_mesita",
+        "sala": "habitacion",
+        "lugar": "bajo_mesita",
+        "punto_ciego": true,
+        "posicion_mundo": "4.32, 0.26, -34.05"
+      },
+      {
+        "objeto": "jabon verde",
+        "zona_gameobject": "GameObject_salon_sofa",
+        "zona_id": "salon_sofa",
+        "sala": "salon",
+        "lugar": "sofa",
+        "punto_ciego": false,
+        "posicion_mundo": "0.63, 0.70, -24.01"
+      }
+    ]
+  },
+  {
+    "ronda": 7,
+    "asignaciones": [
+      {
+        "objeto": "manzana roja",
+        "zona_gameobject": "GameObject_salon_encimera",
+        "zona_id": "salon_encimera",
+        "sala": "salon",
+        "lugar": "encimera",
+        "punto_ciego": false,
+        "posicion_mundo": "-4.27, 1.10, -24.02"
+      },
+      {
+        "objeto": "manzana verde",
+        "zona_gameobject": "GameObject_bano_lavabo",
+        "zona_id": "bano_lavabo",
+        "sala": "bano",
+        "lugar": "lavabo",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.49, 1.05, -30.35"
+      },
+      {
+        "objeto": "naranja",
+        "zona_gameobject": "GameObject_habitacion_cama",
+        "zona_id": "habitacion_cama",
+        "sala": "habitacion",
+        "lugar": "cama",
+        "punto_ciego": false,
+        "posicion_mundo": "2.95, 0.83, -32.64"
+      },
+      {
+        "objeto": "botella de agua roja",
+        "zona_gameobject": "GameObject_habitacion_armario_ciego",
+        "zona_id": "habitacion_armario",
+        "sala": "habitacion",
+        "lugar": "armario",
+        "punto_ciego": true,
+        "posicion_mundo": "4.49, 2.24, -28.16"
+      },
+      {
+        "objeto": "botella de agua azul",
+        "zona_gameobject": "GameObject_bano_esquina_ciego",
+        "zona_id": "bano_esquina",
+        "sala": "bano",
+        "lugar": "esquina",
+        "punto_ciego": true,
+        "posicion_mundo": "-4.50, 0.19, -33.05"
+      },
+      {
+        "objeto": "lata roja",
+        "zona_gameobject": "GameObject_salon_mesa_centro",
+        "zona_id": "salon_mesa_centro",
+        "sala": "salon",
+        "lugar": "mesa_centro",
+        "punto_ciego": false,
+        "posicion_mundo": "1.42, 0.67, -23.48"
+      },
+      {
+        "objeto": "regadera azul",
+        "zona_gameobject": "GameObject_salon_detras_maceta_ciego",
+        "zona_id": "salon_detras_maceta",
+        "sala": "salon",
+        "lugar": "detras_maceta",
+        "punto_ciego": true,
+        "posicion_mundo": "3.02, 0.23, -19.74"
+      },
+      {
+        "objeto": "mando televisor",
+        "zona_gameobject": "GameObject_salon_mesa_comedor",
+        "zona_id": "salon_mesa_comedor",
+        "sala": "salon",
+        "lugar": "mesa_comedor",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.01, 0.98, -23.40"
+      },
+      {
+        "objeto": "encendedor azul",
+        "zona_gameobject": "GameObject_habitacion_silla",
+        "zona_id": "habitacion_silla",
+        "sala": "habitacion",
+        "lugar": "silla",
+        "punto_ciego": false,
+        "posicion_mundo": "0.32, 0.63, -33.57"
+      },
+      {
+        "objeto": "pistola nerf",
+        "zona_gameobject": "GameObject_habitacion_mesa",
+        "zona_id": "habitacion_mesa",
+        "sala": "habitacion",
+        "lugar": "mesa",
+        "punto_ciego": false,
+        "posicion_mundo": "2.44, 1.07, -28.65"
+      },
+      {
+        "objeto": "balon de baloncesto",
+        "zona_gameobject": "GameObject_habitacion_alfombra",
+        "zona_id": "habitacion_alfombra",
+        "sala": "habitacion",
+        "lugar": "alfombra",
+        "punto_ciego": false,
+        "posicion_mundo": "2.40, 0.25, -30.20"
+      },
+      {
+        "objeto": "jabon verde",
+        "zona_gameobject": "GameObject_habitacion_bajo_mesita_ciego",
+        "zona_id": "habitacion_bajo_mesita",
+        "sala": "habitacion",
+        "lugar": "bajo_mesita",
+        "punto_ciego": true,
+        "posicion_mundo": "4.32, 0.26, -34.05"
+      },
+      {
+        "objeto": "libro amarillo",
+        "zona_gameobject": "GameObject_salon_sofa",
+        "zona_id": "salon_sofa",
+        "sala": "salon",
+        "lugar": "sofa",
+        "punto_ciego": false,
+        "posicion_mundo": "0.63, 0.70, -24.01"
+      }
+    ]
+  },
+  {
+    "ronda": 8,
+    "asignaciones": [
+      {
+        "objeto": "manzana verde",
+        "zona_gameobject": "GameObject_salon_encimera",
+        "zona_id": "salon_encimera",
+        "sala": "salon",
+        "lugar": "encimera",
+        "punto_ciego": false,
+        "posicion_mundo": "-4.27, 1.10, -24.02"
+      },
+      {
+        "objeto": "naranja",
+        "zona_gameobject": "GameObject_bano_lavabo",
+        "zona_id": "bano_lavabo",
+        "sala": "bano",
+        "lugar": "lavabo",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.49, 1.05, -30.35"
+      },
+      {
+        "objeto": "botella de agua roja",
+        "zona_gameobject": "GameObject_habitacion_cama",
+        "zona_id": "habitacion_cama",
+        "sala": "habitacion",
+        "lugar": "cama",
+        "punto_ciego": false,
+        "posicion_mundo": "2.95, 0.83, -32.64"
+      },
+      {
+        "objeto": "botella de agua azul",
+        "zona_gameobject": "GameObject_habitacion_armario_ciego",
+        "zona_id": "habitacion_armario",
+        "sala": "habitacion",
+        "lugar": "armario",
+        "punto_ciego": true,
+        "posicion_mundo": "4.49, 2.24, -28.16"
+      },
+      {
+        "objeto": "lata roja",
+        "zona_gameobject": "GameObject_bano_esquina_ciego",
+        "zona_id": "bano_esquina",
+        "sala": "bano",
+        "lugar": "esquina",
+        "punto_ciego": true,
+        "posicion_mundo": "-4.50, 0.19, -33.05"
+      },
+      {
+        "objeto": "regadera azul",
+        "zona_gameobject": "GameObject_salon_mesa_centro",
+        "zona_id": "salon_mesa_centro",
+        "sala": "salon",
+        "lugar": "mesa_centro",
+        "punto_ciego": false,
+        "posicion_mundo": "1.42, 0.67, -23.48"
+      },
+      {
+        "objeto": "mando televisor",
+        "zona_gameobject": "GameObject_salon_detras_maceta_ciego",
+        "zona_id": "salon_detras_maceta",
+        "sala": "salon",
+        "lugar": "detras_maceta",
+        "punto_ciego": true,
+        "posicion_mundo": "3.02, 0.23, -19.74"
+      },
+      {
+        "objeto": "encendedor azul",
+        "zona_gameobject": "GameObject_salon_mesa_comedor",
+        "zona_id": "salon_mesa_comedor",
+        "sala": "salon",
+        "lugar": "mesa_comedor",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.01, 0.98, -23.40"
+      },
+      {
+        "objeto": "pistola nerf",
+        "zona_gameobject": "GameObject_habitacion_silla",
+        "zona_id": "habitacion_silla",
+        "sala": "habitacion",
+        "lugar": "silla",
+        "punto_ciego": false,
+        "posicion_mundo": "0.32, 0.63, -33.57"
+      },
+      {
+        "objeto": "balon de baloncesto",
+        "zona_gameobject": "GameObject_habitacion_mesa",
+        "zona_id": "habitacion_mesa",
+        "sala": "habitacion",
+        "lugar": "mesa",
+        "punto_ciego": false,
+        "posicion_mundo": "2.44, 1.07, -28.65"
+      },
+      {
+        "objeto": "jabon verde",
+        "zona_gameobject": "GameObject_habitacion_alfombra",
+        "zona_id": "habitacion_alfombra",
+        "sala": "habitacion",
+        "lugar": "alfombra",
+        "punto_ciego": false,
+        "posicion_mundo": "2.40, 0.25, -30.20"
+      },
+      {
+        "objeto": "libro amarillo",
+        "zona_gameobject": "GameObject_habitacion_bajo_mesita_ciego",
+        "zona_id": "habitacion_bajo_mesita",
+        "sala": "habitacion",
+        "lugar": "bajo_mesita",
+        "punto_ciego": true,
+        "posicion_mundo": "4.32, 0.26, -34.05"
+      },
+      {
+        "objeto": "libro verde",
+        "zona_gameobject": "GameObject_salon_sofa",
+        "zona_id": "salon_sofa",
+        "sala": "salon",
+        "lugar": "sofa",
+        "punto_ciego": false,
+        "posicion_mundo": "0.63, 0.70, -24.01"
+      }
+    ]
+  },
+  {
+    "ronda": 9,
+    "asignaciones": [
+      {
+        "objeto": "naranja",
+        "zona_gameobject": "GameObject_salon_encimera",
+        "zona_id": "salon_encimera",
+        "sala": "salon",
+        "lugar": "encimera",
+        "punto_ciego": false,
+        "posicion_mundo": "-4.27, 1.10, -24.02"
+      },
+      {
+        "objeto": "botella de agua roja",
+        "zona_gameobject": "GameObject_bano_lavabo",
+        "zona_id": "bano_lavabo",
+        "sala": "bano",
+        "lugar": "lavabo",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.49, 1.05, -30.35"
+      },
+      {
+        "objeto": "botella de agua azul",
+        "zona_gameobject": "GameObject_habitacion_cama",
+        "zona_id": "habitacion_cama",
+        "sala": "habitacion",
+        "lugar": "cama",
+        "punto_ciego": false,
+        "posicion_mundo": "2.95, 0.83, -32.64"
+      },
+      {
+        "objeto": "lata roja",
+        "zona_gameobject": "GameObject_habitacion_armario_ciego",
+        "zona_id": "habitacion_armario",
+        "sala": "habitacion",
+        "lugar": "armario",
+        "punto_ciego": true,
+        "posicion_mundo": "4.49, 2.24, -28.16"
+      },
+      {
+        "objeto": "regadera azul",
+        "zona_gameobject": "GameObject_bano_esquina_ciego",
+        "zona_id": "bano_esquina",
+        "sala": "bano",
+        "lugar": "esquina",
+        "punto_ciego": true,
+        "posicion_mundo": "-4.50, 0.19, -33.05"
+      },
+      {
+        "objeto": "mando televisor",
+        "zona_gameobject": "GameObject_salon_mesa_centro",
+        "zona_id": "salon_mesa_centro",
+        "sala": "salon",
+        "lugar": "mesa_centro",
+        "punto_ciego": false,
+        "posicion_mundo": "1.42, 0.67, -23.48"
+      },
+      {
+        "objeto": "encendedor azul",
+        "zona_gameobject": "GameObject_salon_detras_maceta_ciego",
+        "zona_id": "salon_detras_maceta",
+        "sala": "salon",
+        "lugar": "detras_maceta",
+        "punto_ciego": true,
+        "posicion_mundo": "3.02, 0.23, -19.74"
+      },
+      {
+        "objeto": "pistola nerf",
+        "zona_gameobject": "GameObject_salon_mesa_comedor",
+        "zona_id": "salon_mesa_comedor",
+        "sala": "salon",
+        "lugar": "mesa_comedor",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.01, 0.98, -23.40"
+      },
+      {
+        "objeto": "balon de baloncesto",
+        "zona_gameobject": "GameObject_habitacion_silla",
+        "zona_id": "habitacion_silla",
+        "sala": "habitacion",
+        "lugar": "silla",
+        "punto_ciego": false,
+        "posicion_mundo": "0.32, 0.63, -33.57"
+      },
+      {
+        "objeto": "jabon verde",
+        "zona_gameobject": "GameObject_habitacion_mesa",
+        "zona_id": "habitacion_mesa",
+        "sala": "habitacion",
+        "lugar": "mesa",
+        "punto_ciego": false,
+        "posicion_mundo": "2.44, 1.07, -28.65"
+      },
+      {
+        "objeto": "libro amarillo",
+        "zona_gameobject": "GameObject_habitacion_alfombra",
+        "zona_id": "habitacion_alfombra",
+        "sala": "habitacion",
+        "lugar": "alfombra",
+        "punto_ciego": false,
+        "posicion_mundo": "2.40, 0.25, -30.20"
+      },
+      {
+        "objeto": "libro verde",
+        "zona_gameobject": "GameObject_habitacion_bajo_mesita_ciego",
+        "zona_id": "habitacion_bajo_mesita",
+        "sala": "habitacion",
+        "lugar": "bajo_mesita",
+        "punto_ciego": true,
+        "posicion_mundo": "4.32, 0.26, -34.05"
+      },
+      {
+        "objeto": "libro rojo",
+        "zona_gameobject": "GameObject_salon_sofa",
+        "zona_id": "salon_sofa",
+        "sala": "salon",
+        "lugar": "sofa",
+        "punto_ciego": false,
+        "posicion_mundo": "0.63, 0.70, -24.01"
+      }
+    ]
+  },
+  {
+    "ronda": 10,
+    "asignaciones": [
+      {
+        "objeto": "botella de agua roja",
+        "zona_gameobject": "GameObject_salon_encimera",
+        "zona_id": "salon_encimera",
+        "sala": "salon",
+        "lugar": "encimera",
+        "punto_ciego": false,
+        "posicion_mundo": "-4.27, 1.10, -24.02"
+      },
+      {
+        "objeto": "botella de agua azul",
+        "zona_gameobject": "GameObject_bano_lavabo",
+        "zona_id": "bano_lavabo",
+        "sala": "bano",
+        "lugar": "lavabo",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.49, 1.05, -30.35"
+      },
+      {
+        "objeto": "lata roja",
+        "zona_gameobject": "GameObject_habitacion_cama",
+        "zona_id": "habitacion_cama",
+        "sala": "habitacion",
+        "lugar": "cama",
+        "punto_ciego": false,
+        "posicion_mundo": "2.95, 0.83, -32.64"
+      },
+      {
+        "objeto": "regadera azul",
+        "zona_gameobject": "GameObject_habitacion_armario_ciego",
+        "zona_id": "habitacion_armario",
+        "sala": "habitacion",
+        "lugar": "armario",
+        "punto_ciego": true,
+        "posicion_mundo": "4.49, 2.24, -28.16"
+      },
+      {
+        "objeto": "mando televisor",
+        "zona_gameobject": "GameObject_bano_esquina_ciego",
+        "zona_id": "bano_esquina",
+        "sala": "bano",
+        "lugar": "esquina",
+        "punto_ciego": true,
+        "posicion_mundo": "-4.50, 0.19, -33.05"
+      },
+      {
+        "objeto": "encendedor azul",
+        "zona_gameobject": "GameObject_salon_mesa_centro",
+        "zona_id": "salon_mesa_centro",
+        "sala": "salon",
+        "lugar": "mesa_centro",
+        "punto_ciego": false,
+        "posicion_mundo": "1.42, 0.67, -23.48"
+      },
+      {
+        "objeto": "pistola nerf",
+        "zona_gameobject": "GameObject_salon_detras_maceta_ciego",
+        "zona_id": "salon_detras_maceta",
+        "sala": "salon",
+        "lugar": "detras_maceta",
+        "punto_ciego": true,
+        "posicion_mundo": "3.02, 0.23, -19.74"
+      },
+      {
+        "objeto": "balon de baloncesto",
+        "zona_gameobject": "GameObject_salon_mesa_comedor",
+        "zona_id": "salon_mesa_comedor",
+        "sala": "salon",
+        "lugar": "mesa_comedor",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.01, 0.98, -23.40"
+      },
+      {
+        "objeto": "jabon verde",
+        "zona_gameobject": "GameObject_habitacion_silla",
+        "zona_id": "habitacion_silla",
+        "sala": "habitacion",
+        "lugar": "silla",
+        "punto_ciego": false,
+        "posicion_mundo": "0.32, 0.63, -33.57"
+      },
+      {
+        "objeto": "libro amarillo",
+        "zona_gameobject": "GameObject_habitacion_mesa",
+        "zona_id": "habitacion_mesa",
+        "sala": "habitacion",
+        "lugar": "mesa",
+        "punto_ciego": false,
+        "posicion_mundo": "2.44, 1.07, -28.65"
+      },
+      {
+        "objeto": "libro verde",
+        "zona_gameobject": "GameObject_habitacion_alfombra",
+        "zona_id": "habitacion_alfombra",
+        "sala": "habitacion",
+        "lugar": "alfombra",
+        "punto_ciego": false,
+        "posicion_mundo": "2.40, 0.25, -30.20"
+      },
+      {
+        "objeto": "libro rojo",
+        "zona_gameobject": "GameObject_habitacion_bajo_mesita_ciego",
+        "zona_id": "habitacion_bajo_mesita",
+        "sala": "habitacion",
+        "lugar": "bajo_mesita",
+        "punto_ciego": true,
+        "posicion_mundo": "4.32, 0.26, -34.05"
+      },
+      {
+        "objeto": "pelota roja de rayas",
+        "zona_gameobject": "GameObject_salon_sofa",
+        "zona_id": "salon_sofa",
+        "sala": "salon",
+        "lugar": "sofa",
+        "punto_ciego": false,
+        "posicion_mundo": "0.63, 0.70, -24.01"
+      }
+    ]
+  },
+  {
+    "ronda": 11,
+    "asignaciones": [
+      {
+        "objeto": "botella de agua azul",
+        "zona_gameobject": "GameObject_salon_encimera",
+        "zona_id": "salon_encimera",
+        "sala": "salon",
+        "lugar": "encimera",
+        "punto_ciego": false,
+        "posicion_mundo": "-4.27, 1.10, -24.02"
+      },
+      {
+        "objeto": "lata roja",
+        "zona_gameobject": "GameObject_bano_lavabo",
+        "zona_id": "bano_lavabo",
+        "sala": "bano",
+        "lugar": "lavabo",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.49, 1.05, -30.35"
+      },
+      {
+        "objeto": "regadera azul",
+        "zona_gameobject": "GameObject_habitacion_cama",
+        "zona_id": "habitacion_cama",
+        "sala": "habitacion",
+        "lugar": "cama",
+        "punto_ciego": false,
+        "posicion_mundo": "2.95, 0.83, -32.64"
+      },
+      {
+        "objeto": "mando televisor",
+        "zona_gameobject": "GameObject_habitacion_armario_ciego",
+        "zona_id": "habitacion_armario",
+        "sala": "habitacion",
+        "lugar": "armario",
+        "punto_ciego": true,
+        "posicion_mundo": "4.49, 2.24, -28.16"
+      },
+      {
+        "objeto": "encendedor azul",
+        "zona_gameobject": "GameObject_bano_esquina_ciego",
+        "zona_id": "bano_esquina",
+        "sala": "bano",
+        "lugar": "esquina",
+        "punto_ciego": true,
+        "posicion_mundo": "-4.50, 0.19, -33.05"
+      },
+      {
+        "objeto": "pistola nerf",
+        "zona_gameobject": "GameObject_salon_mesa_centro",
+        "zona_id": "salon_mesa_centro",
+        "sala": "salon",
+        "lugar": "mesa_centro",
+        "punto_ciego": false,
+        "posicion_mundo": "1.42, 0.67, -23.48"
+      },
+      {
+        "objeto": "balon de baloncesto",
+        "zona_gameobject": "GameObject_salon_detras_maceta_ciego",
+        "zona_id": "salon_detras_maceta",
+        "sala": "salon",
+        "lugar": "detras_maceta",
+        "punto_ciego": true,
+        "posicion_mundo": "3.02, 0.23, -19.74"
+      },
+      {
+        "objeto": "jabon verde",
+        "zona_gameobject": "GameObject_salon_mesa_comedor",
+        "zona_id": "salon_mesa_comedor",
+        "sala": "salon",
+        "lugar": "mesa_comedor",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.01, 0.98, -23.40"
+      },
+      {
+        "objeto": "libro amarillo",
+        "zona_gameobject": "GameObject_habitacion_silla",
+        "zona_id": "habitacion_silla",
+        "sala": "habitacion",
+        "lugar": "silla",
+        "punto_ciego": false,
+        "posicion_mundo": "0.32, 0.63, -33.57"
+      },
+      {
+        "objeto": "libro verde",
+        "zona_gameobject": "GameObject_habitacion_mesa",
+        "zona_id": "habitacion_mesa",
+        "sala": "habitacion",
+        "lugar": "mesa",
+        "punto_ciego": false,
+        "posicion_mundo": "2.44, 1.07, -28.65"
+      },
+      {
+        "objeto": "libro rojo",
+        "zona_gameobject": "GameObject_habitacion_alfombra",
+        "zona_id": "habitacion_alfombra",
+        "sala": "habitacion",
+        "lugar": "alfombra",
+        "punto_ciego": false,
+        "posicion_mundo": "2.40, 0.25, -30.20"
+      },
+      {
+        "objeto": "pelota roja de rayas",
+        "zona_gameobject": "GameObject_habitacion_bajo_mesita_ciego",
+        "zona_id": "habitacion_bajo_mesita",
+        "sala": "habitacion",
+        "lugar": "bajo_mesita",
+        "punto_ciego": true,
+        "posicion_mundo": "4.32, 0.26, -34.05"
+      },
+      {
+        "objeto": "pelota blanca de rayas",
+        "zona_gameobject": "GameObject_salon_sofa",
+        "zona_id": "salon_sofa",
+        "sala": "salon",
+        "lugar": "sofa",
+        "punto_ciego": false,
+        "posicion_mundo": "0.63, 0.70, -24.01"
+      }
+    ]
+  },
+  {
+    "ronda": 12,
+    "asignaciones": [
+      {
+        "objeto": "lata roja",
+        "zona_gameobject": "GameObject_salon_encimera",
+        "zona_id": "salon_encimera",
+        "sala": "salon",
+        "lugar": "encimera",
+        "punto_ciego": false,
+        "posicion_mundo": "-4.27, 1.10, -24.02"
+      },
+      {
+        "objeto": "regadera azul",
+        "zona_gameobject": "GameObject_bano_lavabo",
+        "zona_id": "bano_lavabo",
+        "sala": "bano",
+        "lugar": "lavabo",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.49, 1.05, -30.35"
+      },
+      {
+        "objeto": "mando televisor",
+        "zona_gameobject": "GameObject_habitacion_cama",
+        "zona_id": "habitacion_cama",
+        "sala": "habitacion",
+        "lugar": "cama",
+        "punto_ciego": false,
+        "posicion_mundo": "2.95, 0.83, -32.64"
+      },
+      {
+        "objeto": "encendedor azul",
+        "zona_gameobject": "GameObject_habitacion_armario_ciego",
+        "zona_id": "habitacion_armario",
+        "sala": "habitacion",
+        "lugar": "armario",
+        "punto_ciego": true,
+        "posicion_mundo": "4.49, 2.24, -28.16"
+      },
+      {
+        "objeto": "pistola nerf",
+        "zona_gameobject": "GameObject_bano_esquina_ciego",
+        "zona_id": "bano_esquina",
+        "sala": "bano",
+        "lugar": "esquina",
+        "punto_ciego": true,
+        "posicion_mundo": "-4.50, 0.19, -33.05"
+      },
+      {
+        "objeto": "balon de baloncesto",
+        "zona_gameobject": "GameObject_salon_mesa_centro",
+        "zona_id": "salon_mesa_centro",
+        "sala": "salon",
+        "lugar": "mesa_centro",
+        "punto_ciego": false,
+        "posicion_mundo": "1.42, 0.67, -23.48"
+      },
+      {
+        "objeto": "jabon verde",
+        "zona_gameobject": "GameObject_salon_detras_maceta_ciego",
+        "zona_id": "salon_detras_maceta",
+        "sala": "salon",
+        "lugar": "detras_maceta",
+        "punto_ciego": true,
+        "posicion_mundo": "3.02, 0.23, -19.74"
+      },
+      {
+        "objeto": "libro amarillo",
+        "zona_gameobject": "GameObject_salon_mesa_comedor",
+        "zona_id": "salon_mesa_comedor",
+        "sala": "salon",
+        "lugar": "mesa_comedor",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.01, 0.98, -23.40"
+      },
+      {
+        "objeto": "libro verde",
+        "zona_gameobject": "GameObject_habitacion_silla",
+        "zona_id": "habitacion_silla",
+        "sala": "habitacion",
+        "lugar": "silla",
+        "punto_ciego": false,
+        "posicion_mundo": "0.32, 0.63, -33.57"
+      },
+      {
+        "objeto": "libro rojo",
+        "zona_gameobject": "GameObject_habitacion_mesa",
+        "zona_id": "habitacion_mesa",
+        "sala": "habitacion",
+        "lugar": "mesa",
+        "punto_ciego": false,
+        "posicion_mundo": "2.44, 1.07, -28.65"
+      },
+      {
+        "objeto": "pelota roja de rayas",
+        "zona_gameobject": "GameObject_habitacion_alfombra",
+        "zona_id": "habitacion_alfombra",
+        "sala": "habitacion",
+        "lugar": "alfombra",
+        "punto_ciego": false,
+        "posicion_mundo": "2.40, 0.25, -30.20"
+      },
+      {
+        "objeto": "pelota blanca de rayas",
+        "zona_gameobject": "GameObject_habitacion_bajo_mesita_ciego",
+        "zona_id": "habitacion_bajo_mesita",
+        "sala": "habitacion",
+        "lugar": "bajo_mesita",
+        "punto_ciego": true,
+        "posicion_mundo": "4.32, 0.26, -34.05"
+      },
+      {
+        "objeto": "pelota de tenis verde",
+        "zona_gameobject": "GameObject_salon_sofa",
+        "zona_id": "salon_sofa",
+        "sala": "salon",
+        "lugar": "sofa",
+        "punto_ciego": false,
+        "posicion_mundo": "0.63, 0.70, -24.01"
+      }
+    ]
+  },
+  {
+    "ronda": 13,
+    "asignaciones": [
+      {
+        "objeto": "regadera azul",
+        "zona_gameobject": "GameObject_salon_encimera",
+        "zona_id": "salon_encimera",
+        "sala": "salon",
+        "lugar": "encimera",
+        "punto_ciego": false,
+        "posicion_mundo": "-4.27, 1.10, -24.02"
+      },
+      {
+        "objeto": "mando televisor",
+        "zona_gameobject": "GameObject_bano_lavabo",
+        "zona_id": "bano_lavabo",
+        "sala": "bano",
+        "lugar": "lavabo",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.49, 1.05, -30.35"
+      },
+      {
+        "objeto": "encendedor azul",
+        "zona_gameobject": "GameObject_habitacion_cama",
+        "zona_id": "habitacion_cama",
+        "sala": "habitacion",
+        "lugar": "cama",
+        "punto_ciego": false,
+        "posicion_mundo": "2.95, 0.83, -32.64"
+      },
+      {
+        "objeto": "pistola nerf",
+        "zona_gameobject": "GameObject_habitacion_armario_ciego",
+        "zona_id": "habitacion_armario",
+        "sala": "habitacion",
+        "lugar": "armario",
+        "punto_ciego": true,
+        "posicion_mundo": "4.49, 2.24, -28.16"
+      },
+      {
+        "objeto": "balon de baloncesto",
+        "zona_gameobject": "GameObject_bano_esquina_ciego",
+        "zona_id": "bano_esquina",
+        "sala": "bano",
+        "lugar": "esquina",
+        "punto_ciego": true,
+        "posicion_mundo": "-4.50, 0.19, -33.05"
+      },
+      {
+        "objeto": "jabon verde",
+        "zona_gameobject": "GameObject_salon_mesa_centro",
+        "zona_id": "salon_mesa_centro",
+        "sala": "salon",
+        "lugar": "mesa_centro",
+        "punto_ciego": false,
+        "posicion_mundo": "1.42, 0.67, -23.48"
+      },
+      {
+        "objeto": "libro amarillo",
+        "zona_gameobject": "GameObject_salon_detras_maceta_ciego",
+        "zona_id": "salon_detras_maceta",
+        "sala": "salon",
+        "lugar": "detras_maceta",
+        "punto_ciego": true,
+        "posicion_mundo": "3.02, 0.23, -19.74"
+      },
+      {
+        "objeto": "libro verde",
+        "zona_gameobject": "GameObject_salon_mesa_comedor",
+        "zona_id": "salon_mesa_comedor",
+        "sala": "salon",
+        "lugar": "mesa_comedor",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.01, 0.98, -23.40"
+      },
+      {
+        "objeto": "libro rojo",
+        "zona_gameobject": "GameObject_habitacion_silla",
+        "zona_id": "habitacion_silla",
+        "sala": "habitacion",
+        "lugar": "silla",
+        "punto_ciego": false,
+        "posicion_mundo": "0.32, 0.63, -33.57"
+      },
+      {
+        "objeto": "pelota roja de rayas",
+        "zona_gameobject": "GameObject_habitacion_mesa",
+        "zona_id": "habitacion_mesa",
+        "sala": "habitacion",
+        "lugar": "mesa",
+        "punto_ciego": false,
+        "posicion_mundo": "2.44, 1.07, -28.65"
+      },
+      {
+        "objeto": "pelota blanca de rayas",
+        "zona_gameobject": "GameObject_habitacion_alfombra",
+        "zona_id": "habitacion_alfombra",
+        "sala": "habitacion",
+        "lugar": "alfombra",
+        "punto_ciego": false,
+        "posicion_mundo": "2.40, 0.25, -30.20"
+      },
+      {
+        "objeto": "pelota de tenis verde",
+        "zona_gameobject": "GameObject_habitacion_bajo_mesita_ciego",
+        "zona_id": "habitacion_bajo_mesita",
+        "sala": "habitacion",
+        "lugar": "bajo_mesita",
+        "punto_ciego": true,
+        "posicion_mundo": "4.32, 0.26, -34.05"
+      },
+      {
+        "objeto": "manzana roja",
+        "zona_gameobject": "GameObject_salon_sofa",
+        "zona_id": "salon_sofa",
+        "sala": "salon",
+        "lugar": "sofa",
+        "punto_ciego": false,
+        "posicion_mundo": "0.63, 0.70, -24.01"
+      }
+    ]
+  },
+  {
+    "ronda": 14,
+    "asignaciones": [
+      {
+        "objeto": "mando televisor",
+        "zona_gameobject": "GameObject_salon_encimera",
+        "zona_id": "salon_encimera",
+        "sala": "salon",
+        "lugar": "encimera",
+        "punto_ciego": false,
+        "posicion_mundo": "-4.27, 1.10, -24.02"
+      },
+      {
+        "objeto": "encendedor azul",
+        "zona_gameobject": "GameObject_bano_lavabo",
+        "zona_id": "bano_lavabo",
+        "sala": "bano",
+        "lugar": "lavabo",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.49, 1.05, -30.35"
+      },
+      {
+        "objeto": "pistola nerf",
+        "zona_gameobject": "GameObject_habitacion_cama",
+        "zona_id": "habitacion_cama",
+        "sala": "habitacion",
+        "lugar": "cama",
+        "punto_ciego": false,
+        "posicion_mundo": "2.95, 0.83, -32.64"
+      },
+      {
+        "objeto": "balon de baloncesto",
+        "zona_gameobject": "GameObject_habitacion_armario_ciego",
+        "zona_id": "habitacion_armario",
+        "sala": "habitacion",
+        "lugar": "armario",
+        "punto_ciego": true,
+        "posicion_mundo": "4.49, 2.24, -28.16"
+      },
+      {
+        "objeto": "jabon verde",
+        "zona_gameobject": "GameObject_bano_esquina_ciego",
+        "zona_id": "bano_esquina",
+        "sala": "bano",
+        "lugar": "esquina",
+        "punto_ciego": true,
+        "posicion_mundo": "-4.50, 0.19, -33.05"
+      },
+      {
+        "objeto": "libro amarillo",
+        "zona_gameobject": "GameObject_salon_mesa_centro",
+        "zona_id": "salon_mesa_centro",
+        "sala": "salon",
+        "lugar": "mesa_centro",
+        "punto_ciego": false,
+        "posicion_mundo": "1.42, 0.67, -23.48"
+      },
+      {
+        "objeto": "libro verde",
+        "zona_gameobject": "GameObject_salon_detras_maceta_ciego",
+        "zona_id": "salon_detras_maceta",
+        "sala": "salon",
+        "lugar": "detras_maceta",
+        "punto_ciego": true,
+        "posicion_mundo": "3.02, 0.23, -19.74"
+      },
+      {
+        "objeto": "libro rojo",
+        "zona_gameobject": "GameObject_salon_mesa_comedor",
+        "zona_id": "salon_mesa_comedor",
+        "sala": "salon",
+        "lugar": "mesa_comedor",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.01, 0.98, -23.40"
+      },
+      {
+        "objeto": "pelota roja de rayas",
+        "zona_gameobject": "GameObject_habitacion_silla",
+        "zona_id": "habitacion_silla",
+        "sala": "habitacion",
+        "lugar": "silla",
+        "punto_ciego": false,
+        "posicion_mundo": "0.32, 0.63, -33.57"
+      },
+      {
+        "objeto": "pelota blanca de rayas",
+        "zona_gameobject": "GameObject_habitacion_mesa",
+        "zona_id": "habitacion_mesa",
+        "sala": "habitacion",
+        "lugar": "mesa",
+        "punto_ciego": false,
+        "posicion_mundo": "2.44, 1.07, -28.65"
+      },
+      {
+        "objeto": "pelota de tenis verde",
+        "zona_gameobject": "GameObject_habitacion_alfombra",
+        "zona_id": "habitacion_alfombra",
+        "sala": "habitacion",
+        "lugar": "alfombra",
+        "punto_ciego": false,
+        "posicion_mundo": "2.40, 0.25, -30.20"
+      },
+      {
+        "objeto": "manzana roja",
+        "zona_gameobject": "GameObject_habitacion_bajo_mesita_ciego",
+        "zona_id": "habitacion_bajo_mesita",
+        "sala": "habitacion",
+        "lugar": "bajo_mesita",
+        "punto_ciego": true,
+        "posicion_mundo": "4.32, 0.26, -34.05"
+      },
+      {
+        "objeto": "manzana verde",
+        "zona_gameobject": "GameObject_salon_sofa",
+        "zona_id": "salon_sofa",
+        "sala": "salon",
+        "lugar": "sofa",
+        "punto_ciego": false,
+        "posicion_mundo": "0.63, 0.70, -24.01"
+      }
+    ]
+  },
+  {
+    "ronda": 15,
+    "asignaciones": [
+      {
+        "objeto": "encendedor azul",
+        "zona_gameobject": "GameObject_salon_encimera",
+        "zona_id": "salon_encimera",
+        "sala": "salon",
+        "lugar": "encimera",
+        "punto_ciego": false,
+        "posicion_mundo": "-4.27, 1.10, -24.02"
+      },
+      {
+        "objeto": "pistola nerf",
+        "zona_gameobject": "GameObject_bano_lavabo",
+        "zona_id": "bano_lavabo",
+        "sala": "bano",
+        "lugar": "lavabo",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.49, 1.05, -30.35"
+      },
+      {
+        "objeto": "balon de baloncesto",
+        "zona_gameobject": "GameObject_habitacion_cama",
+        "zona_id": "habitacion_cama",
+        "sala": "habitacion",
+        "lugar": "cama",
+        "punto_ciego": false,
+        "posicion_mundo": "2.95, 0.83, -32.64"
+      },
+      {
+        "objeto": "jabon verde",
+        "zona_gameobject": "GameObject_habitacion_armario_ciego",
+        "zona_id": "habitacion_armario",
+        "sala": "habitacion",
+        "lugar": "armario",
+        "punto_ciego": true,
+        "posicion_mundo": "4.49, 2.24, -28.16"
+      },
+      {
+        "objeto": "libro amarillo",
+        "zona_gameobject": "GameObject_bano_esquina_ciego",
+        "zona_id": "bano_esquina",
+        "sala": "bano",
+        "lugar": "esquina",
+        "punto_ciego": true,
+        "posicion_mundo": "-4.50, 0.19, -33.05"
+      },
+      {
+        "objeto": "libro verde",
+        "zona_gameobject": "GameObject_salon_mesa_centro",
+        "zona_id": "salon_mesa_centro",
+        "sala": "salon",
+        "lugar": "mesa_centro",
+        "punto_ciego": false,
+        "posicion_mundo": "1.42, 0.67, -23.48"
+      },
+      {
+        "objeto": "libro rojo",
+        "zona_gameobject": "GameObject_salon_detras_maceta_ciego",
+        "zona_id": "salon_detras_maceta",
+        "sala": "salon",
+        "lugar": "detras_maceta",
+        "punto_ciego": true,
+        "posicion_mundo": "3.02, 0.23, -19.74"
+      },
+      {
+        "objeto": "pelota roja de rayas",
+        "zona_gameobject": "GameObject_salon_mesa_comedor",
+        "zona_id": "salon_mesa_comedor",
+        "sala": "salon",
+        "lugar": "mesa_comedor",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.01, 0.98, -23.40"
+      },
+      {
+        "objeto": "pelota blanca de rayas",
+        "zona_gameobject": "GameObject_habitacion_silla",
+        "zona_id": "habitacion_silla",
+        "sala": "habitacion",
+        "lugar": "silla",
+        "punto_ciego": false,
+        "posicion_mundo": "0.32, 0.63, -33.57"
+      },
+      {
+        "objeto": "pelota de tenis verde",
+        "zona_gameobject": "GameObject_habitacion_mesa",
+        "zona_id": "habitacion_mesa",
+        "sala": "habitacion",
+        "lugar": "mesa",
+        "punto_ciego": false,
+        "posicion_mundo": "2.44, 1.07, -28.65"
+      },
+      {
+        "objeto": "manzana roja",
+        "zona_gameobject": "GameObject_habitacion_alfombra",
+        "zona_id": "habitacion_alfombra",
+        "sala": "habitacion",
+        "lugar": "alfombra",
+        "punto_ciego": false,
+        "posicion_mundo": "2.40, 0.25, -30.20"
+      },
+      {
+        "objeto": "manzana verde",
+        "zona_gameobject": "GameObject_habitacion_bajo_mesita_ciego",
+        "zona_id": "habitacion_bajo_mesita",
+        "sala": "habitacion",
+        "lugar": "bajo_mesita",
+        "punto_ciego": true,
+        "posicion_mundo": "4.32, 0.26, -34.05"
+      },
+      {
+        "objeto": "naranja",
+        "zona_gameobject": "GameObject_salon_sofa",
+        "zona_id": "salon_sofa",
+        "sala": "salon",
+        "lugar": "sofa",
+        "punto_ciego": false,
+        "posicion_mundo": "0.63, 0.70, -24.01"
+      }
+    ]
+  },
+  {
+    "ronda": 16,
+    "asignaciones": [
+      {
+        "objeto": "pistola nerf",
+        "zona_gameobject": "GameObject_salon_encimera",
+        "zona_id": "salon_encimera",
+        "sala": "salon",
+        "lugar": "encimera",
+        "punto_ciego": false,
+        "posicion_mundo": "-4.27, 1.10, -24.02"
+      },
+      {
+        "objeto": "balon de baloncesto",
+        "zona_gameobject": "GameObject_bano_lavabo",
+        "zona_id": "bano_lavabo",
+        "sala": "bano",
+        "lugar": "lavabo",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.49, 1.05, -30.35"
+      },
+      {
+        "objeto": "jabon verde",
+        "zona_gameobject": "GameObject_habitacion_cama",
+        "zona_id": "habitacion_cama",
+        "sala": "habitacion",
+        "lugar": "cama",
+        "punto_ciego": false,
+        "posicion_mundo": "2.95, 0.83, -32.64"
+      },
+      {
+        "objeto": "libro amarillo",
+        "zona_gameobject": "GameObject_habitacion_armario_ciego",
+        "zona_id": "habitacion_armario",
+        "sala": "habitacion",
+        "lugar": "armario",
+        "punto_ciego": true,
+        "posicion_mundo": "4.49, 2.24, -28.16"
+      },
+      {
+        "objeto": "libro verde",
+        "zona_gameobject": "GameObject_bano_esquina_ciego",
+        "zona_id": "bano_esquina",
+        "sala": "bano",
+        "lugar": "esquina",
+        "punto_ciego": true,
+        "posicion_mundo": "-4.50, 0.19, -33.05"
+      },
+      {
+        "objeto": "libro rojo",
+        "zona_gameobject": "GameObject_salon_mesa_centro",
+        "zona_id": "salon_mesa_centro",
+        "sala": "salon",
+        "lugar": "mesa_centro",
+        "punto_ciego": false,
+        "posicion_mundo": "1.42, 0.67, -23.48"
+      },
+      {
+        "objeto": "pelota roja de rayas",
+        "zona_gameobject": "GameObject_salon_detras_maceta_ciego",
+        "zona_id": "salon_detras_maceta",
+        "sala": "salon",
+        "lugar": "detras_maceta",
+        "punto_ciego": true,
+        "posicion_mundo": "3.02, 0.23, -19.74"
+      },
+      {
+        "objeto": "pelota blanca de rayas",
+        "zona_gameobject": "GameObject_salon_mesa_comedor",
+        "zona_id": "salon_mesa_comedor",
+        "sala": "salon",
+        "lugar": "mesa_comedor",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.01, 0.98, -23.40"
+      },
+      {
+        "objeto": "pelota de tenis verde",
+        "zona_gameobject": "GameObject_habitacion_silla",
+        "zona_id": "habitacion_silla",
+        "sala": "habitacion",
+        "lugar": "silla",
+        "punto_ciego": false,
+        "posicion_mundo": "0.32, 0.63, -33.57"
+      },
+      {
+        "objeto": "manzana roja",
+        "zona_gameobject": "GameObject_habitacion_mesa",
+        "zona_id": "habitacion_mesa",
+        "sala": "habitacion",
+        "lugar": "mesa",
+        "punto_ciego": false,
+        "posicion_mundo": "2.44, 1.07, -28.65"
+      },
+      {
+        "objeto": "manzana verde",
+        "zona_gameobject": "GameObject_habitacion_alfombra",
+        "zona_id": "habitacion_alfombra",
+        "sala": "habitacion",
+        "lugar": "alfombra",
+        "punto_ciego": false,
+        "posicion_mundo": "2.40, 0.25, -30.20"
+      },
+      {
+        "objeto": "naranja",
+        "zona_gameobject": "GameObject_habitacion_bajo_mesita_ciego",
+        "zona_id": "habitacion_bajo_mesita",
+        "sala": "habitacion",
+        "lugar": "bajo_mesita",
+        "punto_ciego": true,
+        "posicion_mundo": "4.32, 0.26, -34.05"
+      },
+      {
+        "objeto": "botella de agua roja",
+        "zona_gameobject": "GameObject_salon_sofa",
+        "zona_id": "salon_sofa",
+        "sala": "salon",
+        "lugar": "sofa",
+        "punto_ciego": false,
+        "posicion_mundo": "0.63, 0.70, -24.01"
+      }
+    ]
+  },
+  {
+    "ronda": 17,
+    "asignaciones": [
+      {
+        "objeto": "balon de baloncesto",
+        "zona_gameobject": "GameObject_salon_encimera",
+        "zona_id": "salon_encimera",
+        "sala": "salon",
+        "lugar": "encimera",
+        "punto_ciego": false,
+        "posicion_mundo": "-4.27, 1.10, -24.02"
+      },
+      {
+        "objeto": "jabon verde",
+        "zona_gameobject": "GameObject_bano_lavabo",
+        "zona_id": "bano_lavabo",
+        "sala": "bano",
+        "lugar": "lavabo",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.49, 1.05, -30.35"
+      },
+      {
+        "objeto": "libro amarillo",
+        "zona_gameobject": "GameObject_habitacion_cama",
+        "zona_id": "habitacion_cama",
+        "sala": "habitacion",
+        "lugar": "cama",
+        "punto_ciego": false,
+        "posicion_mundo": "2.95, 0.83, -32.64"
+      },
+      {
+        "objeto": "libro verde",
+        "zona_gameobject": "GameObject_habitacion_armario_ciego",
+        "zona_id": "habitacion_armario",
+        "sala": "habitacion",
+        "lugar": "armario",
+        "punto_ciego": true,
+        "posicion_mundo": "4.49, 2.24, -28.16"
+      },
+      {
+        "objeto": "libro rojo",
+        "zona_gameobject": "GameObject_bano_esquina_ciego",
+        "zona_id": "bano_esquina",
+        "sala": "bano",
+        "lugar": "esquina",
+        "punto_ciego": true,
+        "posicion_mundo": "-4.50, 0.19, -33.05"
+      },
+      {
+        "objeto": "pelota roja de rayas",
+        "zona_gameobject": "GameObject_salon_mesa_centro",
+        "zona_id": "salon_mesa_centro",
+        "sala": "salon",
+        "lugar": "mesa_centro",
+        "punto_ciego": false,
+        "posicion_mundo": "1.42, 0.67, -23.48"
+      },
+      {
+        "objeto": "pelota blanca de rayas",
+        "zona_gameobject": "GameObject_salon_detras_maceta_ciego",
+        "zona_id": "salon_detras_maceta",
+        "sala": "salon",
+        "lugar": "detras_maceta",
+        "punto_ciego": true,
+        "posicion_mundo": "3.02, 0.23, -19.74"
+      },
+      {
+        "objeto": "pelota de tenis verde",
+        "zona_gameobject": "GameObject_salon_mesa_comedor",
+        "zona_id": "salon_mesa_comedor",
+        "sala": "salon",
+        "lugar": "mesa_comedor",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.01, 0.98, -23.40"
+      },
+      {
+        "objeto": "manzana roja",
+        "zona_gameobject": "GameObject_habitacion_silla",
+        "zona_id": "habitacion_silla",
+        "sala": "habitacion",
+        "lugar": "silla",
+        "punto_ciego": false,
+        "posicion_mundo": "0.32, 0.63, -33.57"
+      },
+      {
+        "objeto": "manzana verde",
+        "zona_gameobject": "GameObject_habitacion_mesa",
+        "zona_id": "habitacion_mesa",
+        "sala": "habitacion",
+        "lugar": "mesa",
+        "punto_ciego": false,
+        "posicion_mundo": "2.44, 1.07, -28.65"
+      },
+      {
+        "objeto": "naranja",
+        "zona_gameobject": "GameObject_habitacion_alfombra",
+        "zona_id": "habitacion_alfombra",
+        "sala": "habitacion",
+        "lugar": "alfombra",
+        "punto_ciego": false,
+        "posicion_mundo": "2.40, 0.25, -30.20"
+      },
+      {
+        "objeto": "botella de agua roja",
+        "zona_gameobject": "GameObject_habitacion_bajo_mesita_ciego",
+        "zona_id": "habitacion_bajo_mesita",
+        "sala": "habitacion",
+        "lugar": "bajo_mesita",
+        "punto_ciego": true,
+        "posicion_mundo": "4.32, 0.26, -34.05"
+      },
+      {
+        "objeto": "botella de agua azul",
+        "zona_gameobject": "GameObject_salon_sofa",
+        "zona_id": "salon_sofa",
+        "sala": "salon",
+        "lugar": "sofa",
+        "punto_ciego": false,
+        "posicion_mundo": "0.63, 0.70, -24.01"
+      }
+    ]
+  },
+  {
+    "ronda": 18,
+    "asignaciones": [
+      {
+        "objeto": "jabon verde",
+        "zona_gameobject": "GameObject_salon_encimera",
+        "zona_id": "salon_encimera",
+        "sala": "salon",
+        "lugar": "encimera",
+        "punto_ciego": false,
+        "posicion_mundo": "-4.27, 1.10, -24.02"
+      },
+      {
+        "objeto": "libro amarillo",
+        "zona_gameobject": "GameObject_bano_lavabo",
+        "zona_id": "bano_lavabo",
+        "sala": "bano",
+        "lugar": "lavabo",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.49, 1.05, -30.35"
+      },
+      {
+        "objeto": "libro verde",
+        "zona_gameobject": "GameObject_habitacion_cama",
+        "zona_id": "habitacion_cama",
+        "sala": "habitacion",
+        "lugar": "cama",
+        "punto_ciego": false,
+        "posicion_mundo": "2.95, 0.83, -32.64"
+      },
+      {
+        "objeto": "libro rojo",
+        "zona_gameobject": "GameObject_habitacion_armario_ciego",
+        "zona_id": "habitacion_armario",
+        "sala": "habitacion",
+        "lugar": "armario",
+        "punto_ciego": true,
+        "posicion_mundo": "4.49, 2.24, -28.16"
+      },
+      {
+        "objeto": "pelota roja de rayas",
+        "zona_gameobject": "GameObject_bano_esquina_ciego",
+        "zona_id": "bano_esquina",
+        "sala": "bano",
+        "lugar": "esquina",
+        "punto_ciego": true,
+        "posicion_mundo": "-4.50, 0.19, -33.05"
+      },
+      {
+        "objeto": "pelota blanca de rayas",
+        "zona_gameobject": "GameObject_salon_mesa_centro",
+        "zona_id": "salon_mesa_centro",
+        "sala": "salon",
+        "lugar": "mesa_centro",
+        "punto_ciego": false,
+        "posicion_mundo": "1.42, 0.67, -23.48"
+      },
+      {
+        "objeto": "pelota de tenis verde",
+        "zona_gameobject": "GameObject_salon_detras_maceta_ciego",
+        "zona_id": "salon_detras_maceta",
+        "sala": "salon",
+        "lugar": "detras_maceta",
+        "punto_ciego": true,
+        "posicion_mundo": "3.02, 0.23, -19.74"
+      },
+      {
+        "objeto": "manzana roja",
+        "zona_gameobject": "GameObject_salon_mesa_comedor",
+        "zona_id": "salon_mesa_comedor",
+        "sala": "salon",
+        "lugar": "mesa_comedor",
+        "punto_ciego": false,
+        "posicion_mundo": "-2.01, 0.98, -23.40"
+      },
+      {
+        "objeto": "manzana verde",
+        "zona_gameobject": "GameObject_habitacion_silla",
+        "zona_id": "habitacion_silla",
+        "sala": "habitacion",
+        "lugar": "silla",
+        "punto_ciego": false,
+        "posicion_mundo": "0.32, 0.63, -33.57"
+      },
+      {
+        "objeto": "naranja",
+        "zona_gameobject": "GameObject_habitacion_mesa",
+        "zona_id": "habitacion_mesa",
+        "sala": "habitacion",
+        "lugar": "mesa",
+        "punto_ciego": false,
+        "posicion_mundo": "2.44, 1.07, -28.65"
+      },
+      {
+        "objeto": "botella de agua roja",
+        "zona_gameobject": "GameObject_habitacion_alfombra",
+        "zona_id": "habitacion_alfombra",
+        "sala": "habitacion",
+        "lugar": "alfombra",
+        "punto_ciego": false,
+        "posicion_mundo": "2.40, 0.25, -30.20"
+      },
+      {
+        "objeto": "botella de agua azul",
+        "zona_gameobject": "GameObject_habitacion_bajo_mesita_ciego",
+        "zona_id": "habitacion_bajo_mesita",
+        "sala": "habitacion",
+        "lugar": "bajo_mesita",
+        "punto_ciego": true,
+        "posicion_mundo": "4.32, 0.26, -34.05"
+      },
+      {
+        "objeto": "lata roja",
+        "zona_gameobject": "GameObject_salon_sofa",
+        "zona_id": "salon_sofa",
+        "sala": "salon",
+        "lugar": "sofa",
+        "punto_ciego": false,
+        "posicion_mundo": "0.63, 0.70, -24.01"
+      }
+    ]
+  }
+]

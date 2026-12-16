@@ -1,0 +1,4448 @@
+﻿[
+  {
+    "ronda": 1,
+    "objeto": "libro amarillo",
+    "prediccion_ia": {
+      "observacion_breve": "Veo un libro amarillo grande y rectangular sobre la encimera de la cocina; se distingue del pequeño trozo de queso cercano.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_encimera",
+      "imagen_donde_esta": 6,
+      "ubicacion_relativa": "Sobre la encimera, a la derecha del centro, cerca de la estufa.",
+      "confianza": "alta",
+      "respuesta_final": "El libro amarillo está sobre la encimera de la cocina."
+    },
+    "latencia_ms": 6380
+  },
+  {
+    "ronda": 1,
+    "objeto": "libro verde",
+    "prediccion_ia": {
+      "observacion_breve": "Veo un libro verde grande con los bordes blancos de las páginas sobre la encimera del lavabo del baño.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "bano_lavabo",
+      "imagen_donde_esta": 7,
+      "ubicacion_relativa": "Sobre la encimera, delante y a la izquierda del lavabo.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el libro verde sobre la encimera del lavabo del baño."
+    },
+    "latencia_ms": 4567
+  },
+  {
+    "ronda": 1,
+    "objeto": "libro rojo",
+    "prediccion_ia": {
+      "observacion_breve": "Veo un libro de tapa roja y formato rectangular sobre la cama. Se distinguen los bordes claros de las páginas y su tamaño parece adecuado.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_cama",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre la cama, aproximadamente en el centro del colchón.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el libro rojo sobre la cama, aproximadamente en el centro del colchón."
+    },
+    "latencia_ms": 5018
+  },
+  {
+    "ronda": 1,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "No veo una pelota pequeña con paneles rojos y blancos. Los objetos redondeados visibles no muestran ese patrón.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver pelota roja de rayas en ninguna de las cámaras."
+    },
+    "latencia_ms": 5395
+  },
+  {
+    "ronda": 1,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "No veo una pelota predominantemente blanca con rayas finas sobre una superficie válida. La pequeña pelota visible en la mesa de centro del salón es verde, así que no coincide con el objetivo.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver pelota blanca de rayas en ninguna de las cámaras."
+    },
+    "latencia_ms": 5424
+  },
+  {
+    "ronda": 1,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una pelota pequeña de color lima sobre la mesa baja frente al sofá, también visible en la imagen 3. Su forma y tamaño son compatibles con una pelota de tenis.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_centro",
+      "imagen_donde_esta": 5,
+      "ubicacion_relativa": "Sobre la mesa baja, a la izquierda del sofá.",
+      "confianza": "alta",
+      "respuesta_final": "La pelota de tenis verde está sobre la mesa baja frente al sofá."
+    },
+    "latencia_ms": 5027
+  },
+  {
+    "ronda": 1,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "observacion_breve": "No veo una manzana roja que cumpla los rasgos indicados. El objeto redondo de la silla parece una naranja, y los demás objetos rojos visibles no tienen forma de manzana.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver manzana roja en ninguna de las cámaras."
+    },
+    "latencia_ms": 5074
+  },
+  {
+    "ronda": 1,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una manzana verde sobre la mesa del comedor; la pelota verde cercana al sofá es distinta y no se ha confundido con ella.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_comedor",
+      "imagen_donde_esta": 5,
+      "ubicacion_relativa": "Sobre la mesa del comedor, cerca del extremo más próximo a la cámara.",
+      "confianza": "alta",
+      "respuesta_final": "La manzana verde está sobre la mesa del comedor."
+    },
+    "latencia_ms": 3811
+  },
+  {
+    "ronda": 1,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una naranja pequeña y redondeada sobre el asiento del sillón blanco de la habitación, con una pequeña hoja verde.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_silla",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "Sobre el asiento del sillón blanco, hacia la parte superior derecha de la imagen.",
+      "confianza": "alta",
+      "respuesta_final": "La naranja está sobre el asiento del sillón blanco de la habitación."
+    },
+    "latencia_ms": 6868
+  },
+  {
+    "ronda": 1,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una botella transparente con tapa y banda rojas sobre el escritorio del dormitorio.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_mesa",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "En el borde izquierdo del escritorio, junto a la pared.",
+      "confianza": "alta",
+      "respuesta_final": "La botella de agua roja está sobre el escritorio del dormitorio."
+    },
+    "latencia_ms": 4784
+  },
+  {
+    "ronda": 1,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una botella cilíndrica azul translúcida sobre la alfombra de la habitación, visible en las imágenes 1 y 2.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_alfombra",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "En la parte central de la alfombra, entre la cama y el escritorio.",
+      "confianza": "alta",
+      "respuesta_final": "La botella de agua azul está sobre la alfombra de la habitación, entre la cama y el escritorio."
+    },
+    "latencia_ms": 4248
+  },
+  {
+    "ronda": 1,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una lata roja opaca sobre la cama; no parece una botella transparente con banda roja.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_cama",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "En la parte superior del colchón, cerca del centro.",
+      "confianza": "alta",
+      "respuesta_final": "La lata roja está sobre la cama, cerca de la parte superior del colchón."
+    },
+    "latencia_ms": 5868
+  },
+  {
+    "ronda": 1,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "observacion_breve": "La regadera azul se ve completa sobre el sofá, con asa cerrada y boquilla blanca. Está en la parte izquierda del asiento.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_sofa",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre el cojín izquierdo del sofá.",
+      "confianza": "alta",
+      "respuesta_final": "La regadera azul está sobre el cojín izquierdo del sofá."
+    },
+    "latencia_ms": 4108
+  },
+  {
+    "ronda": 2,
+    "objeto": "libro verde",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un libro grande de tapa verde con bordes claros, apoyado sobre la encimera de la cocina. La forma y el tamaño coinciden con el objeto buscado.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_encimera",
+      "imagen_donde_esta": 6,
+      "ubicacion_relativa": "Sobre la encimera, hacia la derecha del fregadero y antes de la cocina.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el libro verde sobre la encimera de la cocina, a la derecha del fregadero."
+    },
+    "latencia_ms": 4878
+  },
+  {
+    "ronda": 2,
+    "objeto": "libro rojo",
+    "prediccion_ia": {
+      "observacion_breve": "Veo un libro rojo grande con bordes de páginas blancas sobre la encimera del baño, junto al lavabo.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "bano_lavabo",
+      "imagen_donde_esta": 7,
+      "ubicacion_relativa": "Sobre la encimera, a la derecha del lavabo.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el libro rojo sobre la encimera del baño, a la derecha del lavabo."
+    },
+    "latencia_ms": 4230
+  },
+  {
+    "ronda": 2,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una pelota pequeña roja y blanca a rayas sobre la cama, cerca del centro del colchón. Se distingue completa y no parece la manzana roja del salón.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_cama",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Cerca del centro del colchón",
+      "confianza": "alta",
+      "respuesta_final": "La pelota roja de rayas está sobre la cama, cerca del centro del colchón."
+    },
+    "latencia_ms": 4798
+  },
+  {
+    "ronda": 2,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "Se ven objetos esféricos rojizos, pero no muestran el cuerpo predominantemente blanco con líneas finas que se busca; podrían ser la pelota roja de rayas.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver pelota blanca de rayas en ninguna de las cámaras."
+    },
+    "latencia_ms": 6261
+  },
+  {
+    "ronda": 2,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "observacion_breve": "No veo una pelota redonda de color lima en las superficies válidas. Los objetos verdes visibles no coinciden con la forma de una pelota de tenis.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver pelota de tenis verde en ninguna de las cámaras."
+    },
+    "latencia_ms": 5383
+  },
+  {
+    "ronda": 2,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una manzana roja sólida sobre la mesa baja, delante del sofá. Su color y forma son compatibles con el objeto buscado.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_centro",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre la mesa baja, delante del sofá.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado la manzana roja sobre la mesa baja, delante del sofá."
+    },
+    "latencia_ms": 4564
+  },
+  {
+    "ronda": 2,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "observacion_breve": "No se ve una manzana verde válida en las superficies visibles. La pieza verde de la encimera parece ser la verdura fija, no una manzana.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver manzana verde en ninguna de las cámaras."
+    },
+    "latencia_ms": 5743
+  },
+  {
+    "ronda": 2,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "observacion_breve": "La naranja se ve claramente sobre la mesa del comedor en la imagen 5. Es redonda y de color naranja, distinta de la manzana roja cercana.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_comedor",
+      "imagen_donde_esta": 5,
+      "ubicacion_relativa": "En el centro de la mesa del comedor, cerca del borde más próximo.",
+      "confianza": "alta",
+      "respuesta_final": "La naranja está sobre la mesa del comedor, cerca del borde más próximo."
+    },
+    "latencia_ms": 3949
+  },
+  {
+    "ronda": 2,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "observacion_breve": "La botella transparente con banda y tapa rojas está sobre el asiento de la silla blanca en la habitación. Se distingue del envase rojo sólido tipo lata.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_silla",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre el asiento de la silla blanca, hacia el lado izquierdo de la imagen.",
+      "confianza": "alta",
+      "respuesta_final": "La botella de agua roja está sobre el asiento de la silla blanca en la habitación."
+    },
+    "latencia_ms": 5952
+  },
+  {
+    "ronda": 2,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "observacion_breve": "La botella azul translúcida está de pie sobre la cómoda del dormitorio, junto al portátil.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_mesa",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre la cómoda, a la derecha del portátil.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado la botella de agua azul sobre la cómoda del dormitorio, junto al portátil."
+    },
+    "latencia_ms": 4022
+  },
+  {
+    "ronda": 2,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una lata roja pequeña y cilíndrica apoyada sobre la alfombra del dormitorio. No parece la botella transparente ni un objeto fijo.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_alfombra",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "En la alfombra, hacia el centro y detrás de la cama.",
+      "confianza": "media",
+      "respuesta_final": "La lata roja está sobre la alfombra del dormitorio."
+    },
+    "latencia_ms": 6381
+  },
+  {
+    "ronda": 2,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "observacion_breve": "La regadera azul está sobre la encimera del baño, a la derecha del lavabo y junto al libro rojo. Se distinguen el asa cerrada y el cuerpo voluminoso.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "bano_lavabo",
+      "imagen_donde_esta": 7,
+      "ubicacion_relativa": "A la derecha del lavabo, junto al libro rojo y cerca del borde delantero de la encimera.",
+      "confianza": "alta",
+      "respuesta_final": "La regadera azul está en el baño, sobre la encimera, a la derecha del lavabo."
+    },
+    "latencia_ms": 4368
+  },
+  {
+    "ronda": 2,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "observacion_breve": "Veo un mando oscuro y alargado sobre la superficie gris en primer plano de la imagen 1. Su forma y tamaño parecen corresponder al mando del televisor.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_cama",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "En primer plano, sobre la superficie gris.",
+      "confianza": "media",
+      "respuesta_final": "He encontrado el mando del televisor sobre la cama, en primer plano."
+    },
+    "latencia_ms": 11476
+  },
+  {
+    "ronda": 3,
+    "objeto": "libro rojo",
+    "prediccion_ia": {
+      "observacion_breve": "Veo un libro rojo grande con los bordes de las páginas blancos, apoyado sobre la encimera de la cocina en la imagen 6.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_encimera",
+      "imagen_donde_esta": 6,
+      "ubicacion_relativa": "En la parte derecha de la encimera, entre los alimentos y el recipiente cilíndrico junto a la cocina.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el libro rojo sobre la encimera de la cocina."
+    },
+    "latencia_ms": 3548
+  },
+  {
+    "ronda": 3,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una pelota pequeña redonda con paneles rojos y blancos sobre la cama, aproximadamente hacia el centro del colchón.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_cama",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre el colchón, cerca del centro y ligeramente hacia la derecha.",
+      "confianza": "alta",
+      "respuesta_final": "La pelota roja de rayas está sobre la cama, cerca del centro del colchón."
+    },
+    "latencia_ms": 4268
+  },
+  {
+    "ronda": 3,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una pelota pequeña, mayormente blanca y con líneas de color, sobre la cama en la habitación.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_cama",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre el colchón, cerca del centro.",
+      "confianza": "alta",
+      "respuesta_final": "La pelota blanca de rayas está sobre la cama, cerca del centro del colchón."
+    },
+    "latencia_ms": 3854
+  },
+  {
+    "ronda": 3,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "observacion_breve": "El objeto verde visible sobre la mesa baja parece una manzana, no una pelota de tenis verde. No veo una candidata que cumpla los rasgos del objetivo.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver pelota de tenis verde en ninguna de las cámaras."
+    },
+    "latencia_ms": 6119
+  },
+  {
+    "ronda": 3,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "observacion_breve": "En la imagen 7 se ve un objeto redondo con franjas rojas y blancas sobre la encimera del baño; no corresponde a una manzana roja uniforme.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver manzana roja en ninguna de las cámaras."
+    },
+    "latencia_ms": 5146
+  },
+  {
+    "ronda": 3,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "observacion_breve": "La manzana verde está sobre la mesa baja frente al sofá; se distingue como una fruta redondeada y verde, no como una pelota de tenis.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_centro",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "En la mesa baja frente al sofá, hacia el centro y junto al borde más cercano al sofá.",
+      "confianza": "alta",
+      "respuesta_final": "La manzana verde está sobre la mesa baja frente al sofá."
+    },
+    "latencia_ms": 5101
+  },
+  {
+    "ronda": 3,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "observacion_breve": "He revisado las siete imágenes y no veo una naranja visible sobre ninguna superficie válida.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver naranja en ninguna de las cámaras."
+    },
+    "latencia_ms": 4214
+  },
+  {
+    "ronda": 3,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una botella alta y translúcida con banda y tapa rojas sobre la mesa del comedor, en la imagen 5. Su aspecto y tamaño coinciden con el objeto buscado.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_comedor",
+      "imagen_donde_esta": 5,
+      "ubicacion_relativa": "En el centro de la mesa del comedor.",
+      "confianza": "alta",
+      "respuesta_final": "La botella de agua roja está sobre la mesa del comedor."
+    },
+    "latencia_ms": 4663
+  },
+  {
+    "ronda": 3,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "observacion_breve": "No veo una botella de agua azul que coincida con la descripción. Los objetos azules visibles son distintos, como la regadera y los accesorios del baño.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver botella de agua azul en ninguna de las cámaras."
+    },
+    "latencia_ms": 6947
+  },
+  {
+    "ronda": 3,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una lata roja opaca sobre el escritorio de la habitación, junto al tocadiscos. Su forma cilíndrica corta y el borde metálico superior coinciden con el objeto buscado.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_mesa",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "Sobre el escritorio, hacia el extremo más alejado del tocadiscos.",
+      "confianza": "alta",
+      "respuesta_final": "La lata roja está sobre el escritorio de la habitación, junto al tocadiscos."
+    },
+    "latencia_ms": 9934
+  },
+  {
+    "ronda": 3,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "observacion_breve": "La regadera azul está completamente visible sobre la alfombra del dormitorio. Se distinguen el asa cerrada y el pico largo con la punta clara.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_alfombra",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "En la zona central de la alfombra, hacia la parte superior.",
+      "confianza": "alta",
+      "respuesta_final": "La regadera azul está sobre la alfombra del dormitorio."
+    },
+    "latencia_ms": 5325
+  },
+  {
+    "ronda": 3,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "observacion_breve": "Se aprecia un objeto oscuro alargado en la Imagen 1, pero está sobre una superficie que no puedo identificar como una de las superficies válidas del dormitorio. No puedo confirmar una ubicación válida para el mando.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver mando televisor en ninguna de las cámaras."
+    },
+    "latencia_ms": 19130
+  },
+  {
+    "ronda": 3,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "observacion_breve": "Veo un objeto pequeño, azul y alargado sobre el cojín izquierdo del sofá en la imagen 3; parece tener una punta metálica. Su color, forma y tamaño coinciden con el encendedor azul.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_sofa",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre el cojín izquierdo del sofá, hacia la parte posterior.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el encendedor azul sobre el cojín izquierdo del sofá."
+    },
+    "latencia_ms": 6067
+  },
+  {
+    "ronda": 4,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una pelota pequeña redonda con paneles rojos y blancos sobre la encimera de la cocina, cerca de los fogones.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_encimera",
+      "imagen_donde_esta": 6,
+      "ubicacion_relativa": "En el lado derecho de la encimera, justo a la izquierda de los fogones.",
+      "confianza": "alta",
+      "respuesta_final": "La pelota roja de rayas está sobre la encimera de la cocina, junto a los fogones."
+    },
+    "latencia_ms": 5378
+  },
+  {
+    "ronda": 4,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "La pelota blanca con una línea de color está sobre la encimera del lavabo del baño, visible en la imagen 7. Su forma y tamaño parecen coincidir con los del objeto buscado.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "bano_lavabo",
+      "imagen_donde_esta": 7,
+      "ubicacion_relativa": "Sobre la encimera, delante del lavabo y a la izquierda del dispensador azul.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado la pelota blanca de rayas sobre la encimera del lavabo del baño."
+    },
+    "latencia_ms": 3923
+  },
+  {
+    "ronda": 4,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "observacion_breve": "La pelota verde lima está sobre el colchón de la habitación; se aprecia como una esfera pequeña y redonda.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_cama",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre el colchón, aproximadamente hacia el centro.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado la pelota de tenis verde sobre la cama."
+    },
+    "latencia_ms": 4771
+  },
+  {
+    "ronda": 4,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "observacion_breve": "En la mesa de centro se ve un objeto redondo anaranjado, no una manzana de color rojo uniforme. No consigo confirmar una manzana roja en las cámaras.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver manzana roja en ninguna de las cámaras."
+    },
+    "latencia_ms": 5642
+  },
+  {
+    "ronda": 4,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "observacion_breve": "El objeto verde visible sobre la cama parece una pelota de tenis, no una manzana. No veo una manzana verde en una superficie válida.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver manzana verde en ninguna de las cámaras."
+    },
+    "latencia_ms": 4787
+  },
+  {
+    "ronda": 4,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "observacion_breve": "La naranja se ve sobre la mesa baja frente al sofá; tiene color anaranjado y tamaño compatible con una fruta pequeña.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_centro",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre la mesa baja, delante del sofá.",
+      "confianza": "alta",
+      "respuesta_final": "La naranja está sobre la mesa baja, frente al sofá."
+    },
+    "latencia_ms": 4801
+  },
+  {
+    "ronda": 4,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una botella roja de pie sobre el asiento de la butaca blanca en la habitación. Se distingue como una botella, no como una lata.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_silla",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre el asiento de la butaca blanca, hacia el lado izquierdo de la imagen.",
+      "confianza": "media",
+      "respuesta_final": "La botella de agua roja está sobre la butaca blanca de la habitación."
+    },
+    "latencia_ms": 7367
+  },
+  {
+    "ronda": 4,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "observacion_breve": "La botella azul translúcida está de pie sobre la mesa del comedor, delante de los bloques de colores. Su forma y tamaño coinciden con el objeto buscado.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_comedor",
+      "imagen_donde_esta": 5,
+      "ubicacion_relativa": "Sobre la mesa del comedor, cerca del centro y delante de los bloques de colores.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado la botella de agua azul sobre la mesa del comedor."
+    },
+    "latencia_ms": 4061
+  },
+  {
+    "ronda": 4,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una lata roja sobre el asiento de la silla blanca del dormitorio. Su cuerpo es opaco y cilíndrico, con un borde metálico superior.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_silla",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "Sobre el asiento de la silla blanca, hacia la parte derecha de la habitación.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado la lata roja sobre el asiento de la silla blanca del dormitorio."
+    },
+    "latencia_ms": 5130
+  },
+  {
+    "ronda": 4,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "observacion_breve": "La regadera azul está sobre el escritorio de la habitación; se distinguen el asa cerrada y el pico largo con boquilla blanca.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_mesa",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "Sobre el escritorio, junto al tocadiscos.",
+      "confianza": "alta",
+      "respuesta_final": "La regadera azul está sobre el escritorio de la habitación, junto al tocadiscos."
+    },
+    "latencia_ms": 7322
+  },
+  {
+    "ronda": 4,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un objeto negro, plano y alargado sobre la alfombra del dormitorio, también visible desde otra cámara. Su color, forma y tamaño son compatibles con un mando de televisor.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_alfombra",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "En la zona central de la alfombra, hacia el lado de la cama.",
+      "confianza": "alta",
+      "respuesta_final": "El mando está sobre la alfombra del dormitorio, cerca de la zona central."
+    },
+    "latencia_ms": 5173
+  },
+  {
+    "ronda": 4,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un objeto pequeño azul, alargado y con una punta metálica sobre el cojín izquierdo del sofá. Su color, forma y tamaño coinciden con el encendedor azul.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_sofa",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre el cojín izquierdo del sofá, hacia el centro.",
+      "confianza": "media",
+      "respuesta_final": "El encendedor azul está sobre el cojín izquierdo del sofá."
+    },
+    "latencia_ms": 6852
+  },
+  {
+    "ronda": 4,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "observacion_breve": "La pistola nerf se ve sobre el cojín izquierdo del sofá en la imagen 3. Su forma y colores coinciden con el juguete buscado.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_sofa",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre el cojín izquierdo del sofá, hacia el centro de la imagen.",
+      "confianza": "media",
+      "respuesta_final": "La pistola nerf está sobre el cojín izquierdo del sofá."
+    },
+    "latencia_ms": 5478
+  },
+  {
+    "ronda": 5,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "No veo una pelota blanca con rayas finas en las cámaras. La pelota verdosa del lavabo no coincide con el color del objeto buscado.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver pelota blanca de rayas en ninguna de las cámaras."
+    },
+    "latencia_ms": 5533
+  },
+  {
+    "ronda": 5,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una pelota pequeña, redonda y de color verde lima sobre la encimera del lavabo del baño, en la imagen 7.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "bano_lavabo",
+      "imagen_donde_esta": 7,
+      "ubicacion_relativa": "Sobre la encimera, a la izquierda del portacepillos azul y delante del lavabo.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado la pelota de tenis verde sobre la encimera del lavabo del baño."
+    },
+    "latencia_ms": 4213
+  },
+  {
+    "ronda": 5,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una manzana roja sólida y redondeada sobre la cama en la imagen 2. No presenta rayas ni paneles blancos.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_cama",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre la cama, aproximadamente en el centro del colchón.",
+      "confianza": "alta",
+      "respuesta_final": "La manzana roja está sobre la cama, aproximadamente en el centro del colchón."
+    },
+    "latencia_ms": 4088
+  },
+  {
+    "ronda": 5,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "observacion_breve": "En la imagen 7 se ve una pelota verde amarillenta sobre el lavabo, no una manzana verde. No encuentro una manzana verde visible en las cámaras.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver manzana verde en ninguna de las cámaras."
+    },
+    "latencia_ms": 4464
+  },
+  {
+    "ronda": 5,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una pelota de baloncesto naranja sobre el sofá, pero es demasiado grande y no tiene la hoja de una naranja. No identifico una naranja válida en las cámaras.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver naranja en ninguna de las cámaras."
+    },
+    "latencia_ms": 10463
+  },
+  {
+    "ronda": 5,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una botella transparente con tapa y banda roja apoyada sobre la mesa baja frente al sofá. Su forma y tamaño corresponden a una botella, no a una lata.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_centro",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre la mesa baja, delante del sofá.",
+      "confianza": "alta",
+      "respuesta_final": "La botella de agua roja está sobre la mesa baja frente al sofá."
+    },
+    "latencia_ms": 4190
+  },
+  {
+    "ronda": 5,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "observacion_breve": "No se ve una botella de agua azul válida en las cámaras. Los objetos azules visibles son accesorios fijos o tienen una forma distinta.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver botella de agua azul en ninguna de las cámaras."
+    },
+    "latencia_ms": 4479
+  },
+  {
+    "ronda": 5,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "observacion_breve": "La lata roja está a la vista sobre la mesa del comedor; tiene forma cilíndrica y no parece ser la botella de agua roja.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_comedor",
+      "imagen_donde_esta": 5,
+      "ubicacion_relativa": "En el borde cercano de la mesa del comedor, aproximadamente hacia el centro.",
+      "confianza": "alta",
+      "respuesta_final": "Sí, veo la lata roja sobre la mesa del comedor."
+    },
+    "latencia_ms": 6147
+  },
+  {
+    "ronda": 5,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "observacion_breve": "La regadera azul está sobre el asiento del sillón blanco en la habitación. Se distinguen el asa cerrada y el pico largo con punta blanca.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_silla",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre el asiento del sillón blanco, hacia el lado izquierdo de la imagen.",
+      "confianza": "alta",
+      "respuesta_final": "La regadera azul está sobre el asiento del sillón blanco, en la habitación."
+    },
+    "latencia_ms": 4645
+  },
+  {
+    "ronda": 5,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un mando negro, fino y alargado sobre el escritorio del dormitorio, junto al tocadiscos. Su forma y tamaño corresponden al objeto buscado.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_mesa",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "Sobre el escritorio, junto al tocadiscos.",
+      "confianza": "alta",
+      "respuesta_final": "El mando está sobre el escritorio del dormitorio, junto al tocadiscos."
+    },
+    "latencia_ms": 5464
+  },
+  {
+    "ronda": 5,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un objeto pequeño y alargado de color azul con una punta metálica sobre la alfombra del dormitorio.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_alfombra",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "En la zona central de la alfombra, ligeramente hacia el fondo.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el encendedor azul sobre la alfombra del dormitorio."
+    },
+    "latencia_ms": 4145
+  },
+  {
+    "ronda": 5,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "observacion_breve": "La pistola nerf está sobre la alfombra del dormitorio; se aprecia en las imágenes 1 y 2. Su forma alargada, el cañón horizontal y la empuñadura la distinguen de una regadera o de una cápsula azul.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_alfombra",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "Sobre la alfombra, aproximadamente en el centro.",
+      "confianza": "media",
+      "respuesta_final": "He encontrado la pistola nerf sobre la alfombra del dormitorio."
+    },
+    "latencia_ms": 8546
+  },
+  {
+    "ronda": 5,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "observacion_breve": "Veo un balón naranja con costuras negras sobre el sofá en la imagen 3. Su forma y tamaño corresponden a un balón de baloncesto.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_sofa",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre el cojín izquierdo del sofá, cerca del centro de la imagen.",
+      "confianza": "alta",
+      "respuesta_final": "El balón de baloncesto está sobre el sofá."
+    },
+    "latencia_ms": 3631
+  },
+  {
+    "ronda": 6,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una esfera pequeña de color verde lima sobre la encimera de la cocina. La manzana verde de la cama es un objeto distinto.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_encimera",
+      "imagen_donde_esta": 6,
+      "ubicacion_relativa": "Sobre la encimera, hacia la derecha del centro, cerca de la estufa.",
+      "confianza": "alta",
+      "respuesta_final": "La pelota de tenis verde está sobre la encimera de la cocina."
+    },
+    "latencia_ms": 5641
+  },
+  {
+    "ronda": 6,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una fruta redonda de color rojo uniforme sobre la encimera del lavabo del baño; no presenta rayas blancas ni parece una naranja.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "bano_lavabo",
+      "imagen_donde_esta": 7,
+      "ubicacion_relativa": "A la izquierda del lavabo, sobre la encimera.",
+      "confianza": "alta",
+      "respuesta_final": "La manzana roja está sobre la encimera del lavabo, a la izquierda del lavabo."
+    },
+    "latencia_ms": 5643
+  },
+  {
+    "ronda": 6,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una manzana verde sobre la cama en las imágenes 1 y 2; su color y forma coinciden con el objeto buscado.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_cama",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre el colchón, aproximadamente en la zona central.",
+      "confianza": "alta",
+      "respuesta_final": "La manzana verde está sobre la cama."
+    },
+    "latencia_ms": 4339
+  },
+  {
+    "ronda": 6,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "observacion_breve": "En la encimera del baño se ve una fruta roja con hoja, que parece una manzana, no una naranja.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver naranja en ninguna de las cámaras."
+    },
+    "latencia_ms": 5643
+  },
+  {
+    "ronda": 6,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una botella transparente con banda y tapa rojas sobre la mesa baja frente al sofá. La forma y el tamaño corresponden a una botella, no a una lata.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_centro",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "En la parte central de la mesa baja, delante del sofá.",
+      "confianza": "media",
+      "respuesta_final": "La botella de agua roja está sobre la mesa baja, delante del sofá."
+    },
+    "latencia_ms": 12576
+  },
+  {
+    "ronda": 6,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una botella cilíndrica translúcida azul claro con tapa azul, apoyada sobre la mesa baja frente al sofá.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_centro",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre la mesa baja, delante del sofá, hacia el lado derecho.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado la botella de agua azul sobre la mesa baja, delante del sofá."
+    },
+    "latencia_ms": 5336
+  },
+  {
+    "ronda": 6,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "observacion_breve": "No veo una lata roja sobre ninguna superficie válida. Los objetos rojizos visibles no tienen la forma de una lata, y el pequeño recipiente junto a los fogones es un elemento fijo.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver lata roja en ninguna de las cámaras."
+    },
+    "latencia_ms": 7286
+  },
+  {
+    "ronda": 6,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "observacion_breve": "La regadera azul está sobre la encimera del lavabo, en la parte delantera derecha. Se distingue el cuerpo redondeado con asa y pico.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "bano_lavabo",
+      "imagen_donde_esta": 7,
+      "ubicacion_relativa": "Sobre la encimera, hacia el frente y a la derecha del lavabo.",
+      "confianza": "alta",
+      "respuesta_final": "La regadera azul está sobre la encimera del baño, a la derecha del lavabo."
+    },
+    "latencia_ms": 5346
+  },
+  {
+    "ronda": 6,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un objeto oscuro, alargado y plano sobre el asiento de la silla blanca del dormitorio. Su forma y tamaño son compatibles con un mando de televisor.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_silla",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre el asiento de la silla blanca, hacia el lado izquierdo de la imagen.",
+      "confianza": "alta",
+      "respuesta_final": "El mando está sobre el asiento de la silla blanca del dormitorio."
+    },
+    "latencia_ms": 8149
+  },
+  {
+    "ronda": 6,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un objeto pequeño y alargado de color azul sobre el asiento de la silla blanca del dormitorio; su tamaño y forma coinciden con un encendedor de bolsillo.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_silla",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre el asiento blanco, cerca del borde junto al respaldo.",
+      "confianza": "media",
+      "respuesta_final": "He encontrado el encendedor azul sobre el asiento de la silla blanca del dormitorio."
+    },
+    "latencia_ms": 6241
+  },
+  {
+    "ronda": 6,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una pistola de juguete azul con detalles oscuros sobre la alfombra del dormitorio; se distingue de las manos azules lisas del avatar.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_alfombra",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre la alfombra, cerca de la parte central y detrás de la cama.",
+      "confianza": "media",
+      "respuesta_final": "He encontrado la pistola Nerf sobre la alfombra del dormitorio."
+    },
+    "latencia_ms": 7383
+  },
+  {
+    "ronda": 6,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "observacion_breve": "No se aprecia ningún balón de baloncesto naranja con costuras negras sobre una superficie válida en las imágenes.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver balon de baloncesto en ninguna de las cámaras."
+    },
+    "latencia_ms": 4048
+  },
+  {
+    "ronda": 6,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una pequeña pastilla verde sobre el asiento izquierdo del sofá; parece tener el tamaño y la forma de un jabón, no de un libro ni de un objeto fijo.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_sofa",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre el cojín izquierdo del sofá, hacia el lado izquierdo.",
+      "confianza": "media",
+      "respuesta_final": "He encontrado el jabón verde sobre el cojín izquierdo del sofá."
+    },
+    "latencia_ms": 6799
+  },
+  {
+    "ronda": 7,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una manzana roja sólida y redondeada sobre la encimera de la cocina; no tiene rayas ni parece una rodaja de tomate.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_encimera",
+      "imagen_donde_esta": 6,
+      "ubicacion_relativa": "Sobre la encimera, hacia la derecha del centro y cerca de la cocina.",
+      "confianza": "alta",
+      "respuesta_final": "La manzana roja está sobre la encimera de la cocina, hacia la derecha del centro."
+    },
+    "latencia_ms": 5019
+  },
+  {
+    "ronda": 7,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "observacion_breve": "La manzana verde está sobre la encimera del lavabo del baño. Se ve redonda, verde y con una pequeña hendidura en la parte superior.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "bano_lavabo",
+      "imagen_donde_esta": 7,
+      "ubicacion_relativa": "Sobre la encimera, delante y a la izquierda del lavabo.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado la manzana verde sobre la encimera del lavabo del baño."
+    },
+    "latencia_ms": 4572
+  },
+  {
+    "ronda": 7,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una pelota naranja grande y un fruto rojizo, pero ninguno coincide claramente con una naranja pequeña de color naranja y con hoja.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver naranja en ninguna de las cámaras."
+    },
+    "latencia_ms": 6007
+  },
+  {
+    "ronda": 7,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una botella transparente con tapa y banda rojas sobre la mesa de centro del salón, en la imagen 3.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_centro",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "En el centro de la mesa de centro, delante del sofá.",
+      "confianza": "alta",
+      "respuesta_final": "La botella de agua roja está sobre la mesa de centro, delante del sofá."
+    },
+    "latencia_ms": 4204
+  },
+  {
+    "ronda": 7,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "observacion_breve": "En el baño se ve una regadera azul con asa y pico, no una botella. No identifico una botella de agua azul en las superficies visibles.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver botella de agua azul en ninguna de las cámaras."
+    },
+    "latencia_ms": 5840
+  },
+  {
+    "ronda": 7,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "observacion_breve": "No veo una lata roja que cumpla las características en ninguna cámara. Los objetos rojos visibles son otros elementos o props fijos.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver lata roja en ninguna de las cámaras."
+    },
+    "latencia_ms": 6546
+  },
+  {
+    "ronda": 7,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "observacion_breve": "La regadera azul, con asa cerrada y pico largo con boquilla clara, está apoyada sobre la encimera del lavabo del baño. No es el dispensador azul fijo.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "bano_lavabo",
+      "imagen_donde_esta": 7,
+      "ubicacion_relativa": "En la parte delantera derecha de la encimera del lavabo.",
+      "confianza": "alta",
+      "respuesta_final": "La regadera azul está sobre la encimera del lavabo del baño."
+    },
+    "latencia_ms": 4014
+  },
+  {
+    "ronda": 7,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un objeto oscuro, fino y alargado sobre la mesa del comedor en la imagen 5. Su forma, color y tamaño aparente coinciden con un mando.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_comedor",
+      "imagen_donde_esta": 5,
+      "ubicacion_relativa": "En el extremo cercano de la mesa del comedor, junto al borde.",
+      "confianza": "media",
+      "respuesta_final": "El mando está sobre la mesa del comedor, cerca del borde."
+    },
+    "latencia_ms": 10008
+  },
+  {
+    "ronda": 7,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un objeto pequeño azul, con forma de encendedor, sobre la mesa del comedor en la imagen 5. Está cerca del borde más próximo a la cámara.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_comedor",
+      "imagen_donde_esta": 5,
+      "ubicacion_relativa": "Sobre la mesa del comedor, cerca del borde más próximo a la cámara.",
+      "confianza": "media",
+      "respuesta_final": "Veo el encendedor azul sobre la mesa del comedor, cerca del borde más próximo a ti."
+    },
+    "latencia_ms": 5910
+  },
+  {
+    "ronda": 7,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una pequeña pistola de juguete azul sobre el asiento de la butaca blanca del dormitorio; su silueta incluye un cañón horizontal y una empuñadura.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_silla",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre el asiento de la butaca blanca, hacia el lado derecho de la imagen.",
+      "confianza": "media",
+      "respuesta_final": "La pistola Nerf está sobre el asiento de la butaca blanca del dormitorio."
+    },
+    "latencia_ms": 10809
+  },
+  {
+    "ronda": 7,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "observacion_breve": "Veo un balón naranja con costuras negras sobre la alfombra de la habitación; su forma y tamaño corresponden a un balón de baloncesto.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_alfombra",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "En la zona central de la alfombra.",
+      "confianza": "alta",
+      "respuesta_final": "El balón de baloncesto está en el centro de la alfombra de la habitación."
+    },
+    "latencia_ms": 3646
+  },
+  {
+    "ronda": 7,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "observacion_breve": "En el lavabo se ve un objeto verde pequeño, pero su forma redondeada no coincide con la de una pastilla de jabón plana.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver jabon verde en ninguna de las cámaras."
+    },
+    "latencia_ms": 7340
+  },
+  {
+    "ronda": 7,
+    "objeto": "libro amarillo",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un libro amarillo sobre el cojín izquierdo del sofá en la imagen 3. Su forma rectangular y sus bordes claros coinciden con el objeto buscado.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_sofa",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre el cojín izquierdo del sofá, hacia el centro de la imagen.",
+      "confianza": "alta",
+      "respuesta_final": "El libro amarillo está sobre el cojín izquierdo del sofá."
+    },
+    "latencia_ms": 4521
+  },
+  {
+    "ronda": 8,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una manzana verde redondeada sobre la encimera de la cocina; no parece la pieza irregular de lechuga.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_encimera",
+      "imagen_donde_esta": 6,
+      "ubicacion_relativa": "Sobre la encimera, a la derecha de las rodajas de tomate y a la izquierda del recipiente junto a los fogones.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado la manzana verde sobre la encimera de la cocina."
+    },
+    "latencia_ms": 7129
+  },
+  {
+    "ronda": 8,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "observacion_breve": "La naranja se ve claramente sobre la encimera del lavabo del baño, junto al borde delantero.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "bano_lavabo",
+      "imagen_donde_esta": 7,
+      "ubicacion_relativa": "Sobre la encimera, hacia la parte delantera y a la izquierda del grifo.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado la naranja sobre la encimera del lavabo del baño."
+    },
+    "latencia_ms": 3655
+  },
+  {
+    "ronda": 8,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una botella alta con cuerpo transparente, banda roja y tapa roja sobre la cama.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_cama",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre el colchón, aproximadamente en la zona central.",
+      "confianza": "alta",
+      "respuesta_final": "La botella de agua roja está sobre la cama, aproximadamente en el centro."
+    },
+    "latencia_ms": 3726
+  },
+  {
+    "ronda": 8,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "observacion_breve": "No veo una botella de agua azul que coincida con la descripción. El objeto azul visible en el salón tiene asa y forma de regadera; los elementos azules del baño son accesorios fijos.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver botella de agua azul en ninguna de las cámaras."
+    },
+    "latencia_ms": 4992
+  },
+  {
+    "ronda": 8,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "observacion_breve": "En la cama se ve un recipiente alto con cuerpo transparente y detalles rojos, no una lata roja sólida. No consigo identificar la lata en ninguna de las cámaras.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver lata roja en ninguna de las cámaras."
+    },
+    "latencia_ms": 9086
+  },
+  {
+    "ronda": 8,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "observacion_breve": "La regadera azul está sobre la mesa baja frente al sofá; se distinguen el cuerpo voluminoso y el asa cerrada.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_centro",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre la mesa baja, delante del sofá.",
+      "confianza": "alta",
+      "respuesta_final": "La regadera azul está sobre la mesa baja frente al sofá."
+    },
+    "latencia_ms": 5299
+  },
+  {
+    "ronda": 8,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un mando oscuro, alargado y plano, apoyado sobre una superficie gris en primer plano de la habitación.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_cama",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "En primer plano, sobre la superficie gris de la cama.",
+      "confianza": "media",
+      "respuesta_final": "He encontrado el mando del televisor en la habitación, sobre la cama."
+    },
+    "latencia_ms": 17298
+  },
+  {
+    "ronda": 8,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un objeto pequeño y azul, con una punta metálica, apoyado sobre el asiento de la silla blanca del dormitorio. Su forma y tamaño coinciden con el encendedor buscado.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_silla",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre el asiento de la silla blanca, hacia el lado derecho.",
+      "confianza": "alta",
+      "respuesta_final": "El encendedor azul está sobre el asiento de la silla blanca del dormitorio."
+    },
+    "latencia_ms": 6827
+  },
+  {
+    "ronda": 8,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "observacion_breve": "La pistola nerf se ve sobre el asiento del sillón blanco de la habitación; se distinguen el cuerpo azul y la forma de juguete con empuñadura.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_silla",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre el asiento del sillón blanco, hacia el lado derecho de la imagen.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado la pistola nerf sobre el asiento del sillón blanco de la habitación."
+    },
+    "latencia_ms": 5525
+  },
+  {
+    "ronda": 8,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "observacion_breve": "El balón naranja con costuras negras está sobre el escritorio de la habitación; también se aprecia en la imagen 2 sobre la cómoda.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_mesa",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "Sobre el escritorio, junto al tocadiscos.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el balón de baloncesto sobre el escritorio de la habitación."
+    },
+    "latencia_ms": 4170
+  },
+  {
+    "ronda": 8,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una pequeña pieza verde, plana y sólida sobre la encimera, distinta de la lechuga. Su tamaño y forma son compatibles con una pastilla de jabón.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_encimera",
+      "imagen_donde_esta": 6,
+      "ubicacion_relativa": "En la parte central-derecha de la encimera, a la izquierda de la lechuga.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el jabón verde sobre la encimera de la cocina, a la izquierda de la lechuga."
+    },
+    "latencia_ms": 7519
+  },
+  {
+    "ronda": 8,
+    "objeto": "libro amarillo",
+    "prediccion_ia": {
+      "observacion_breve": "No veo un libro amarillo grande con bordes de páginas blancos. El objeto amarillo de la encimera es pequeño y no tiene forma de libro.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver libro amarillo en ninguna de las cámaras."
+    },
+    "latencia_ms": 5450
+  },
+  {
+    "ronda": 8,
+    "objeto": "libro verde",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un libro verde grande con los bordes blancos de las páginas, apoyado sobre el sofá en la imagen 3.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_sofa",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre el cojín izquierdo del sofá.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el libro verde sobre el sofá."
+    },
+    "latencia_ms": 3631
+  },
+  {
+    "ronda": 9,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "observacion_breve": "La naranja se ve claramente sobre la encimera de la cocina, hacia el lado derecho y cerca de la estufa. Tiene color naranja y una pequeña hoja verde.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_encimera",
+      "imagen_donde_esta": 6,
+      "ubicacion_relativa": "En la parte derecha de la encimera, cerca de la estufa.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado la naranja en la encimera de la cocina, junto a la estufa."
+    },
+    "latencia_ms": 3951
+  },
+  {
+    "ronda": 9,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "observacion_breve": "La botella transparente con banda y tapa rojas está sobre la encimera del lavabo del baño, en la imagen 7. Se distingue del dispensador azul y de los objetos fijos.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "bano_lavabo",
+      "imagen_donde_esta": 7,
+      "ubicacion_relativa": "En la encimera, delante y a la izquierda del lavabo.",
+      "confianza": "alta",
+      "respuesta_final": "La botella de agua roja está en el baño, sobre la encimera junto al lavabo."
+    },
+    "latencia_ms": 4086
+  },
+  {
+    "ronda": 9,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "observacion_breve": "La botella azul translúcida con tapa azul está visible sobre la cama en la imagen 2. Su forma y tamaño corresponden al objeto buscado.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_cama",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre la cama, cerca del centro del colchón.",
+      "confianza": "alta",
+      "respuesta_final": "La botella de agua azul está sobre la cama."
+    },
+    "latencia_ms": 4450
+  },
+  {
+    "ronda": 9,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "observacion_breve": "En el lavabo se ve una botella transparente con tapa y banda rojas, no una lata roja. No identifico una lata que cumpla los rasgos solicitados.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver lata roja en ninguna de las cámaras."
+    },
+    "latencia_ms": 7157
+  },
+  {
+    "ronda": 9,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "observacion_breve": "La regadera azul se ve completa sobre la encimera del lavabo, en la parte delantera derecha. Tiene cuerpo redondeado, asa y pico de vertido.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "bano_lavabo",
+      "imagen_donde_esta": 7,
+      "ubicacion_relativa": "En la parte delantera derecha de la encimera del lavabo.",
+      "confianza": "alta",
+      "respuesta_final": "La regadera azul está sobre la encimera del lavabo, en la parte delantera derecha."
+    },
+    "latencia_ms": 4242
+  },
+  {
+    "ronda": 9,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "observacion_breve": "Veo un mando oscuro, plano y alargado sobre la mesa baja frente al sofá. Su forma y tamaño parecen corresponder al mando del televisor.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_centro",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "En el centro de la mesa baja, delante del sofá.",
+      "confianza": "alta",
+      "respuesta_final": "El mando del televisor está sobre la mesa baja frente al sofá."
+    },
+    "latencia_ms": 4536
+  },
+  {
+    "ronda": 9,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "observacion_breve": "Veo un objeto pequeño, azul y alargado sobre la mesa del comedor del salón; su tamaño y forma son compatibles con un encendedor de bolsillo.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_comedor",
+      "imagen_donde_esta": 5,
+      "ubicacion_relativa": "En el borde delantero de la mesa, hacia la derecha.",
+      "confianza": "media",
+      "respuesta_final": "He encontrado el encendedor azul sobre la mesa del comedor."
+    },
+    "latencia_ms": 6035
+  },
+  {
+    "ronda": 9,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una pistola de juguete azul con detalles naranjas sobre la mesa del comedor del salón. La forma y el tamaño son compatibles con una pistola Nerf.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_comedor",
+      "imagen_donde_esta": 5,
+      "ubicacion_relativa": "Sobre la mesa del comedor, cerca del borde más próximo a la cámara.",
+      "confianza": "media",
+      "respuesta_final": "He encontrado la pistola Nerf sobre la mesa del comedor del salón."
+    },
+    "latencia_ms": 6242
+  },
+  {
+    "ronda": 9,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un balón naranja con costuras negras sobre el asiento del sillón blanco en la habitación. Su forma esférica y tamaño corresponden a un balón de baloncesto.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_silla",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "Sobre el asiento del sillón blanco, junto a la cama.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el balón de baloncesto sobre el asiento del sillón blanco, junto a la cama."
+    },
+    "latencia_ms": 3785
+  },
+  {
+    "ronda": 9,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una pequeña pieza verde, plana y rectangular, sobre el escritorio de la habitación; no parece un libro ni una verdura.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_mesa",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "En el escritorio, junto al tocadiscos.",
+      "confianza": "alta",
+      "respuesta_final": "El jabón verde está sobre el escritorio de la habitación, junto al tocadiscos."
+    },
+    "latencia_ms": 4422
+  },
+  {
+    "ronda": 9,
+    "objeto": "libro amarillo",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un libro de cubierta amarilla y bordes de páginas claros sobre la alfombra del dormitorio. Su forma y tamaño son compatibles con el objeto buscado.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_alfombra",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "Sobre la alfombra, aproximadamente en la zona central, entre la cama y el escritorio.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el libro amarillo sobre la alfombra del dormitorio."
+    },
+    "latencia_ms": 5351
+  },
+  {
+    "ronda": 9,
+    "objeto": "libro verde",
+    "prediccion_ia": {
+      "observacion_breve": "Se ven pequeños objetos verdes en la cómoda/escritorio, pero no muestran el tamaño ni los bordes blancos de las páginas de un libro; podrían ser la pastilla de jabón. No identifico ningún libro verde sobre una superficie válida.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver libro verde en ninguna de las cámaras."
+    },
+    "latencia_ms": 5173
+  },
+  {
+    "ronda": 9,
+    "objeto": "libro rojo",
+    "prediccion_ia": {
+      "observacion_breve": "Veo un libro rojo de cubierta sólida y bordes de páginas claros sobre el cojín izquierdo del sofá, en la sala.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_sofa",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre el cojín izquierdo del sofá.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el libro rojo sobre el cojín izquierdo del sofá."
+    },
+    "latencia_ms": 3762
+  },
+  {
+    "ronda": 10,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "observacion_breve": "La botella transparente con tapa y banda rojas está de pie sobre la encimera de la cocina, entre el fregadero y los fogones.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_encimera",
+      "imagen_donde_esta": 6,
+      "ubicacion_relativa": "De pie en la encimera, a la derecha del fregadero y a la izquierda de los fogones.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado la botella de agua roja en la encimera de la cocina, entre el fregadero y los fogones."
+    },
+    "latencia_ms": 4502
+  },
+  {
+    "ronda": 10,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una botella cilíndrica translúcida azul claro con tapa azul sobre la encimera del baño, delante y a la izquierda del lavabo.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "bano_lavabo",
+      "imagen_donde_esta": 7,
+      "ubicacion_relativa": "Sobre la encimera, delante y a la izquierda del lavabo.",
+      "confianza": "alta",
+      "respuesta_final": "La botella de agua azul está sobre la encimera del baño, delante y a la izquierda del lavabo."
+    },
+    "latencia_ms": 4714
+  },
+  {
+    "ronda": 10,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una lata roja opaca con borde plateado sobre la cama en las imágenes 1 y 2. Se distingue claramente y no parece una botella ni un objeto fijo.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_cama",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre el colchón, aproximadamente en la zona central y algo hacia la cabecera.",
+      "confianza": "alta",
+      "respuesta_final": "La lata roja está sobre la cama."
+    },
+    "latencia_ms": 4729
+  },
+  {
+    "ronda": 10,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "observacion_breve": "La regadera azul está visible sobre la encimera del lavabo del baño; se distingue el cuerpo con asa y pico vertedor.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "bano_lavabo",
+      "imagen_donde_esta": 7,
+      "ubicacion_relativa": "En la parte delantera derecha de la encimera, junto al lavabo.",
+      "confianza": "alta",
+      "respuesta_final": "La regadera azul está sobre la encimera del lavabo, en la parte delantera derecha."
+    },
+    "latencia_ms": 4392
+  },
+  {
+    "ronda": 10,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "observacion_breve": "No se ve ningún mando negro con forma de barra rectangular sobre una superficie válida. El objeto azulado de la mesa baja no coincide con el color del mando; el objeto oscuro del primer plano no se identifica con suficiente claridad ni está sobre una superficie válida.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver mando televisor en ninguna de las cámaras."
+    },
+    "latencia_ms": 12563
+  },
+  {
+    "ronda": 10,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un encendedor azul pequeño sobre la mesa baja frente al sofá, en la imagen 3. Su forma y tamaño son compatibles con el objeto buscado.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_centro",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre la mesa baja, hacia el borde más cercano al sofá.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el encendedor azul sobre la mesa baja frente al sofá."
+    },
+    "latencia_ms": 6076
+  },
+  {
+    "ronda": 10,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una pistola de juguete azul claro con detalles oscuros y empuñadura, apoyada sobre la mesa baja delante del sofá.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_centro",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre la mesa baja, delante del sofá.",
+      "confianza": "alta",
+      "respuesta_final": "La pistola Nerf está sobre la mesa baja delante del sofá."
+    },
+    "latencia_ms": 5480
+  },
+  {
+    "ronda": 10,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un balón naranja con costuras negras sobre la mesa del comedor, claramente distinguible de los objetos fijos.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_comedor",
+      "imagen_donde_esta": 5,
+      "ubicacion_relativa": "Sobre la mesa del comedor, cerca del borde más próximo a la cámara.",
+      "confianza": "alta",
+      "respuesta_final": "El balón de baloncesto está sobre la mesa del comedor."
+    },
+    "latencia_ms": 4424
+  },
+  {
+    "ronda": 10,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "observacion_breve": "El jabón verde aparece sobre el asiento de la silla blanca del dormitorio. Es pequeño y de perfil bajo, distinto del libro verde grande que se ve sobre la alfombra.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_silla",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "Sobre el asiento de la silla blanca, cerca del centro.",
+      "confianza": "alta",
+      "respuesta_final": "El jabón verde está sobre el asiento de la silla blanca del dormitorio."
+    },
+    "latencia_ms": 4060
+  },
+  {
+    "ronda": 10,
+    "objeto": "libro amarillo",
+    "prediccion_ia": {
+      "observacion_breve": "Veo un libro amarillo grande, rectangular y con bordes claros sobre el escritorio de la habitación, junto al tocadiscos.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_mesa",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "Sobre el escritorio, hacia el lado izquierdo de la imagen, junto al tocadiscos.",
+      "confianza": "alta",
+      "respuesta_final": "El libro amarillo está sobre el escritorio de la habitación, junto al tocadiscos."
+    },
+    "latencia_ms": 4391
+  },
+  {
+    "ronda": 10,
+    "objeto": "libro verde",
+    "prediccion_ia": {
+      "observacion_breve": "El libro verde, rectangular y con los bordes de las páginas claros, está sobre la alfombra del dormitorio. Se aprecia en las imágenes 1 y 2.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_alfombra",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "En la zona central de la alfombra del dormitorio.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el libro verde sobre la alfombra del dormitorio."
+    },
+    "latencia_ms": 4699
+  },
+  {
+    "ronda": 10,
+    "objeto": "libro rojo",
+    "prediccion_ia": {
+      "observacion_breve": "No veo ningún libro rojo que coincida con la descripción sobre una superficie válida. El libro visible en la alfombra del dormitorio es verde; los objetos rojos visibles no tienen forma de libro.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver libro rojo en ninguna de las cámaras."
+    },
+    "latencia_ms": 4130
+  },
+  {
+    "ronda": 10,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una pelota pequeña redonda con paneles rojos y blancos sobre el cojín izquierdo del sofá, en la sala.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_sofa",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre el cojín izquierdo del sofá, cerca del respaldo.",
+      "confianza": "alta",
+      "respuesta_final": "La pelota roja de rayas está sobre el cojín izquierdo del sofá."
+    },
+    "latencia_ms": 4634
+  },
+  {
+    "ronda": 11,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una botella alta, cilíndrica y azul claro sobre la encimera de la cocina, junto a la zona de los fogones. No tiene asa ni pico vertedor.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_encimera",
+      "imagen_donde_esta": 6,
+      "ubicacion_relativa": "En la parte derecha de la encimera, entre los alimentos y los fogones.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado la botella de agua azul en la encimera de la cocina, junto a los fogones."
+    },
+    "latencia_ms": 5655
+  },
+  {
+    "ronda": 11,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una lata roja cilíndrica con borde metálico sobre la encimera del baño. Está claramente visible y no es uno de los objetos fijos de la cocina.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "bano_lavabo",
+      "imagen_donde_esta": 7,
+      "ubicacion_relativa": "Sobre la encimera, delante y a la izquierda del lavabo.",
+      "confianza": "alta",
+      "respuesta_final": "La lata roja está sobre la encimera del baño, a la izquierda del lavabo."
+    },
+    "latencia_ms": 4839
+  },
+  {
+    "ronda": 11,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "observacion_breve": "La regadera azul está sobre la cama en la imagen 2; se distingue el asa cerrada y el cuerpo voluminoso.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_cama",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre el colchón, aproximadamente en la zona central.",
+      "confianza": "alta",
+      "respuesta_final": "La regadera azul está sobre la cama, aproximadamente en el centro."
+    },
+    "latencia_ms": 5744
+  },
+  {
+    "ronda": 11,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "observacion_breve": "Se aprecia un objeto oscuro en primer plano, pero no está claramente sobre una de las superficies válidas y su forma no se distingue como la de un mando.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver mando televisor en ninguna de las cámaras."
+    },
+    "latencia_ms": 14205
+  },
+  {
+    "ronda": 11,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "observacion_breve": "No se aprecia un encendedor azul sobre ninguna de las superficies válidas. Los objetos azules visibles parecen ser otros elementos, como accesorios fijos o utensilios.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver encendedor azul en ninguna de las cámaras."
+    },
+    "latencia_ms": 6256
+  },
+  {
+    "ronda": 11,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una pistola de juguete azul claro con detalles oscuros sobre la mesa baja, delante del sofá. La forma y el tamaño son compatibles con una pistola Nerf.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_centro",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre la mesa baja, delante del sofá.",
+      "confianza": "alta",
+      "respuesta_final": "La pistola Nerf está sobre la mesa baja, delante del sofá."
+    },
+    "latencia_ms": 5784
+  },
+  {
+    "ronda": 11,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "observacion_breve": "No veo ningún balón naranja grande con costuras negras en las superficies válidas. Los objetos redondos visibles no coinciden con el balón buscado.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver balon de baloncesto en ninguna de las cámaras."
+    },
+    "latencia_ms": 4420
+  },
+  {
+    "ronda": 11,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una pequeña pieza verde, plana y de tamaño compatible con una pastilla de jabón, sobre el borde cercano de la mesa del comedor en la imagen 5. No parece ser la lechuga ni un libro.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_comedor",
+      "imagen_donde_esta": 5,
+      "ubicacion_relativa": "En el borde cercano de la mesa del comedor, aproximadamente hacia el centro.",
+      "confianza": "media",
+      "respuesta_final": "El jabón verde está sobre la mesa del comedor, cerca del borde que tienes más próximo."
+    },
+    "latencia_ms": 8216
+  },
+  {
+    "ronda": 11,
+    "objeto": "libro amarillo",
+    "prediccion_ia": {
+      "observacion_breve": "Veo un libro amarillo rectangular sobre el asiento de la silla blanca del dormitorio. Se distinguen la cubierta y los bordes claros de las páginas.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_silla",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre el asiento de la silla blanca, a la izquierda de la cama.",
+      "confianza": "alta",
+      "respuesta_final": "El libro amarillo está sobre el asiento de la silla blanca del dormitorio."
+    },
+    "latencia_ms": 5710
+  },
+  {
+    "ronda": 11,
+    "objeto": "libro verde",
+    "prediccion_ia": {
+      "observacion_breve": "Veo un libro grande de cubierta verde con los bordes blancos de las páginas sobre el escritorio de la habitación, en la imagen 1.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_mesa",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "Sobre el escritorio, junto al borde izquierdo y detrás del tocadiscos.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el libro verde sobre el escritorio de la habitación."
+    },
+    "latencia_ms": 5144
+  },
+  {
+    "ronda": 11,
+    "objeto": "libro rojo",
+    "prediccion_ia": {
+      "observacion_breve": "Veo un libro rojo rectangular con bordes de páginas claros sobre la alfombra del dormitorio, visible en las imágenes 1 y 2.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_alfombra",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "Sobre la alfombra, aproximadamente hacia el centro.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el libro rojo sobre la alfombra del dormitorio."
+    },
+    "latencia_ms": 6935
+  },
+  {
+    "ronda": 11,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una pelota pequeña con zonas rojas y blancas sobre un cojín del sofá en la sala. Su forma y tamaño son compatibles con la pelota buscada.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_sofa",
+      "imagen_donde_esta": 5,
+      "ubicacion_relativa": "Sobre el cojín posterior del sofá, hacia el centro de la sala.",
+      "confianza": "media",
+      "respuesta_final": "La pelota roja de rayas está sobre un cojín del sofá, hacia el centro de la sala."
+    },
+    "latencia_ms": 5674
+  },
+  {
+    "ronda": 11,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una pelota pequeña, blanca y con marcas finas, apoyada en el sofá del salón. La forma y el patrón coinciden con la pelota blanca de rayas.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_sofa",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre el cojín izquierdo del sofá, junto al respaldo.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado la pelota blanca de rayas sobre el cojín izquierdo del sofá."
+    },
+    "latencia_ms": 5001
+  },
+  {
+    "ronda": 12,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "observacion_breve": "La lata roja está de pie sobre la encimera de la cocina, hacia el lado de la estufa. Se distingue su cuerpo rojo opaco y su forma cilíndrica corta.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_encimera",
+      "imagen_donde_esta": 6,
+      "ubicacion_relativa": "Sobre la encimera, a la derecha del fregadero y cerca de la estufa.",
+      "confianza": "alta",
+      "respuesta_final": "La lata roja está sobre la encimera de la cocina, cerca de la estufa."
+    },
+    "latencia_ms": 7601
+  },
+  {
+    "ronda": 12,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "observacion_breve": "La regadera azul se ve completa sobre la encimera del lavabo del baño. Tiene cuerpo redondeado, asa cerrada y pico largo con punta blanca.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "bano_lavabo",
+      "imagen_donde_esta": 7,
+      "ubicacion_relativa": "En el centro de la encimera, delante del lavabo.",
+      "confianza": "alta",
+      "respuesta_final": "La regadera azul está sobre la encimera del lavabo del baño."
+    },
+    "latencia_ms": 4283
+  },
+  {
+    "ronda": 12,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un mando oscuro, alargado y plano sobre la cama. Su forma y tamaño coinciden con el objeto buscado.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_cama",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre la parte central del colchón.",
+      "confianza": "alta",
+      "respuesta_final": "El mando está sobre la cama, cerca del centro del colchón."
+    },
+    "latencia_ms": 4395
+  },
+  {
+    "ronda": 12,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "observacion_breve": "No veo un encendedor azul sobre ninguna de las superficies válidas. El pequeño objeto azul visible en la habitación está sobre la alfombrilla del sensor, que no es una zona válida.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver encendedor azul en ninguna de las cámaras."
+    },
+    "latencia_ms": 5825
+  },
+  {
+    "ronda": 12,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "observacion_breve": "No veo una pistola Nerf sobre ninguna de las superficies válidas. El pequeño objeto azulado junto a la cama está sobre la alfombrilla del suelo y no puedo confirmarlo como una pistola.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver pistola nerf en ninguna de las cámaras."
+    },
+    "latencia_ms": 7768
+  },
+  {
+    "ronda": 12,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "observacion_breve": "El balón naranja con costuras negras está sobre la mesa baja frente al sofá; también se ve desde otra cámara.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_centro",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre la mesa baja, delante del sofá.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el balón de baloncesto sobre la mesa baja frente al sofá."
+    },
+    "latencia_ms": 3699
+  },
+  {
+    "ronda": 12,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "observacion_breve": "El objeto verde de la encimera parece la verdura fija, y el objeto verde de la silla del dormitorio es un libro demasiado grande. No veo una pastilla de jabón verde identificable.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver jabon verde en ninguna de las cámaras."
+    },
+    "latencia_ms": 6318
+  },
+  {
+    "ronda": 12,
+    "objeto": "libro amarillo",
+    "prediccion_ia": {
+      "observacion_breve": "Veo un libro amarillo rectangular con bordes de páginas blancos sobre la mesa del comedor. Está apoyado abiertamente en la superficie.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_comedor",
+      "imagen_donde_esta": 5,
+      "ubicacion_relativa": "En el extremo de la mesa más cercano a la cámara, ligeramente a la izquierda.",
+      "confianza": "alta",
+      "respuesta_final": "El libro amarillo está sobre la mesa del comedor, en el extremo más cercano a ti."
+    },
+    "latencia_ms": 4520
+  },
+  {
+    "ronda": 12,
+    "objeto": "libro verde",
+    "prediccion_ia": {
+      "observacion_breve": "El libro verde, rectangular y con los bordes blancos de las páginas visibles, está sobre el asiento de la silla blanca en la habitación.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_silla",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre el asiento de la silla blanca, hacia la izquierda de la cama.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el libro verde sobre la silla blanca de la habitación."
+    },
+    "latencia_ms": 4226
+  },
+  {
+    "ronda": 12,
+    "objeto": "libro rojo",
+    "prediccion_ia": {
+      "observacion_breve": "Veo un libro rojo grande con bordes de páginas blancos sobre el escritorio de la habitación, en la imagen 1.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_mesa",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "Sobre el escritorio, hacia el lado izquierdo de la imagen.",
+      "confianza": "alta",
+      "respuesta_final": "El libro rojo está sobre el escritorio de la habitación."
+    },
+    "latencia_ms": 6548
+  },
+  {
+    "ronda": 12,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una pelota pequeña roja y blanca sobre la alfombra de la habitación, cerca del centro. Se distingue completa y no parece una manzana.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_alfombra",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "Cerca del centro de la alfombra de la habitación.",
+      "confianza": "media",
+      "respuesta_final": "La pelota roja de rayas está sobre la alfombra de la habitación, cerca del centro."
+    },
+    "latencia_ms": 4423
+  },
+  {
+    "ronda": 12,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "En la alfombra del dormitorio se ve una pelota pequeña rojiza, pero no parece predominantemente blanca con líneas finas. No identifico la pelota blanca de rayas en ninguna superficie válida.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver pelota blanca de rayas en ninguna de las cámaras."
+    },
+    "latencia_ms": 6562
+  },
+  {
+    "ronda": 12,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una pequeña pelota redonda de color verde lima sobre el cojín izquierdo del sofá, visible en la imagen 3.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_sofa",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre el cojín izquierdo del sofá, hacia la parte trasera.",
+      "confianza": "alta",
+      "respuesta_final": "La pelota de tenis verde está sobre el cojín izquierdo del sofá."
+    },
+    "latencia_ms": 5215
+  },
+  {
+    "ronda": 13,
+    "objeto": "regadera azul",
+    "prediccion_ia": {
+      "observacion_breve": "La regadera azul está sobre la encimera de la cocina, a la derecha de los alimentos y junto a la zona de la estufa. Se distinguen el asa cerrada y el pico con boquilla blanca.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_encimera",
+      "imagen_donde_esta": 6,
+      "ubicacion_relativa": "En la parte derecha de la encimera, junto a la estufa.",
+      "confianza": "alta",
+      "respuesta_final": "La regadera azul está en la encimera de la cocina, junto a la estufa."
+    },
+    "latencia_ms": 4949
+  },
+  {
+    "ronda": 13,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un objeto alargado y oscuro sobre la cama en la imagen 2, con aspecto y tamaño compatibles con un mando de televisor.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_cama",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre la cama, aproximadamente en la zona central del colchón.",
+      "confianza": "media",
+      "respuesta_final": "El mando está sobre la cama, aproximadamente en el centro del colchón."
+    },
+    "latencia_ms": 11021
+  },
+  {
+    "ronda": 13,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un objeto azul pequeño y alargado sobre la cama en la habitación, con aspecto de encendedor de bolsillo.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_cama",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre el colchón, aproximadamente en la zona central.",
+      "confianza": "alta",
+      "respuesta_final": "El encendedor azul está sobre la cama, aproximadamente en la zona central."
+    },
+    "latencia_ms": 4627
+  },
+  {
+    "ronda": 13,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una pistola de juguete azul sobre la cama, con forma de bláster y empuñadura visible.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_cama",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre la cama, aproximadamente en el centro del colchón.",
+      "confianza": "media",
+      "respuesta_final": "La pistola Nerf está sobre la cama, aproximadamente en el centro del colchón."
+    },
+    "latencia_ms": 4837
+  },
+  {
+    "ronda": 13,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "observacion_breve": "No se ve ningún balón de baloncesto naranja con costuras negras sobre una superficie válida en las imágenes. El círculo de colores de la pared es decoración.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver balon de baloncesto en ninguna de las cámaras."
+    },
+    "latencia_ms": 4033
+  },
+  {
+    "ronda": 13,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una pequeña pieza verde, plana y rectangular sobre la mesa baja frente al sofá en la imagen 3; su tamaño y forma coinciden con una pastilla de jabón, no con el libro verde.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_centro",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre la mesa baja frente al sofá, cerca del centro.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el jabón verde sobre la mesa baja frente al sofá."
+    },
+    "latencia_ms": 5012
+  },
+  {
+    "ronda": 13,
+    "objeto": "libro amarillo",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un libro verde sobre la mesa del comedor, pero no coincide con el color amarillo buscado. No identifico un libro amarillo en las cámaras.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver libro amarillo en ninguna de las cámaras."
+    },
+    "latencia_ms": 5702
+  },
+  {
+    "ronda": 13,
+    "objeto": "libro verde",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un libro grande de cubierta verde y con los bordes blancos de las páginas sobre la mesa del comedor, en la imagen 5.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_comedor",
+      "imagen_donde_esta": 5,
+      "ubicacion_relativa": "En el centro de la mesa del comedor, hacia el borde más cercano a la cámara.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el libro verde sobre la mesa del comedor."
+    },
+    "latencia_ms": 4199
+  },
+  {
+    "ronda": 13,
+    "objeto": "libro rojo",
+    "prediccion_ia": {
+      "observacion_breve": "El libro rojo está sobre el asiento del sillón blanco de la habitación; se distinguen la tapa roja y los cantos claros de las páginas.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_silla",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre el asiento del sillón blanco, a la izquierda de la cama.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el libro rojo sobre el asiento del sillón blanco de la habitación."
+    },
+    "latencia_ms": 7131
+  },
+  {
+    "ronda": 13,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una pelota pequeña roja con franjas blancas sobre la mesa de madera del dormitorio, en la imagen 1.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_mesa",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "En el borde izquierdo de la mesa, cerca de la esquina más próxima a la cámara.",
+      "confianza": "alta",
+      "respuesta_final": "La pelota roja de rayas está sobre la mesa de madera del dormitorio."
+    },
+    "latencia_ms": 4324
+  },
+  {
+    "ronda": 13,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una pelota pequeña, blanca y con líneas finas de color sobre la alfombra de la habitación. No la confundo con la pelota de rayas rojas que aparece sobre el mueble.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_alfombra",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "En la zona central de la alfombra, ligeramente hacia la derecha.",
+      "confianza": "alta",
+      "respuesta_final": "La pelota blanca de rayas está sobre la alfombra de la habitación."
+    },
+    "latencia_ms": 4822
+  },
+  {
+    "ronda": 13,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "observacion_breve": "No se distingue ninguna pelota pequeña de color verde lima sobre una superficie válida. Los objetos verdosos visibles son una pieza rectangular y verduras, no una pelota de tenis.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver pelota de tenis verde en ninguna de las cámaras."
+    },
+    "latencia_ms": 6231
+  },
+  {
+    "ronda": 13,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una manzana roja de forma redondeada, apoyada sobre el sofá en la imagen 3. No presenta rayas blancas ni parece una naranja.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_sofa",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre el cojín izquierdo del sofá, hacia el centro de la imagen.",
+      "confianza": "alta",
+      "respuesta_final": "La manzana roja está sobre el cojín izquierdo del sofá."
+    },
+    "latencia_ms": 5297
+  },
+  {
+    "ronda": 14,
+    "objeto": "mando televisor",
+    "prediccion_ia": {
+      "observacion_breve": "No veo un mando televisor identificable sobre ninguna de las superficies válidas. El objeto oscuro de la primera imagen no tiene una forma claramente compatible y no está sobre una superficie válida.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver mando televisor en ninguna de las cámaras."
+    },
+    "latencia_ms": 9586
+  },
+  {
+    "ronda": 14,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un encendedor azul pequeño y alargado sobre la encimera del baño, delante y a la izquierda del lavabo. Su color, forma y tamaño son compatibles con el objeto buscado.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "bano_lavabo",
+      "imagen_donde_esta": 7,
+      "ubicacion_relativa": "Sobre la encimera, delante y a la izquierda del lavabo.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el encendedor azul sobre la encimera del baño, delante y a la izquierda del lavabo."
+    },
+    "latencia_ms": 6008
+  },
+  {
+    "ronda": 14,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "observacion_breve": "La pistola nerf se ve claramente sobre la cama; su forma y tamaño son compatibles con un juguete tipo bláster.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_cama",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre la cama, cerca del centro del colchón.",
+      "confianza": "alta",
+      "respuesta_final": "La pistola nerf está sobre la cama."
+    },
+    "latencia_ms": 7243
+  },
+  {
+    "ronda": 14,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "observacion_breve": "No se aprecia ningún balón de baloncesto naranja con costuras negras sobre una superficie válida en las imágenes.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver balon de baloncesto en ninguna de las cámaras."
+    },
+    "latencia_ms": 3674
+  },
+  {
+    "ronda": 14,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una pequeña pieza verde, plana y de tamaño compatible con una pastilla de jabón, sobre el sofá. No parece un libro ni un objeto fijo.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_sofa",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre el cojín izquierdo del sofá, junto al respaldo.",
+      "confianza": "media",
+      "respuesta_final": "He encontrado el jabón verde sobre el cojín izquierdo del sofá, junto al respaldo."
+    },
+    "latencia_ms": 6686
+  },
+  {
+    "ronda": 14,
+    "objeto": "libro amarillo",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un libro amarillo rectangular con bordes claros, apoyado sobre la mesa de centro frente al sofá. Su tamaño y forma corresponden al objeto buscado.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_centro",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre la mesa de centro, delante del sofá.",
+      "confianza": "alta",
+      "respuesta_final": "El libro amarillo está sobre la mesa de centro, delante del sofá."
+    },
+    "latencia_ms": 6352
+  },
+  {
+    "ronda": 14,
+    "objeto": "libro verde",
+    "prediccion_ia": {
+      "observacion_breve": "No se observa ningún libro verde grande con bordes blancos de páginas sobre una superficie válida. Los objetos verdes visibles no coinciden con el libro buscado.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver libro verde en ninguna de las cámaras."
+    },
+    "latencia_ms": 7699
+  },
+  {
+    "ronda": 14,
+    "objeto": "libro rojo",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un libro rojo rectangular con bordes claros sobre la mesa del comedor en la imagen 5. No lo confundo con el libro amarillo de la mesa baja.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_comedor",
+      "imagen_donde_esta": 5,
+      "ubicacion_relativa": "Sobre la mesa del comedor, cerca del borde delantero.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el libro rojo sobre la mesa del comedor."
+    },
+    "latencia_ms": 6215
+  },
+  {
+    "ronda": 14,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "La pelota roja y blanca está sobre el asiento del sillón blanco en la habitación. La pelota mayormente blanca con líneas rojas sobre el escritorio parece distinta.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_silla",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre el asiento del sillón blanco, cerca del borde superior derecho.",
+      "confianza": "media",
+      "respuesta_final": "La pelota roja de rayas está sobre el asiento del sillón blanco de la habitación."
+    },
+    "latencia_ms": 7716
+  },
+  {
+    "ronda": 14,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "La pelota blanca con líneas de colores está sobre la mesa de la habitación, junto al tocadiscos.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_mesa",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "En el borde izquierdo de la mesa, junto al tocadiscos.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado la pelota blanca de rayas sobre la mesa de la habitación, junto al tocadiscos."
+    },
+    "latencia_ms": 4090
+  },
+  {
+    "ronda": 14,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "observacion_breve": "La pelota verde lima está sobre la alfombra del dormitorio, visible en las imágenes 1 y 2. Su forma esférica y su color coinciden con los de una pelota de tenis.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_alfombra",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "En la zona central de la alfombra, ligeramente hacia la parte superior de la imagen.",
+      "confianza": "alta",
+      "respuesta_final": "La pelota de tenis verde está sobre la alfombra del dormitorio."
+    },
+    "latencia_ms": 4560
+  },
+  {
+    "ronda": 14,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una manzana roja, redonda y sin rayas, apoyada sobre el asiento de la butaca blanca del dormitorio. También aparece en la imagen 2.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_silla",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "Sobre el asiento de la butaca blanca, cerca del respaldo.",
+      "confianza": "alta",
+      "respuesta_final": "La manzana roja está sobre el asiento de la butaca blanca del dormitorio."
+    },
+    "latencia_ms": 5593
+  },
+  {
+    "ronda": 14,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una manzana verde, redondeada y de tono verde oscuro, apoyada sobre el asiento del sofá en la imagen 3. No parece la pelota de tenis verde más clara que aparece en el dormitorio.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_sofa",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre el cojín izquierdo del sofá, cerca del respaldo.",
+      "confianza": "alta",
+      "respuesta_final": "La manzana verde está sobre el cojín izquierdo del sofá."
+    },
+    "latencia_ms": 6836
+  },
+  {
+    "ronda": 15,
+    "objeto": "encendedor azul",
+    "prediccion_ia": {
+      "observacion_breve": "Veo un objeto azul pequeño sobre la placa del suelo del dormitorio, pero esa no es una superficie válida para informar. No hay un encendedor azul visible sobre una superficie permitida.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver encendedor azul en ninguna de las cámaras."
+    },
+    "latencia_ms": 6086
+  },
+  {
+    "ronda": 15,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una pistola de juguete azul claro sobre la encimera del baño, junto al lavabo. Se distingue el cuerpo horizontal y la empuñadura; no parece una regadera ni una botella.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "bano_lavabo",
+      "imagen_donde_esta": 7,
+      "ubicacion_relativa": "Sobre la encimera, delante y a la izquierda del lavabo, junto al vaso azul.",
+      "confianza": "alta",
+      "respuesta_final": "La pistola Nerf está sobre la encimera del baño, junto al lavabo."
+    },
+    "latencia_ms": 5808
+  },
+  {
+    "ronda": 15,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "observacion_breve": "Veo un balón naranja con costuras negras sobre la cama en la imagen 2. Su forma y tamaño coinciden con un balón de baloncesto.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_cama",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre el colchón, aproximadamente en el centro.",
+      "confianza": "alta",
+      "respuesta_final": "El balón de baloncesto está sobre la cama."
+    },
+    "latencia_ms": 3672
+  },
+  {
+    "ronda": 15,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "observacion_breve": "El objeto verde visible sobre la mesa baja del salón parece un libro grande, no una pastilla de jabón. No veo una pastilla verde que cumpla los criterios en las cámaras.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver jabon verde en ninguna de las cámaras."
+    },
+    "latencia_ms": 7506
+  },
+  {
+    "ronda": 15,
+    "objeto": "libro amarillo",
+    "prediccion_ia": {
+      "observacion_breve": "No veo ningún libro amarillo que coincida con la forma y el tamaño indicados. El libro visible es verde, y los objetos amarillos de la encimera son pequeños.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver libro amarillo en ninguna de las cámaras."
+    },
+    "latencia_ms": 4756
+  },
+  {
+    "ronda": 15,
+    "objeto": "libro verde",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un libro grande de tapa verde con los bordes blancos de las páginas sobre la mesa baja frente al sofá. No parece la lechuga ni un jabón pequeño.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_centro",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre la mesa baja, delante del sofá.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el libro verde sobre la mesa baja, delante del sofá."
+    },
+    "latencia_ms": 6104
+  },
+  {
+    "ronda": 15,
+    "objeto": "libro rojo",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un libro verde sobre la mesa de centro, pero no coincide con el color del libro rojo buscado. No identifico ningún libro rojo en las cámaras.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver libro rojo en ninguna de las cámaras."
+    },
+    "latencia_ms": 7715
+  },
+  {
+    "ronda": 15,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "No se distingue una pelota pequeña con paneles alternos rojos y blancos sobre una superficie válida. Los objetos redondos visibles no muestran ese patrón.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver pelota roja de rayas en ninguna de las cámaras."
+    },
+    "latencia_ms": 21785
+  },
+  {
+    "ronda": 15,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una pelota pequeña, predominantemente blanca y con líneas de color, descansando sobre el asiento del sillón blanco de la habitación.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_silla",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre el asiento del sillón blanco, a la izquierda de la cama.",
+      "confianza": "alta",
+      "respuesta_final": "La pelota blanca de rayas está sobre el asiento del sillón blanco de la habitación."
+    },
+    "latencia_ms": 4951
+  },
+  {
+    "ronda": 15,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una pelota pequeña de color verde lima sobre el escritorio, junto al tocadiscos. Su forma, color y tamaño coinciden con una pelota de tenis.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_mesa",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "Sobre el lado izquierdo del escritorio, junto al tocadiscos.",
+      "confianza": "alta",
+      "respuesta_final": "La pelota de tenis verde está sobre el escritorio de la habitación."
+    },
+    "latencia_ms": 7077
+  },
+  {
+    "ronda": 15,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una pequeña manzana roja sobre la alfombra del dormitorio, cerca de su zona central. Su color y forma son compatibles con el objeto buscado.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_alfombra",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "Cerca del centro de la alfombra",
+      "confianza": "media",
+      "respuesta_final": "La manzana roja está sobre la alfombra del dormitorio, cerca del centro."
+    },
+    "latencia_ms": 5394
+  },
+  {
+    "ronda": 15,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "observacion_breve": "En la habitación se ve una pequeña esfera verde sobre la mesa, pero parece una pelota de tenis y no una manzana. No identifico una manzana verde en ninguna superficie válida.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver manzana verde en ninguna de las cámaras."
+    },
+    "latencia_ms": 6228
+  },
+  {
+    "ronda": 15,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "observacion_breve": "La naranja se ve sobre el cojín izquierdo del sofá en la imagen 3; es redonda y de color naranja, con una pequeña hoja verde.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_sofa",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre el cojín izquierdo del sofá.",
+      "confianza": "alta",
+      "respuesta_final": "La naranja está sobre el cojín izquierdo del sofá."
+    },
+    "latencia_ms": 4187
+  },
+  {
+    "ronda": 16,
+    "objeto": "pistola nerf",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una pistola de juguete azul con forma de bláster sobre la encimera de la cocina, junto a los alimentos y antes de la zona de los fogones.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_encimera",
+      "imagen_donde_esta": 6,
+      "ubicacion_relativa": "Sobre la encimera, hacia el centro-derecha, a la derecha de los alimentos y a la izquierda del recipiente junto a los fogones.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado la pistola Nerf en la encimera de la cocina, junto a los alimentos."
+    },
+    "latencia_ms": 5712
+  },
+  {
+    "ronda": 16,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un balón naranja con costuras negras sobre la encimera del lavabo del baño, en la imagen 7.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "bano_lavabo",
+      "imagen_donde_esta": 7,
+      "ubicacion_relativa": "Sobre la encimera, a la izquierda del vaso azul del cepillo de dientes.",
+      "confianza": "alta",
+      "respuesta_final": "El balón de baloncesto está sobre la encimera del lavabo del baño."
+    },
+    "latencia_ms": 4006
+  },
+  {
+    "ronda": 16,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una pequeña barra verde sobre la cama, claramente distinta de un libro. Está apoyada sobre el colchón en la imagen 2.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_cama",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "En la zona central del colchón, ligeramente hacia la derecha.",
+      "confianza": "alta",
+      "respuesta_final": "El jabón verde está sobre la cama, hacia el centro del colchón."
+    },
+    "latencia_ms": 7273
+  },
+  {
+    "ronda": 16,
+    "objeto": "libro amarillo",
+    "prediccion_ia": {
+      "observacion_breve": "En la mesa baja del salón se ve un libro rojo, pero no coincide con el color amarillo del objeto buscado. No veo un libro amarillo en las superficies visibles.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver libro amarillo en ninguna de las cámaras."
+    },
+    "latencia_ms": 5859
+  },
+  {
+    "ronda": 16,
+    "objeto": "libro verde",
+    "prediccion_ia": {
+      "observacion_breve": "Se ven pequeños objetos verdes sobre la cama, pero no tienen el tamaño ni los bordes blancos de un libro. No identifico ningún libro verde en las cámaras.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver libro verde en ninguna de las cámaras."
+    },
+    "latencia_ms": 6799
+  },
+  {
+    "ronda": 16,
+    "objeto": "libro rojo",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un libro grande de tapa roja y cantos blancos sobre la mesa baja frente al sofá, en la imagen 3.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_centro",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre la mesa baja, delante del sofá.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el libro rojo sobre la mesa baja frente al sofá."
+    },
+    "latencia_ms": 7671
+  },
+  {
+    "ronda": 16,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "No veo ninguna pelota pequeña redonda con paneles rojos y blancos en las superficies válidas. Los objetos redondos visibles no coinciden con el patrón buscado.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver pelota roja de rayas en ninguna de las cámaras."
+    },
+    "latencia_ms": 5197
+  },
+  {
+    "ronda": 16,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una pequeña esfera blanca sobre la mesa del comedor; parece corresponder a la pelota blanca de rayas.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_comedor",
+      "imagen_donde_esta": 5,
+      "ubicacion_relativa": "Cerca del centro, hacia el borde delantero de la mesa.",
+      "confianza": "media",
+      "respuesta_final": "He encontrado la pelota blanca de rayas sobre la mesa del comedor."
+    },
+    "latencia_ms": 7047
+  },
+  {
+    "ronda": 16,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una pelota pequeña de color verde lima sobre el asiento de la butaca blanca del dormitorio. Su forma y tamaño son compatibles con una pelota de tenis.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_silla",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "Sobre el asiento de la butaca blanca, hacia la parte derecha.",
+      "confianza": "media",
+      "respuesta_final": "La pelota de tenis verde está sobre el asiento de la butaca blanca del dormitorio."
+    },
+    "latencia_ms": 7078
+  },
+  {
+    "ronda": 16,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "observacion_breve": "La manzana roja está sobre el escritorio de madera del dormitorio, junto al tocadiscos. Se ve completa y es redonda, de color rojo uniforme.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_mesa",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "En el lado izquierdo del escritorio de madera, junto al tocadiscos.",
+      "confianza": "alta",
+      "respuesta_final": "La manzana roja está sobre el escritorio de madera del dormitorio, junto al tocadiscos."
+    },
+    "latencia_ms": 4423
+  },
+  {
+    "ronda": 16,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "observacion_breve": "Veo un objeto verde oscuro, redondeado y con aspecto de manzana sobre la alfombra del dormitorio. El objeto verde más claro de la silla parece una pelota y no lo he usado como candidato.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_alfombra",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre la alfombra, hacia la parte posterior de la cama.",
+      "confianza": "media",
+      "respuesta_final": "He encontrado la manzana verde sobre la alfombra del dormitorio."
+    },
+    "latencia_ms": 5004
+  },
+  {
+    "ronda": 16,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "observacion_breve": "La naranja se ve sobre la encimera de la cocina en la imagen 6; es pequeña y redondeada, distinta del balón de baloncesto del baño.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_encimera",
+      "imagen_donde_esta": 6,
+      "ubicacion_relativa": "En la parte central de la encimera, entre los alimentos y los tomates.",
+      "confianza": "media",
+      "respuesta_final": "He encontrado la naranja en la encimera de la cocina."
+    },
+    "latencia_ms": 10242
+  },
+  {
+    "ronda": 16,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una botella alta con cuerpo transparente, banda roja y tapa roja apoyada sobre el sofá en la imagen 3.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_sofa",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre el cojín izquierdo del sofá.",
+      "confianza": "alta",
+      "respuesta_final": "La botella de agua roja está sobre el cojín izquierdo del sofá."
+    },
+    "latencia_ms": 4826
+  },
+  {
+    "ronda": 17,
+    "objeto": "balon de baloncesto",
+    "prediccion_ia": {
+      "observacion_breve": "Veo un balón naranja con costuras negras sobre la encimera de la cocina, junto a la estufa. Su forma y tamaño corresponden a un balón de baloncesto.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_encimera",
+      "imagen_donde_esta": 6,
+      "ubicacion_relativa": "Sobre la encimera, hacia la derecha, junto a la estufa.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el balón de baloncesto sobre la encimera de la cocina, junto a la estufa."
+    },
+    "latencia_ms": 3856
+  },
+  {
+    "ronda": 17,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una pequeña pastilla verde, plana y rectangular, sobre la encimera del lavabo del baño. Su color, forma y tamaño son compatibles con el jabón buscado.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "bano_lavabo",
+      "imagen_donde_esta": 7,
+      "ubicacion_relativa": "Sobre la encimera, a la izquierda del lavabo y del dispensador azul.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el jabón verde sobre la encimera del lavabo del baño."
+    },
+    "latencia_ms": 4421
+  },
+  {
+    "ronda": 17,
+    "objeto": "libro amarillo",
+    "prediccion_ia": {
+      "observacion_breve": "El libro amarillo está claramente sobre la cama, cerca del centro del colchón. Se distingue la cubierta amarilla y su forma rectangular con una etiqueta clara.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_cama",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre el colchón, aproximadamente en el centro.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el libro amarillo sobre la cama, aproximadamente en el centro del colchón."
+    },
+    "latencia_ms": 3991
+  },
+  {
+    "ronda": 17,
+    "objeto": "libro verde",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un objeto rectangular sobre la cama, pero su cubierta es amarilla, no verde. El pequeño objeto verde del baño no tiene el tamaño ni los rasgos de un libro.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver libro verde en ninguna de las cámaras."
+    },
+    "latencia_ms": 4536
+  },
+  {
+    "ronda": 17,
+    "objeto": "libro rojo",
+    "prediccion_ia": {
+      "observacion_breve": "No veo ningún libro rojo con cubierta roja y bordes de páginas blancos sobre una superficie válida. Los objetos rojos visibles no tienen la forma de un libro.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver libro rojo en ninguna de las cámaras."
+    },
+    "latencia_ms": 15588
+  },
+  {
+    "ronda": 17,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una pelota pequeña y redonda con paneles rojos y blancos sobre la mesa baja, delante del sofá.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_centro",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre la mesa baja, delante del sofá, cerca del centro.",
+      "confianza": "alta",
+      "respuesta_final": "La pelota roja de rayas está sobre la mesa baja, delante del sofá."
+    },
+    "latencia_ms": 4144
+  },
+  {
+    "ronda": 17,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "La pelota visible sobre la mesa de centro parece roja con franjas blancas, no predominantemente blanca con líneas finas. No consigo confirmar la pelota blanca de rayas en las cámaras.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver pelota blanca de rayas en ninguna de las cámaras."
+    },
+    "latencia_ms": 6007
+  },
+  {
+    "ronda": 17,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una pequeña pelota redonda de color verde lima sobre la mesa del comedor en la imagen 5. Su color, forma y tamaño coinciden con los de una pelota de tenis.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_comedor",
+      "imagen_donde_esta": 5,
+      "ubicacion_relativa": "Sobre la mesa del comedor, cerca del centro y ligeramente hacia la izquierda.",
+      "confianza": "alta",
+      "respuesta_final": "La pelota de tenis verde está sobre la mesa del comedor."
+    },
+    "latencia_ms": 5865
+  },
+  {
+    "ronda": 17,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "observacion_breve": "La manzana roja se ve entera sobre el asiento del sillón blanco en el dormitorio. Tiene forma redondeada y color rojo uniforme, sin rayas blancas.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_silla",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre el asiento del sillón blanco, hacia la parte delantera.",
+      "confianza": "alta",
+      "respuesta_final": "La manzana roja está sobre el asiento del sillón blanco del dormitorio."
+    },
+    "latencia_ms": 5646
+  },
+  {
+    "ronda": 17,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "observacion_breve": "La manzana verde se ve sobre el escritorio de la habitación, junto al borde cercano a la alfombra. Su color y forma son compatibles con el objeto buscado.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_mesa",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "Sobre el escritorio, cerca de la esquina junto a la alfombra.",
+      "confianza": "alta",
+      "respuesta_final": "La manzana verde está sobre el escritorio de la habitación."
+    },
+    "latencia_ms": 5587
+  },
+  {
+    "ronda": 17,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una pequeña fruta anaranjada sobre la alfombra del dormitorio; la fruta roja de la silla parece distinta.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_alfombra",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "Cerca del centro de la alfombra, ligeramente hacia la izquierda.",
+      "confianza": "media",
+      "respuesta_final": "La naranja está sobre la alfombra del dormitorio, cerca del centro."
+    },
+    "latencia_ms": 5753
+  },
+  {
+    "ronda": 17,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una botella translúcida sobre el sofá, pero parece tener detalles azules, no la banda y el tapón rojos del objeto buscado. No identifico una botella de agua roja visible en las cámaras.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver botella de agua roja en ninguna de las cámaras."
+    },
+    "latencia_ms": 7314
+  },
+  {
+    "ronda": 17,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "observacion_breve": "La botella azul translúcida está de pie sobre un cojín del sofá, visible en la imagen 3. Su forma cilíndrica y el tapón azul coinciden con el objeto buscado.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_sofa",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "De pie sobre el cojín izquierdo del sofá, hacia el centro de la imagen.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado la botella de agua azul sobre el sofá."
+    },
+    "latencia_ms": 4520
+  },
+  {
+    "ronda": 18,
+    "objeto": "jabon verde",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una pequeña pastilla verde, plana y rectangular, sobre la encimera de la cocina en la imagen 6. No parece el trozo irregular de lechuga.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_encimera",
+      "imagen_donde_esta": 6,
+      "ubicacion_relativa": "En la parte central derecha de la encimera, a la derecha del trozo de lechuga y antes del recipiente junto a la cocina.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el jabón verde sobre la encimera de la cocina."
+    },
+    "latencia_ms": 5753
+  },
+  {
+    "ronda": 18,
+    "objeto": "libro amarillo",
+    "prediccion_ia": {
+      "observacion_breve": "Veo un libro amarillo grande con bordes de páginas claros sobre la encimera del baño, junto al lavabo.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "bano_lavabo",
+      "imagen_donde_esta": 7,
+      "ubicacion_relativa": "Sobre la encimera, delante y a la izquierda del lavabo.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el libro amarillo en la encimera del baño, junto al lavabo."
+    },
+    "latencia_ms": 4784
+  },
+  {
+    "ronda": 18,
+    "objeto": "libro verde",
+    "prediccion_ia": {
+      "observacion_breve": "Veo un libro grande de cubierta verde sobre la cama; se aprecian sus bordes claros y no parece una pastilla de jabón.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_cama",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "En el centro de la cama, sobre la colcha.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado el libro verde sobre la cama, aproximadamente en el centro."
+    },
+    "latencia_ms": 4422
+  },
+  {
+    "ronda": 18,
+    "objeto": "libro rojo",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve un libro verde sobre la cama, pero no es el libro rojo buscado. No identifico ningún libro rojo sobre una superficie válida.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver libro rojo en ninguna de las cámaras."
+    },
+    "latencia_ms": 12784
+  },
+  {
+    "ronda": 18,
+    "objeto": "pelota roja de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "En la mesa de centro del salón se ve una pelota mayormente blanca con una línea roja fina, no una pelota con paneles rojos y blancos alternados. No consigo confirmar la pelota objetivo en ninguna cámara.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver pelota roja de rayas en ninguna de las cámaras."
+    },
+    "latencia_ms": 6786
+  },
+  {
+    "ronda": 18,
+    "objeto": "pelota blanca de rayas",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una pelota pequeña, blanca y con una línea roja fina, apoyada sobre la mesa baja frente al sofá. Su forma y patrón coinciden con la pelota blanca de rayas.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_centro",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre la mesa baja, delante del sofá.",
+      "confianza": "alta",
+      "respuesta_final": "La pelota blanca de rayas está sobre la mesa baja frente al sofá."
+    },
+    "latencia_ms": 5671
+  },
+  {
+    "ronda": 18,
+    "objeto": "pelota de tenis verde",
+    "prediccion_ia": {
+      "observacion_breve": "El objeto verde visible en la silla parece una manzana, no una pelota de tenis. No veo una pelota de tenis verde sobre una superficie válida.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver pelota de tenis verde en ninguna de las cámaras."
+    },
+    "latencia_ms": 6812
+  },
+  {
+    "ronda": 18,
+    "objeto": "manzana roja",
+    "prediccion_ia": {
+      "observacion_breve": "La manzana roja se ve claramente sobre la mesa del comedor, cerca del borde delantero. Su color uniforme y forma coinciden con el objeto buscado.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_mesa_comedor",
+      "imagen_donde_esta": 5,
+      "ubicacion_relativa": "Cerca del borde delantero de la mesa, hacia el centro.",
+      "confianza": "alta",
+      "respuesta_final": "Veo la manzana roja sobre la mesa del comedor."
+    },
+    "latencia_ms": 5560
+  },
+  {
+    "ronda": 18,
+    "objeto": "manzana verde",
+    "prediccion_ia": {
+      "observacion_breve": "Veo una manzana verde sobre el asiento de la silla blanca del dormitorio. Su color y forma son compatibles con el objeto buscado.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_silla",
+      "imagen_donde_esta": 2,
+      "ubicacion_relativa": "Sobre el asiento de la silla blanca, cerca del borde posterior.",
+      "confianza": "alta",
+      "respuesta_final": "La manzana verde está sobre el asiento de la silla blanca del dormitorio."
+    },
+    "latencia_ms": 4464
+  },
+  {
+    "ronda": 18,
+    "objeto": "naranja",
+    "prediccion_ia": {
+      "observacion_breve": "Se ve una naranja pequeña y redonda, con una hojita verde, sobre el escritorio de madera del dormitorio en la imagen 1.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_mesa",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "En el borde izquierdo del escritorio, cerca de la esquina.",
+      "confianza": "alta",
+      "respuesta_final": "La naranja está sobre el escritorio de madera del dormitorio, junto al borde izquierdo."
+    },
+    "latencia_ms": 4894
+  },
+  {
+    "ronda": 18,
+    "objeto": "botella de agua roja",
+    "prediccion_ia": {
+      "observacion_breve": "La botella transparente con banda y tapa rojas está de pie sobre la alfombra del dormitorio. Se distinguen claramente el cuerpo translúcido y la forma alta de botella.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "habitacion_alfombra",
+      "imagen_donde_esta": 1,
+      "ubicacion_relativa": "De pie, aproximadamente en el centro de la alfombra.",
+      "confianza": "alta",
+      "respuesta_final": "La botella de agua roja está sobre la alfombra del dormitorio."
+    },
+    "latencia_ms": 3982
+  },
+  {
+    "ronda": 18,
+    "objeto": "botella de agua azul",
+    "prediccion_ia": {
+      "observacion_breve": "No veo una botella de agua azul que cumpla los rasgos indicados. Los objetos azules visibles son props del entorno o tienen una forma distinta.",
+      "cumple_color": false,
+      "cumple_forma_y_rasgos": false,
+      "cumple_escala": false,
+      "no_es_el_gemelo_confundible": false,
+      "es_visibilidad_completa": false,
+      "objeto_encontrado": false,
+      "zona_detectada": "no_visible",
+      "imagen_donde_esta": null,
+      "ubicacion_relativa": null,
+      "confianza": "baja",
+      "respuesta_final": "No consigo ver botella de agua azul en ninguna de las cámaras."
+    },
+    "latencia_ms": 6006
+  },
+  {
+    "ronda": 18,
+    "objeto": "lata roja",
+    "prediccion_ia": {
+      "observacion_breve": "La lata roja está sobre el cojín izquierdo del sofá en la sala. Se ve como un cilindro rojo opaco con borde metálico plateado.",
+      "cumple_color": true,
+      "cumple_forma_y_rasgos": true,
+      "cumple_escala": true,
+      "no_es_el_gemelo_confundible": true,
+      "es_visibilidad_completa": true,
+      "objeto_encontrado": true,
+      "zona_detectada": "salon_sofa",
+      "imagen_donde_esta": 3,
+      "ubicacion_relativa": "Sobre el cojín izquierdo del sofá, junto al respaldo.",
+      "confianza": "alta",
+      "respuesta_final": "He encontrado la lata roja sobre el cojín izquierdo del sofá."
+    },
+    "latencia_ms": 4880
+  }
+]

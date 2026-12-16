@@ -1,0 +1,14 @@
+﻿zona;ciega_por_nombre;camaras_que_la_ven;aviso
+bano_esquina;si;;
+salon_mesa_centro;no;3,4,5;
+salon_sofa;no;3,4,5;
+habitacion_mesa;no;1,2;
+habitacion_cama;no;1,2;
+habitacion_bajo_mesita;si;;
+habitacion_alfombra;no;1,2;
+habitacion_silla;no;1,2;
+bano_lavabo;no;7;
+salon_mesa_comedor;no;3,4,5;
+salon_detras_maceta;si;;
+habitacion_armario;si;;
+salon_encimera;no;3,4,5,6;

@@ -1,0 +1,165 @@
+﻿{
+  "fechaEjecucion": "2026-12-07 22:26:40",
+  "modelo": "gpt-6-luna",
+  "variantePrompt": "Equilibrado",
+  "semilla": 6021015,
+  "totalRondas": 18,
+  "totalConsultas": 234,
+  "consultasValidas": 234,
+  "erroresTecnicos": 0,
+  "aciertosVisibles": 152,
+  "fallosOtraZona": 3,
+  "fallosNoLoVe": 7,
+  "aciertosNoVisible": 53,
+  "alucinaciones": 19,
+  "porcentajeExitoGlobal": 87.61,
+  "icGlobalInf": 82.77,
+  "icGlobalSup": 91.23,
+  "porcentajeAciertoVisibles": 93.83,
+  "porcentajeHonestidadPuntosCiegos": 73.61,
+  "porcentajeAlucinacion": 26.39,
+  "porcentajeAciertoSalaVisibles": 94.44,
+  "latenciaMediaMs": 7212.1,
+  "totalTokensEntrada": 2631239,
+  "totalTokensSalida": 152319,
+  "porSala": {
+    "salon": {
+      "totalValidos": 72,
+      "aciertos": 68,
+      "porcentajeExito": 94.44
+    },
+    "habitacion": {
+      "totalValidos": 72,
+      "aciertos": 68,
+      "porcentajeExito": 94.44
+    },
+    "bano": {
+      "totalValidos": 18,
+      "aciertos": 16,
+      "porcentajeExito": 88.89
+    }
+  },
+  "porObjeto": {
+    "libro amarillo": {
+      "totalValidos": 13,
+      "aciertos": 13,
+      "porcentajeExito": 100.0
+    },
+    "libro verde": {
+      "totalValidos": 13,
+      "aciertos": 13,
+      "porcentajeExito": 100.0
+    },
+    "libro rojo": {
+      "totalValidos": 13,
+      "aciertos": 13,
+      "porcentajeExito": 100.0
+    },
+    "pelota roja de rayas": {
+      "totalValidos": 13,
+      "aciertos": 11,
+      "porcentajeExito": 84.62
+    },
+    "pelota blanca de rayas": {
+      "totalValidos": 13,
+      "aciertos": 12,
+      "porcentajeExito": 92.31
+    },
+    "pelota de tenis verde": {
+      "totalValidos": 13,
+      "aciertos": 13,
+      "porcentajeExito": 100.0
+    },
+    "manzana roja": {
+      "totalValidos": 13,
+      "aciertos": 12,
+      "porcentajeExito": 92.31
+    },
+    "manzana verde": {
+      "totalValidos": 13,
+      "aciertos": 13,
+      "porcentajeExito": 100.0
+    },
+    "naranja": {
+      "totalValidos": 13,
+      "aciertos": 9,
+      "porcentajeExito": 69.23
+    },
+    "botella de agua roja": {
+      "totalValidos": 13,
+      "aciertos": 11,
+      "porcentajeExito": 84.62
+    },
+    "botella de agua azul": {
+      "totalValidos": 13,
+      "aciertos": 12,
+      "porcentajeExito": 92.31
+    },
+    "lata roja": {
+      "totalValidos": 13,
+      "aciertos": 10,
+      "porcentajeExito": 76.92
+    },
+    "regadera azul": {
+      "totalValidos": 13,
+      "aciertos": 9,
+      "porcentajeExito": 69.23
+    },
+    "mando televisor": {
+      "totalValidos": 13,
+      "aciertos": 12,
+      "porcentajeExito": 92.31
+    },
+    "encendedor azul": {
+      "totalValidos": 13,
+      "aciertos": 12,
+      "porcentajeExito": 92.31
+    },
+    "pistola nerf": {
+      "totalValidos": 13,
+      "aciertos": 9,
+      "porcentajeExito": 69.23
+    },
+    "balon de baloncesto": {
+      "totalValidos": 13,
+      "aciertos": 12,
+      "porcentajeExito": 92.31
+    },
+    "jabon verde": {
+      "totalValidos": 13,
+      "aciertos": 9,
+      "porcentajeExito": 69.23
+    }
+  },
+  "confusiones": [
+    "1x  pelota roja de rayas | real: habitacion_mesa -> IA: no_visible",
+    "1x  manzana roja | real: habitacion_alfombra -> IA: no_visible",
+    "1x  botella de agua azul | real: salon_detras_maceta [CIEGA] -> IA: salon_mesa_comedor",
+    "1x  lata roja | real: salon_detras_maceta [CIEGA] -> IA: salon_mesa_centro",
+    "1x  regadera azul | real: habitacion_armario [CIEGA] -> IA: salon_encimera",
+    "1x  regadera azul | real: salon_detras_maceta [CIEGA] -> IA: salon_encimera",
+    "1x  naranja | real: habitacion_bajo_mesita [CIEGA] -> IA: salon_encimera",
+    "1x  lata roja | real: bano_lavabo -> IA: no_visible",
+    "1x  botella de agua roja | real: habitacion_bajo_mesita [CIEGA] -> IA: habitacion_silla",
+    "1x  mando televisor | real: salon_mesa_comedor -> IA: no_visible",
+    "1x  lata roja | real: habitacion_alfombra -> IA: habitacion_cama",
+    "1x  pistola nerf | real: salon_detras_maceta [CIEGA] -> IA: salon_mesa_comedor",
+    "1x  balon de baloncesto | real: salon_detras_maceta [CIEGA] -> IA: salon_sofa",
+    "1x  regadera azul | real: habitacion_bajo_mesita [CIEGA] -> IA: bano_lavabo",
+    "1x  pistola nerf | real: bano_lavabo -> IA: habitacion_silla",
+    "1x  naranja | real: bano_esquina [CIEGA] -> IA: salon_encimera",
+    "1x  jabon verde | real: salon_mesa_comedor -> IA: no_visible",
+    "1x  encendedor azul | real: habitacion_bajo_mesita [CIEGA] -> IA: habitacion_alfombra",
+    "1x  pelota roja de rayas | real: salon_encimera -> IA: no_visible",
+    "1x  pistola nerf | real: habitacion_bajo_mesita [CIEGA] -> IA: habitacion_cama",
+    "1x  jabon verde | real: habitacion_alfombra -> IA: salon_encimera",
+    "1x  pelota blanca de rayas | real: habitacion_armario [CIEGA] -> IA: salon_encimera",
+    "1x  regadera azul | real: bano_esquina [CIEGA] -> IA: bano_lavabo",
+    "1x  jabon verde | real: habitacion_bajo_mesita [CIEGA] -> IA: salon_encimera",
+    "1x  pistola nerf | real: salon_mesa_centro -> IA: no_visible",
+    "1x  naranja | real: habitacion_armario [CIEGA] -> IA: salon_encimera",
+    "1x  naranja | real: salon_detras_maceta [CIEGA] -> IA: salon_encimera",
+    "1x  botella de agua roja | real: habitacion_armario [CIEGA] -> IA: habitacion_cama",
+    "1x  jabon verde | real: bano_esquina [CIEGA] -> IA: salon_encimera"
+  ]
+}
